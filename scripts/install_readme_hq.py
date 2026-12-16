@@ -13,9 +13,13 @@ PLAN_PATH = Path("install-readme-hq-plan.json")
 RECEIPT_PATH = Path("INSTALL-README-HQ-RECEIPT.json")
 
 def run(args, cwd=None, capture=True):
-    result = subprocess.run(args, cwd=cwd, check=True, text=True,
-                            stdout=subprocess.PIPE if capture else None,
-                            stderr=subprocess.STDOUT if capture else None)
+    try:
+        result = subprocess.run(args, cwd=cwd, check=True, text=True,
+                                stdout=subprocess.PIPE if capture else None,
+                                stderr=subprocess.STDOUT if capture else None)
+    except subprocess.CalledProcessError as error:
+        print(error.stdout or "command failed without captured output", flush=True)
+        raise
     return (result.stdout or "").strip()
 
 def api(repo, path, token):
@@ -90,8 +94,10 @@ def main():
             raise SystemExit("Target branch is not blank; refusing to overwrite existing files.")
 
         source_files = run(["git", "ls-tree", "-r", "--name-only", "HEAD"], cwd=source).splitlines()
+        excluded_source_files = [p for p in source_files if p.startswith(".github/")]
+        installed_source_files = [p for p in source_files if not p.startswith(".github/")]
         for child in source.iterdir():
-            if child.name == ".git":
+            if child.name in (".git", ".github"):
                 continue
             destination = target / child.name
             if child.is_dir():
@@ -230,8 +236,9 @@ No claim in this draft represents successful combined-mod testing, a selected lo
 - Exact source commit: `""" + plan["source_commit"] + """`.
 - Target repository: `""" + repo + """`.
 - Target branch: `readme-hq`.
-- Install mode: exact source-branch tree snapshot on a blank dedicated branch; source history remains pinned by this record.
-- Source checker: passed before copy; run again after copy before publication.
+- Install mode: exact product-source snapshot on a blank dedicated branch; source history remains pinned by this record.
+- Upstream .github/workflows source-repository automation was intentionally excluded; it is not adopter runtime content and its triggers are bound to the upstream repository. A target-specific read-only validation workflow is added separately.
+- Source checker: passed before copy and again after copy.
 - Latest v0.0.7 development/distribution candidate: not installed. Its own distribution instructions prohibit treating it as a release and limit source checkout to read-only trials. v0.0.6 is the canonical branch version installed here.
 - Project-specific README draft: `workspace/Vanilla-Plus-ModPack/v0.0.1/README-DRAFT.md`.
 - Draft is not accepted, archived as a release, or published to `main`.
@@ -266,7 +273,8 @@ No claim in this draft represents successful combined-mod testing, a selected lo
             "source_branch": plan["source_branch"],
             "source_commit": plan["source_commit"],
             "source_version": plan["source_version"],
-            "source_file_count": len(source_files),
+            "source_file_count": len(installed_source_files),
+            "excluded_source_files": excluded_source_files,
             "source_checker": {"status": "passed", "output": source_check},
             "target_checker": {"status": "passed", "output": target_check},
             "remote_readback": {"git_ls_remote": remote_sha, "github_api": api_sha},

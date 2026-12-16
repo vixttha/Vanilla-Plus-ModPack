@@ -25,5 +25,8 @@
     "Preserve all source branch files and source SHA.",
     "Create only an adopter-owned README draft and evidence workspace.",
     "No automatic retries or unrelated branch writes."
+  ],
+  "excluded_source_paths": [
+    ".github/workflows/* — upstream source-repository CI, replaced by adopter-local validation"
   ]
 }
