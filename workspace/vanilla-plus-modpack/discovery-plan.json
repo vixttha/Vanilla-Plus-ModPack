@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "project": "Vanilla Plus ModPack",
+  "repository": "vixttha/Vanilla-Plus-ModPack",
+  "source_branch": "mod-list-discussion",
+  "source_commit": "cfeae95cfea5d4b7b7a689decfe2e24d0bdba9a3",
+  "archive_status": "pending",
+  "discovery_status": "none",
+  "proposed_first_archive_scope": [
+    "catalog record schemas",
+    "canonical mod and feature records",
+    "catalog integrity tests",
+    "project design and category documentation"
+  ],
+  "excluded_claims": [
+    "Minecraft gameplay implementation",
+    "combined mod compatibility",
+    "public multiplayer compatibility",
+    "loader selection",
+    "mod approval"
+  ],
+  "required_before_archive": [
+    "Pin the exact Graphify producer and source commit.",
+    "Generate graph.json and receipt.json from the same exact source checkout.",
+    "Verify all file/line citations against that checkout.",
+    "Import using Veraphify's documented archive and trust-pinning procedure.",
+    "Keep the archive status separate from owner approval and release acceptance."
+  ],
+  "reason_for_deferral": "The project is currently a research catalog, not a completed Minecraft implementation. No generated graph/receipt pair has been produced or verified."
+}

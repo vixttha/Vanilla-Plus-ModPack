@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "record_type": "owner_declared_project_context_not_veraphify_discoveries",
+  "project": "Vanilla Plus ModPack",
+  "repository": "vixttha/Vanilla-Plus-ModPack",
+  "relationships": [
+    {
+      "target": "mod-list-discussion",
+      "role": "canonical mod and feature research branch",
+      "status": "installed",
+      "evidence": "Target repository branch and exact commit."
+    },
+    {
+      "target": "A.R.C.H",
+      "role": "repository branch inventory and lifecycle knowledge",
+      "status": "installation planned/underway",
+      "evidence": "Owner-authorized installation request."
+    },
+    {
+      "target": "Lydite-Test-Vault",
+      "role": "test-case catalog and execution evidence",
+      "status": "installed",
+      "evidence": "Lydite v0.0.4 starter installation."
+    },
+    {
+      "target": "Veraphify",
+      "role": "relationship discovery and evidence archive capability",
+      "status": "self",
+      "evidence": "This Veraphify installation."
+    },
+    {
+      "target": "readme-hq",
+      "role": "README authoring and documentation review",
+      "status": "installation planned/underway",
+      "evidence": "Owner-authorized installation request."
+    },
+    {
+      "target": "Provenistem v0.0.2.32",
+      "role": "optional task-scoped catalog reference",
+      "status": "owner-approved optional reference",
+      "dependency": false,
+      "evidence": "Owner approval in the current project conversation."
+    }
+  ],
+  "caution": "These are project-context declarations, not evidence-backed Veraphify discovery records. Do not import them as discoveries without the product's required graph, receipt and trust evidence."
+}
