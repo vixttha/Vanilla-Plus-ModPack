@@ -32,6 +32,13 @@ jobs:
       - uses: actions/setup-python@a309ff8b426b58ec0e2a45f0f869d46889d02405
         with:
           python-version: '3.12'
+      - name: Fetch pinned upstream README HQ source history
+        shell: bash
+        run: |
+          source_commit="$(tr -d '\\r\\n' < graphify-hq/source-commit.txt)"
+          git fetch --no-tags https://github.com/vixttha/README-HQ.git refs/heads/readme-hq
+          git cat-file -e "${source_commit}^{commit}"
+          git merge-base --is-ancestor "$source_commit" FETCH_HEAD
       - name: Install the pinned Graphify template dependencies
         run: |
           python -m pip install --require-hashes --no-cache-dir --only-binary=:all: --no-deps -r graphify-hq/template/v0.0.8/requirements.txt

@@ -32,9 +32,10 @@ jobs:
       GRAPHIFY_QUERY_LOG_DISABLE: '1'
       PYTHONHASHSEED: '0'
     steps:
-      - name: Check out the pinned adopter source
+      - name: Check out the pinned adopter source from README HQ upstream
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
+          repository: vixttha/README-HQ
           ref: "f50e3749dab90ddfe35894284d1660097a1fb1a8"
           path: adopter
           persist-credentials: false
