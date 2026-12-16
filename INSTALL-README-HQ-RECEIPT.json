@@ -4,7 +4,7 @@
   "status": "success",
   "target_repository": "vixttha/Vanilla-Plus-ModPack",
   "target_branch": "readme-hq",
-  "target_commit": "4e3db38218cc21eb5705fcabc44073dd4eba8599",
+  "target_commit": "402e28b6c963be3150c20b1241e96d4a73d2f9b3",
   "source_repository": "vixttha/README-HQ",
   "source_branch": "readme-hq",
   "source_commit": "b1bbc9a72a5193afcaeaf823f097753070bfa43f",
@@ -20,17 +20,34 @@
     "output": "Validated 2 standalone version(s), 17 techniques, 85 local links, and 159 imported files."
   },
   "target_checker": {
-    "status": "deferred",
-    "reason": "Deferred until upstream workflow files are restored through the repository writer; the branch-local validation workflow will run the checker."
+    "status": "passed",
+    "workflow_run_id": 49906421862,
+    "job_id": 153807345499,
+    "summary": "2 standalone versions, 17 techniques, 85 local links and 159 imported files validated."
   },
   "remote_readback": {
-    "git_ls_remote": "4e3db38218cc21eb5705fcabc44073dd4eba8599",
-    "github_api": "4e3db38218cc21eb5705fcabc44073dd4eba8599"
+    "git_ls_remote": "402e28b6c963be3150c20b1241e96d4a73d2f9b3",
+    "github_api": "402e28b6c963be3150c20b1241e96d4a73d2f9b3"
   },
   "main_before": "f5e5cde1a21a46782f4a093ccfb271ad9a216818",
   "main_after": "f5e5cde1a21a46782f4a093ccfb271ad9a216818",
   "mod_list_source_commit": "cfeae95cfea5d4b7b7a689decfe2e24d0bdba9a3",
   "technique_library_commit": "792c4647fe7746206acf68627e82adaff1af7013",
   "authorization": "Owner explicitly requested installation of the latest approved README HQ version on a blank dedicated branch and asked that the project workspace be filled out (2026-12-16).",
-  "recorded_at": "2026-12-16T21:10:16.973649+00:00"
+  "recorded_at": "2026-12-16T21:10:16.973649+00:00",
+  "workflow_findings": {
+    "graphify_version_maps": {
+      "status": "blocked",
+      "workflow_run_id": 49906421862,
+      "job_id": 153807344638,
+      "reason": "Pinned historical README HQ source commit is not present in the target repository's copied-snapshot Git ancestry."
+    },
+    "veraphify_adoption": {
+      "status": "blocked",
+      "workflow_run_id": 49905768956,
+      "job_id": 153805011099,
+      "reason": "Pinned upstream source commit is not present in the target repository's copied-snapshot Git ancestry."
+    }
+  },
+  "installation_assessment": "README HQ v0.0.6 source snapshot and project draft are installed. The core integrity checker passes; Graphify map and Veraphify adoption workflows remain blocked by missing upstream Git ancestry. No upstream product code was changed to conceal this portability limitation."
 }

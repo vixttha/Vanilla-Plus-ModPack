@@ -1,0 +1,32 @@
+name: Owner-authorized A.R.C.H v0.0.1.7 installation
+on:
+  push:
+    branches: [A.R.C.H-Install-Adapter]
+    paths:
+      - install-arch-plan.json
+permissions:
+  contents: write
+jobs:
+  install:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: A.R.C.H-Install-Adapter
+          fetch-depth: 0
+      - uses: actions/setup-python@a309ff8b426b58ec0e2a45f0f869d46889d02405
+        with:
+          python-version: "3.12"
+      - name: Install official A.R.C.H consumer package and verify inventory
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/install_arch.py
+      - name: Upload immutable installation receipt
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: arch-installation-receipt
+          path: out/INSTALL-ARCH-RECEIPT.json
+          if-no-files-found: warn
+          retention-days: 30
