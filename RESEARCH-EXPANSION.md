@@ -57,7 +57,7 @@ Research expansion only. Minecraft 26.4, Fabric, the seven-mod proposed core, op
 
 ## Dependency-only records
 - **MOD-000042 Balm** is included only because Farming for Blockheads requires it.
-- **MOD-000044 OG Core** is required by the OG mod family, including Backpacks OG and Chiseleded OG. Do not add either dependency library unless a dependent mod is selected.
+- **MOD-000044 OG Core 1.4.0** is the exact Fabric 26.4 library file matching Backpacks OG 1.4.0; the OG project lists Chiseleded among its dependent mods. Confirm the minimum compatible OG Core version for each selected dependent mod in CurseForge App. Do not add it unless a dependent mod is selected.
 
 ## Suggested evaluation order — not a selection
 1. Inventory Management.

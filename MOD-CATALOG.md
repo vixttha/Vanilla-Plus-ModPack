@@ -47,4 +47,4 @@ Canonical records are in `state/mods/`. This view is regenerated from those reco
 - **MOD-000042 — Balm** — Dependency candidate; Fabric 26.4 Release 26.4.0.3; file 10227847. [Official project page](https://www.curseforge.com/minecraft/mc-mods/balm)
 
 - **MOD-000043 — PadCraft** — Research candidate; Fabric 26.4 Release 1.1.1; file 10348830. [Official project page](https://www.curseforge.com/minecraft/mc-mods/padcraft)
-- **MOD-000044 — OG Core** — Dependency candidate; Fabric 26.4 Release 1.5.0; file 10340479. [Official project page](https://www.curseforge.com/minecraft/mc-mods/og-core)
+- **MOD-000044 — OG Core** — Dependency candidate; Fabric 26.4 Release 1.4.0; file 10161130. [Official project page](https://www.curseforge.com/minecraft/mc-mods/og-core)

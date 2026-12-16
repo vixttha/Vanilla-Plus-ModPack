@@ -3,9 +3,9 @@
   "id": "MOD-000041",
   "name": "Accessibility Alerts",
   "aliases": [],
-  "author": "Not captured — verify on project page",
+  "author": "Frenk012",
   "project_url": "https://www.curseforge.com/minecraft/mc-mods/accessibility-alerts",
-  "curseforge_project_id": null,
+  "curseforge_project_id": 1740911,
   "categories": [
     "CAT-032",
     "CAT-031"
@@ -67,7 +67,7 @@
       "type": "official_project_page",
       "url": "https://www.curseforge.com/minecraft/mc-mods/accessibility-alerts",
       "checked_on": "2026-12-16",
-      "claim": "Official project page reviewed for identity, features, environment and license."
+      "claim": "Official project page reviewed; it describes directional sound markers, hostile-mob markers, creeper/TNT warnings and damage direction, client-side, MIT."
     },
     {
       "type": "official_compatibility_listing",

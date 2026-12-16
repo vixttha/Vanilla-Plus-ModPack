@@ -129,4 +129,4 @@ All entries below are Possible research candidates, not confirmed or installed. 
 Initial comparison priority: **Packed Up and Traveler's Backpack**. Keep Backpacks OG as the higher-capacity alternative. Never stack all three without a specific reason.
 
 | MOD-000043 | PadCraft | 1.1.1 | 10348830 | Controller/menu navigation and input controls; new project |
-| MOD-000044 | OG Core | 1.5.0 | 10340479 | Dependency-only shared library for OG mods |
+| MOD-000044 | OG Core | 1.4.0 | 10161130 | Dependency-only shared library for OG mods; aligns with Backpacks OG 1.4.0 |
