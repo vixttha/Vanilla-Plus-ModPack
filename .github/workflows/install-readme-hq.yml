@@ -1,0 +1,25 @@
+name: Owner-authorized README HQ installation
+on:
+  push:
+    branches: [A.R.C.H-Install-Adapter]
+    paths:
+      - install-readme-hq-plan.json
+permissions:
+  contents: write
+jobs:
+  install:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: A.R.C.H-Install-Adapter
+          fetch-depth: 0
+          persist-credentials: true
+      - uses: actions/setup-python@a309ff8b426b58ec0e2a45f0f869d46889d02405
+        with:
+          python-version: "3.12"
+      - name: Install the exact owner-authorized README HQ source branch
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/install_readme_hq.py

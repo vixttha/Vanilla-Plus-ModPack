@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "operation": "owner_authorized_readme_hq_branch_install",
+  "target_repository": "vixttha/Vanilla-Plus-ModPack",
+  "target_repository_id": 1496184774,
+  "target_branch": "readme-hq",
+  "adapter_branch": "A.R.C.H-Install-Adapter",
+  "actor": "vixttha",
+  "expected_main_head": "f5e5cde1a21a46782f4a093ccfb271ad9a216818",
+  "expected_target_branch_head": "e0a04a4f5d8ac755d56eb94d703c5e15b1c6b1d7",
+  "source_repository": "vixttha/README-HQ",
+  "source_branch": "readme-hq",
+  "source_commit": "b1bbc9a72a5193afcaeaf823f097753070bfa43f",
+  "source_version": "v0.0.6",
+  "technique_library_repository": "vixttha/README-HQ",
+  "technique_library_branch": "README-Technique-Library",
+  "technique_library_commit": "792c4647fe7746206acf68627e82adaff1af7013",
+  "mod_list_branch": "mod-list-discussion",
+  "mod_list_commit": "cfeae95cfea5d4b7b7a689decfe2e24d0bdba9a3",
+  "authorization": "Owner explicitly requested installation of the latest approved README HQ version on a blank dedicated branch and asked that the project workspace be filled out (2026-12-16).",
+  "constraints": [
+    "Do not modify main.",
+    "Do not publish or alter a public homepage README.",
+    "Install the canonical v0.0.6 readme-hq branch, not the v0.0.7 candidate package.",
+    "Preserve all source branch files and source SHA.",
+    "Create only an adopter-owned README draft and evidence workspace.",
+    "No automatic retries or unrelated branch writes."
+  ]
+}
