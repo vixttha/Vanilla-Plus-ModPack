@@ -111,7 +111,7 @@ def main():
             raise RuntimeError("An observation already exists; refusing duplicate publication.")
 
         observed_at = now()
-        provenance = core.observation_provenance(
+        snapshot = core.observation_provenance(
             source="github:branches",
             refs=before_refs,
             pages=1,
@@ -122,14 +122,6 @@ def main():
             permission_scope="authorized_visible",
             reference="GitHub REST branches API cross-checked against the target repository bare Git refs"
         )
-        snapshot = {
-            "refs": before_refs,
-            "pages": 1,
-            "coverage": "complete",
-            "limitations": [],
-            "source": "github:branches",
-            "provenance": provenance
-        }
 
         def verifier(request):
             required = {
