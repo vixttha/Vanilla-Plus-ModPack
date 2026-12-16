@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "operation": "complete_initial_arch_observation",
+  "target_repository": "vixttha/Vanilla-Plus-ModPack",
+  "target_repository_id": 1496184774,
+  "target_branch": "A.R.C.H",
+  "adapter_branch": "A.R.C.H-Install-Adapter",
+  "actor": "vixttha",
+  "expected_default_branch": "main",
+  "expected_main_head": "f5e5cde1a21a46782f4a093ccfb271ad9a216818",
+  "expected_branch_heads": {
+    "A.R.C.H": "3aa4abe249f5f6ca7b7f2be282348fd8cbc28706",
+    "Lydite-Test-Vault": "fed64e7e1527ab142fb8f893353647c32c4013e2",
+    "Veraphify": "1c2ef30af66f4c118022aac911311e05990d4698",
+    "main": "f5e5cde1a21a46782f4a093ccfb271ad9a216818",
+    "mod-list-discussion": "cfeae95cfea5d4b7b7a689decfe2e24d0bdba9a3",
+    "readme-hq": "402e28b6c963be3150c20b1241e96d4a73d2f9b3"
+  },
+  "expected_arch_bootstrap_head": "3aa4abe249f5f6ca7b7f2be282348fd8cbc28706",
+  "source_repository": "vixttha/A.R.C.H-Active-Retired-Continuous-History",
+  "source_commit": "bb83501c4519a69084a02c4f88edb57e5949c197",
+  "source_version": "v0.0.1.7",
+  "observation_authorization": "Owner explicitly authorizes one complete, read-only GitHub branch inventory observation after installing A.R.C.H v0.0.1.7, solely to populate the new A.R.C.H branch's initial repository records and verify the installed consumer. Do not classify other branches, assign workspace memberships or write to any other ref.",
+  "observation_authority_reference": "owner-approval:2026-12-16:Vanilla-Plus-ModPack:A.R.C.H:initial-observation",
+  "initial_install_workflow_run_id": 49907686595,
+  "prior_attempt_finding": "The official install_consumer operation successfully created and pushed the bootstrap branch. The first observation attempt stopped before publishing because the snapshot omitted the required top-level source field. This observation-only operation supplies the complete required snapshot; it does not reinstall or overwrite A.R.C.H.",
+  "constraints": [
+    "Do not call install_consumer again.",
+    "Do not overwrite or recreate A.R.C.H.",
+    "Do not change main or any pre-existing branch.",
+    "Do not classify branches or assign workspace memberships.",
+    "Do not update this adapter branch after the observation.",
+    "No automatic retries, merges, releases or advanced qualification."
+  ]
+}
