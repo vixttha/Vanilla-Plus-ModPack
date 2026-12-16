@@ -29,19 +29,39 @@
           "path": "history/events/evt_4e2c570848f9435d9d84e4ad1a5e61c0.json",
           "recorded_at": "2026-12-16T21:24:19Z",
           "source": "github:branches"
+        },
+        {
+          "after": {
+            "name": "A.R.C.H",
+            "presence": "present",
+            "tip": "6025b8ca16b8ea1826a67394e1ea918471987de9"
+          },
+          "before": {
+            "name": "A.R.C.H",
+            "presence": "present",
+            "tip": "3aa4abe249f5f6ca7b7f2be282348fd8cbc28706"
+          },
+          "chronology": "occurrence_unavailable",
+          "id": "evt_ed54ca0bab4848c4a4a1026d175774c4",
+          "kind": "tip_changed",
+          "observation_path": "observations/runs/obs_e6deec7f22834a669fea77e602fb0591.json",
+          "occurred_at": null,
+          "path": "history/events/evt_ed54ca0bab4848c4a4a1026d175774c4.json",
+          "recorded_at": "2026-12-16T22:11:47Z",
+          "source": "github:branches"
         }
       ],
       "id": "br_8ae1fc892073407fbc35e8309067f6dd",
       "identity_state": "observed",
       "integration": "Unknown",
-      "last_observation": "obs_cf52320fd6894360b0de9db19894c3dc",
-      "last_observed_tip_change_at": "2026-12-16T21:24:19Z",
-      "last_seen": "2026-12-16T21:24:19Z",
+      "last_observation": "obs_e6deec7f22834a669fea77e602fb0591",
+      "last_observed_tip_change_at": "2026-12-16T22:11:47Z",
+      "last_seen": "2026-12-16T22:11:47Z",
       "name": "A.R.C.H",
       "observation_coverage": "complete",
       "observation_limitations": [],
-      "observation_path": "observations/runs/obs_cf52320fd6894360b0de9db19894c3dc.json",
-      "observation_recorded_at": "2026-12-16T21:24:19Z",
+      "observation_path": "observations/runs/obs_e6deec7f22834a669fea77e602fb0591.json",
+      "observation_recorded_at": "2026-12-16T22:11:47Z",
       "observation_source": "github:branches",
       "observed_activity": null,
       "possible_predecessors": [],
@@ -55,12 +75,12 @@
       "restrictions": "Unknown",
       "schema_version": 1,
       "source_reference": {
-        "commit": "3aa4abe249f5f6ca7b7f2be282348fd8cbc28706",
+        "commit": "6025b8ca16b8ea1826a67394e1ea918471987de9",
         "reachability": "unverified",
         "repository": "vixttha/Vanilla-Plus-ModPack"
       },
       "system_branch": true,
-      "tip": "3aa4abe249f5f6ca7b7f2be282348fd8cbc28706"
+      "tip": "6025b8ca16b8ea1826a67394e1ea918471987de9"
     },
     {
       "activity": "Unknown",
@@ -91,19 +111,39 @@
           "path": "history/events/evt_00ca9bf1403b4e50a158ef7578a4c992.json",
           "recorded_at": "2026-12-16T21:24:19Z",
           "source": "github:branches"
+        },
+        {
+          "after": {
+            "name": "A.R.C.H-Install-Adapter",
+            "presence": "present",
+            "tip": "57a40270b2033ed01923c165bc7a15e51fe11bdd"
+          },
+          "before": {
+            "name": "A.R.C.H-Install-Adapter",
+            "presence": "present",
+            "tip": "bfd0af4367a1e99e3ae711177729fa54adefd0b4"
+          },
+          "chronology": "occurrence_unavailable",
+          "id": "evt_8969592dcbe642e2b6674d6312caacc3",
+          "kind": "tip_changed",
+          "observation_path": "observations/runs/obs_e6deec7f22834a669fea77e602fb0591.json",
+          "occurred_at": null,
+          "path": "history/events/evt_8969592dcbe642e2b6674d6312caacc3.json",
+          "recorded_at": "2026-12-16T22:11:47Z",
+          "source": "github:branches"
         }
       ],
       "id": "br_aca0e6ebc44c4573b91bc2f371c72f35",
       "identity_state": "observed",
       "integration": "Unknown",
-      "last_observation": "obs_cf52320fd6894360b0de9db19894c3dc",
-      "last_observed_tip_change_at": "2026-12-16T21:24:19Z",
-      "last_seen": "2026-12-16T21:24:19Z",
+      "last_observation": "obs_e6deec7f22834a669fea77e602fb0591",
+      "last_observed_tip_change_at": "2026-12-16T22:11:47Z",
+      "last_seen": "2026-12-16T22:11:47Z",
       "name": "A.R.C.H-Install-Adapter",
       "observation_coverage": "complete",
       "observation_limitations": [],
-      "observation_path": "observations/runs/obs_cf52320fd6894360b0de9db19894c3dc.json",
-      "observation_recorded_at": "2026-12-16T21:24:19Z",
+      "observation_path": "observations/runs/obs_e6deec7f22834a669fea77e602fb0591.json",
+      "observation_recorded_at": "2026-12-16T22:11:47Z",
       "observation_source": "github:branches",
       "observed_activity": null,
       "possible_predecessors": [],
@@ -117,12 +157,12 @@
       "restrictions": "Unknown",
       "schema_version": 1,
       "source_reference": {
-        "commit": "bfd0af4367a1e99e3ae711177729fa54adefd0b4",
+        "commit": "57a40270b2033ed01923c165bc7a15e51fe11bdd",
         "reachability": "unverified",
         "repository": "vixttha/Vanilla-Plus-ModPack"
       },
       "system_branch": false,
-      "tip": "bfd0af4367a1e99e3ae711177729fa54adefd0b4"
+      "tip": "57a40270b2033ed01923c165bc7a15e51fe11bdd"
     },
     {
       "activity": "Unknown",
@@ -158,14 +198,14 @@
       "id": "br_42f06b39d9a043cdb39624ed9870dd46",
       "identity_state": "observed",
       "integration": "Unknown",
-      "last_observation": "obs_cf52320fd6894360b0de9db19894c3dc",
+      "last_observation": "obs_e6deec7f22834a669fea77e602fb0591",
       "last_observed_tip_change_at": "2026-12-16T21:24:19Z",
-      "last_seen": "2026-12-16T21:24:19Z",
+      "last_seen": "2026-12-16T22:11:47Z",
       "name": "Lydite-Test-Vault",
       "observation_coverage": "complete",
       "observation_limitations": [],
-      "observation_path": "observations/runs/obs_cf52320fd6894360b0de9db19894c3dc.json",
-      "observation_recorded_at": "2026-12-16T21:24:19Z",
+      "observation_path": "observations/runs/obs_e6deec7f22834a669fea77e602fb0591.json",
+      "observation_recorded_at": "2026-12-16T22:11:47Z",
       "observation_source": "github:branches",
       "observed_activity": null,
       "possible_predecessors": [],
@@ -220,14 +260,14 @@
       "id": "br_c4bf2ff1953e4867962fd4a7b46176fa",
       "identity_state": "observed",
       "integration": "Unknown",
-      "last_observation": "obs_cf52320fd6894360b0de9db19894c3dc",
+      "last_observation": "obs_e6deec7f22834a669fea77e602fb0591",
       "last_observed_tip_change_at": "2026-12-16T21:24:19Z",
-      "last_seen": "2026-12-16T21:24:19Z",
+      "last_seen": "2026-12-16T22:11:47Z",
       "name": "main",
       "observation_coverage": "complete",
       "observation_limitations": [],
-      "observation_path": "observations/runs/obs_cf52320fd6894360b0de9db19894c3dc.json",
-      "observation_recorded_at": "2026-12-16T21:24:19Z",
+      "observation_path": "observations/runs/obs_e6deec7f22834a669fea77e602fb0591.json",
+      "observation_recorded_at": "2026-12-16T22:11:47Z",
       "observation_source": "github:branches",
       "observed_activity": null,
       "possible_predecessors": [],
@@ -282,14 +322,14 @@
       "id": "br_2d6c14aa0d5f488a88faae98f5e11ea7",
       "identity_state": "observed",
       "integration": "Unknown",
-      "last_observation": "obs_cf52320fd6894360b0de9db19894c3dc",
+      "last_observation": "obs_e6deec7f22834a669fea77e602fb0591",
       "last_observed_tip_change_at": "2026-12-16T21:24:19Z",
-      "last_seen": "2026-12-16T21:24:19Z",
+      "last_seen": "2026-12-16T22:11:47Z",
       "name": "mod-list-discussion",
       "observation_coverage": "complete",
       "observation_limitations": [],
-      "observation_path": "observations/runs/obs_cf52320fd6894360b0de9db19894c3dc.json",
-      "observation_recorded_at": "2026-12-16T21:24:19Z",
+      "observation_path": "observations/runs/obs_e6deec7f22834a669fea77e602fb0591.json",
+      "observation_recorded_at": "2026-12-16T22:11:47Z",
       "observation_source": "github:branches",
       "observed_activity": null,
       "possible_predecessors": [],
@@ -339,19 +379,39 @@
           "path": "history/events/evt_63e9cb682f854dc2bd4f6f27d5b6d0b0.json",
           "recorded_at": "2026-12-16T21:24:19Z",
           "source": "github:branches"
+        },
+        {
+          "after": {
+            "name": "readme-hq",
+            "presence": "present",
+            "tip": "880e7c380f633b7c72bd3e95cf00863c3bde8a34"
+          },
+          "before": {
+            "name": "readme-hq",
+            "presence": "present",
+            "tip": "402e28b6c963be3150c20b1241e96d4a73d2f9b3"
+          },
+          "chronology": "occurrence_unavailable",
+          "id": "evt_0ba1c20472934e958cd6590e96239cd1",
+          "kind": "tip_changed",
+          "observation_path": "observations/runs/obs_e6deec7f22834a669fea77e602fb0591.json",
+          "occurred_at": null,
+          "path": "history/events/evt_0ba1c20472934e958cd6590e96239cd1.json",
+          "recorded_at": "2026-12-16T22:11:47Z",
+          "source": "github:branches"
         }
       ],
       "id": "br_63a8a42c9c9e494e986431223b164a3d",
       "identity_state": "observed",
       "integration": "Unknown",
-      "last_observation": "obs_cf52320fd6894360b0de9db19894c3dc",
-      "last_observed_tip_change_at": "2026-12-16T21:24:19Z",
-      "last_seen": "2026-12-16T21:24:19Z",
+      "last_observation": "obs_e6deec7f22834a669fea77e602fb0591",
+      "last_observed_tip_change_at": "2026-12-16T22:11:47Z",
+      "last_seen": "2026-12-16T22:11:47Z",
       "name": "readme-hq",
       "observation_coverage": "complete",
       "observation_limitations": [],
-      "observation_path": "observations/runs/obs_cf52320fd6894360b0de9db19894c3dc.json",
-      "observation_recorded_at": "2026-12-16T21:24:19Z",
+      "observation_path": "observations/runs/obs_e6deec7f22834a669fea77e602fb0591.json",
+      "observation_recorded_at": "2026-12-16T22:11:47Z",
       "observation_source": "github:branches",
       "observed_activity": null,
       "possible_predecessors": [],
@@ -365,12 +425,12 @@
       "restrictions": "Unknown",
       "schema_version": 1,
       "source_reference": {
-        "commit": "402e28b6c963be3150c20b1241e96d4a73d2f9b3",
+        "commit": "880e7c380f633b7c72bd3e95cf00863c3bde8a34",
         "reachability": "unverified",
         "repository": "vixttha/Vanilla-Plus-ModPack"
       },
       "system_branch": false,
-      "tip": "402e28b6c963be3150c20b1241e96d4a73d2f9b3"
+      "tip": "880e7c380f633b7c72bd3e95cf00863c3bde8a34"
     },
     {
       "activity": "Unknown",
@@ -406,14 +466,14 @@
       "id": "br_48cc40f90c7b41648056500731899710",
       "identity_state": "observed",
       "integration": "Unknown",
-      "last_observation": "obs_cf52320fd6894360b0de9db19894c3dc",
+      "last_observation": "obs_e6deec7f22834a669fea77e602fb0591",
       "last_observed_tip_change_at": "2026-12-16T21:24:19Z",
-      "last_seen": "2026-12-16T21:24:19Z",
+      "last_seen": "2026-12-16T22:11:47Z",
       "name": "Veraphify",
       "observation_coverage": "complete",
       "observation_limitations": [],
-      "observation_path": "observations/runs/obs_cf52320fd6894360b0de9db19894c3dc.json",
-      "observation_recorded_at": "2026-12-16T21:24:19Z",
+      "observation_path": "observations/runs/obs_e6deec7f22834a669fea77e602fb0591.json",
+      "observation_recorded_at": "2026-12-16T22:11:47Z",
       "observation_source": "github:branches",
       "observed_activity": null,
       "possible_predecessors": [],
@@ -435,7 +495,7 @@
       "tip": "1c2ef30af66f4c118022aac911311e05990d4698"
     }
   ],
-  "canonical_digest": "e585dd40ce28f2bc7017e8873d9a853011824a9b520ab25ec0bf9f0da69545bd",
+  "canonical_digest": "46131f4ac648686af65089279d77317b1cbc4c19c3fef3dab30d0b266cc5d7ed",
   "counts": {
     "absent": 0,
     "present": 7,
@@ -444,40 +504,40 @@
   },
   "coverage": "complete",
   "freshness": "fresh",
-  "generated_at": "2026-12-16T21:24:19Z",
+  "generated_at": "2026-12-16T22:11:47Z",
   "installed_source_revision": "bb83501c4519a69084a02c4f88edb57e5949c197",
   "investigation": {
-    "history_count": 7,
-    "latest_event_path": "history/events/evt_b0c19c7077674f29b22faa3956cc98fc.json",
+    "history_count": 10,
+    "latest_event_path": "history/events/evt_ed54ca0bab4848c4a4a1026d175774c4.json",
     "latest_receipt_path": null,
     "latest_request_path": null,
     "pending": [],
     "receipt_count": 0,
     "request_count": 0
   },
-  "last_observed_at": "2026-12-16T21:24:19Z",
-  "last_successful_observation_at": "2026-12-16T21:24:19Z",
-  "last_successful_observation_id": "obs_cf52320fd6894360b0de9db19894c3dc",
+  "last_observed_at": "2026-12-16T22:11:47Z",
+  "last_successful_observation_at": "2026-12-16T22:11:47Z",
+  "last_successful_observation_id": "obs_e6deec7f22834a669fea77e602fb0591",
   "limitations": [],
   "observation_configuration": {
     "host_schedule_activation": "unverified",
     "interval_seconds": null,
     "mode": "manual"
   },
-  "observation_id": "obs_cf52320fd6894360b0de9db19894c3dc",
-  "observation_path": "observations/runs/obs_cf52320fd6894360b0de9db19894c3dc.json",
+  "observation_id": "obs_e6deec7f22834a669fea77e602fb0591",
+  "observation_path": "observations/runs/obs_e6deec7f22834a669fea77e602fb0591.json",
   "observation_provenance": {
     "activity": {},
-    "completed_at": "2026-12-16T21:24:19Z",
+    "completed_at": "2026-12-16T22:11:47Z",
     "metadata": {
       "activity": "not_requested",
       "integration": "not_requested",
       "release": "not_requested"
     },
     "permission_scope": "authorized_visible",
-    "reference": "GitHub REST branches API cross-checked against the target repository bare Git refs; authority: owner-approval:2026-12-16:Vanilla-Plus-ModPack:A.R.C.H:initial-observation; actor: vixttha; request digest: 941d14ef2519f8ed689543c74fabd8a49909141947f3df84e4b914f113c8da6f",
+    "reference": "GitHub REST branches API cross-checked against the target repository bare Git refs; authority: owner-approval:2026-12-16:Vanilla-Plus-ModPack:A.R.C.H:final-observation-refresh; actor: vixttha; request digest: 4c0d0940c14ef3015fbddfe22d5b3b9adf305b1e35ef9ac92e433cc1ed754dd0",
     "scope": "visible_repository_heads",
-    "started_at": "2026-12-16T21:24:19Z"
+    "started_at": "2026-12-16T22:11:47Z"
   },
   "observation_source": "github:branches",
   "operational_status": {
@@ -488,7 +548,7 @@
   },
   "repository": "vixttha/Vanilla-Plus-ModPack",
   "repository_id": "repo_dc5e953213f748e0947ec4fa071f4d23",
-  "source_head": "3aa4abe249f5f6ca7b7f2be282348fd8cbc28706",
+  "source_head": "6025b8ca16b8ea1826a67394e1ea918471987de9",
   "stale_after_seconds": 604800,
   "view_version": 1
 }

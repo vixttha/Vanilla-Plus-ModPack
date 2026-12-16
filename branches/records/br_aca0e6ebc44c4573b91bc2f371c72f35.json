@@ -7,8 +7,8 @@
   "id": "br_aca0e6ebc44c4573b91bc2f371c72f35",
   "identity_state": "observed",
   "integration": "Unknown",
-  "last_observation": "obs_cf52320fd6894360b0de9db19894c3dc",
-  "last_seen": "2026-12-16T21:24:19Z",
+  "last_observation": "obs_e6deec7f22834a669fea77e602fb0591",
+  "last_seen": "2026-12-16T22:11:47Z",
   "name": "A.R.C.H-Install-Adapter",
   "possible_predecessors": [],
   "presence": "present",
@@ -18,5 +18,5 @@
   "restrictions": "Unknown",
   "schema_version": 1,
   "system_branch": false,
-  "tip": "bfd0af4367a1e99e3ae711177729fa54adefd0b4"
+  "tip": "57a40270b2033ed01923c165bc7a15e51fe11bdd"
 }

@@ -7,8 +7,8 @@
   "id": "br_63a8a42c9c9e494e986431223b164a3d",
   "identity_state": "observed",
   "integration": "Unknown",
-  "last_observation": "obs_cf52320fd6894360b0de9db19894c3dc",
-  "last_seen": "2026-12-16T21:24:19Z",
+  "last_observation": "obs_e6deec7f22834a669fea77e602fb0591",
+  "last_seen": "2026-12-16T22:11:47Z",
   "name": "readme-hq",
   "possible_predecessors": [],
   "presence": "present",
@@ -18,5 +18,5 @@
   "restrictions": "Unknown",
   "schema_version": 1,
   "system_branch": false,
-  "tip": "402e28b6c963be3150c20b1241e96d4a73d2f9b3"
+  "tip": "880e7c380f633b7c72bd3e95cf00863c3bde8a34"
 }
