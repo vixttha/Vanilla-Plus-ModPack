@@ -1,0 +1,21 @@
+{
+  "id": "FEAT-009",
+  "slug": "individual-player-skills",
+  "title": "Individual player skills",
+  "owner_status": "approved",
+  "description": "Allow each player to develop skills through their own gameplay activities.",
+  "categories": [
+    "CAT-017",
+    "CAT-018"
+  ],
+  "candidate_mods": [
+    "MOD-000008"
+  ],
+  "acceptance": [
+    "Skills must be individual to each player.",
+    "Progression and balance must be configurable or documented."
+  ],
+  "open_questions": [
+    "Which skills and progression effects fit Vanilla+?"
+  ]
+}

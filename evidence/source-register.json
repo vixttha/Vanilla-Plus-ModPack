@@ -1,0 +1,117 @@
+{
+  "schema_version": 1,
+  "mod_sources": [
+    {
+      "mod_id": "MOD-000001",
+      "name": "Xaero's Minimap",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/xaeros-minimap",
+      "source_type": "official_project_listing",
+      "last_checked": "2026-12-14",
+      "status": "refresh_required"
+    },
+    {
+      "mod_id": "MOD-000002",
+      "name": "Xaero's World Map",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/xaeros-world-map",
+      "source_type": "official_project_listing",
+      "last_checked": "2026-12-14",
+      "status": "refresh_required"
+    },
+    {
+      "mod_id": "MOD-000003",
+      "name": "Tree Harvester",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/tree-harvester",
+      "source_type": "official_project_listing",
+      "last_checked": "2026-12-14",
+      "status": "refresh_required"
+    },
+    {
+      "mod_id": "MOD-000004",
+      "name": "Ore Harvester",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/ore-harvester",
+      "source_type": "official_project_listing",
+      "last_checked": "2026-12-14",
+      "status": "refresh_required"
+    },
+    {
+      "mod_id": "MOD-000005",
+      "name": "Better X-Ray",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/better-xray",
+      "source_type": "official_project_listing",
+      "last_checked": "2026-12-14",
+      "status": "refresh_required"
+    },
+    {
+      "mod_id": "MOD-000006",
+      "name": "Better Statistics Screen",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/betterstats",
+      "source_type": "official_project_listing",
+      "last_checked": "2026-12-14",
+      "status": "refresh_required"
+    },
+    {
+      "mod_id": "MOD-000007",
+      "name": "Player Profiles",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/player-profiles",
+      "source_type": "official_project_listing",
+      "last_checked": "2026-12-14",
+      "status": "refresh_required"
+    },
+    {
+      "mod_id": "MOD-000008",
+      "name": "Experience Skills",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/experience-skills",
+      "source_type": "official_project_listing",
+      "last_checked": "2026-12-14",
+      "status": "refresh_required"
+    },
+    {
+      "mod_id": "MOD-000009",
+      "name": "Tab Info",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/tab-info",
+      "source_type": "official_project_listing",
+      "last_checked": "2026-12-14",
+      "status": "refresh_required"
+    },
+    {
+      "mod_id": "MOD-000010",
+      "name": "Sodium",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/sodium",
+      "source_type": "official_project_listing",
+      "last_checked": "2026-12-14",
+      "status": "refresh_required"
+    },
+    {
+      "mod_id": "MOD-000011",
+      "name": "Just Enough Items (JEI)",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/jei",
+      "source_type": "official_project_listing",
+      "last_checked": "2026-12-14",
+      "status": "refresh_required"
+    },
+    {
+      "mod_id": "MOD-000012",
+      "name": "Collective",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/collective",
+      "source_type": "official_project_listing",
+      "last_checked": "2026-12-14",
+      "status": "refresh_required"
+    },
+    {
+      "mod_id": "MOD-000013",
+      "name": "All-in-One VeinMiner & TreeFeller",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/all-in-one-veinminer",
+      "source_type": "official_project_listing",
+      "last_checked": "2026-12-14",
+      "status": "refresh_required"
+    }
+  ],
+  "architecture_sources": [
+    {
+      "name": "BNAI BP-02 Persistent knowledge catalog",
+      "url": "https://github.com/vixttha/BNAI-Branch-native-agent-infrastructure/blob/d74ef6446c0f23ed5e2b54745ab59bc6b76dd5c8/docs/implementation-patterns/blueprints.md",
+      "source_commit": "d74ef6446c0f23ed5e2b54745ab59bc6b76dd5c8",
+      "checked_on": "2026-12-16"
+    }
+  ]
+}

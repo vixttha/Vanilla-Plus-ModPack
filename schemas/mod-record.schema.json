@@ -1,0 +1,53 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "id",
+    "name",
+    "project_url",
+    "categories",
+    "decision",
+    "compatibility",
+    "research_status"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "id": {
+      "pattern": "^MOD-[0-9]{6}$"
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "project_url": {
+      "type": "string",
+      "format": "uri"
+    },
+    "categories": {
+      "type": "array",
+      "items": {
+        "pattern": "^CAT-[0-9]{3}$"
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "decision": {
+      "enum": [
+        "confirmed",
+        "possible",
+        "denied"
+      ]
+    },
+    "research_status": {
+      "enum": [
+        "refresh_required",
+        "current",
+        "blocked"
+      ]
+    }
+  },
+  "additionalProperties": true
+}

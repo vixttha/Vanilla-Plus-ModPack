@@ -1,0 +1,17 @@
+{
+  "id": "FEAT-012",
+  "slug": "latest-stable-minecraft",
+  "title": "Latest compatible stable Minecraft",
+  "owner_status": "approved",
+  "description": "Prefer the latest stable Minecraft version when the required Vanilla+ mods and loader support it.",
+  "categories": [
+    "CAT-003",
+    "CAT-036"
+  ],
+  "candidate_mods": [],
+  "acceptance": [
+    "Do not update to an incompatible or untested version.",
+    "Preserve a verified playable baseline while researching upgrades."
+  ],
+  "open_questions": []
+}

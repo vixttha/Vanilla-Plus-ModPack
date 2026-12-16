@@ -1,0 +1,20 @@
+{
+  "id": "FEAT-003",
+  "slug": "full-screen-world-map",
+  "title": "Full-screen world map",
+  "owner_status": "proposed",
+  "description": "Optional complement to the minimap for viewing explored terrain.",
+  "categories": [
+    "CAT-020",
+    "CAT-021"
+  ],
+  "candidate_mods": [
+    "MOD-000002"
+  ],
+  "acceptance": [
+    "Must not duplicate or conflict with the selected minimap."
+  ],
+  "open_questions": [
+    "Is a separate world map wanted, or is the minimap sufficient?"
+  ]
+}

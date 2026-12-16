@@ -1,0 +1,24 @@
+{
+  "id": "FEAT-004",
+  "slug": "instant-tree-harvesting",
+  "title": "Instant whole-tree harvesting",
+  "owner_status": "approved",
+  "description": "Breaking one appropriate tree block should harvest the connected tree immediately.",
+  "categories": [
+    "CAT-006",
+    "CAT-012"
+  ],
+  "candidate_mods": [
+    "MOD-000003",
+    "MOD-000013"
+  ],
+  "acceptance": [
+    "Whole-tree behavior must be demonstrated in a test world.",
+    "Configuration, activation and durability behavior must be documented."
+  ],
+  "open_questions": [
+    "Should harvesting require an axe?",
+    "How should tool durability be consumed?",
+    "How should player-built wooden structures be protected?"
+  ]
+}

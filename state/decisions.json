@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "decisions": [
+    {
+      "id": "OD-001",
+      "status": "approved",
+      "decision": "Quality of life plus small gameplay expansions.",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "OD-002",
+      "status": "approved",
+      "decision": "Research Forge, NeoForge and Fabric before choosing.",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "OD-003",
+      "status": "approved",
+      "decision": "Include individual statistics, profiles and skills as desired player systems.",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "OD-004",
+      "status": "approved",
+      "decision": "Instant whole-tree harvesting and vein mining.",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "OD-005",
+      "status": "approved",
+      "decision": "X-ray is an optional utility.",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "OD-006",
+      "status": "approved",
+      "decision": "Public multiplayer where server rules and technical requirements permit.",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "OD-007",
+      "status": "approved",
+      "decision": "Maintain a permanent Mod List Discussion branch.",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "OD-008",
+      "status": "approved",
+      "decision": "Maintain Confirmed, Possible and 100% Denied mod views.",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "OD-009",
+      "status": "approved",
+      "decision": "Every mod has a reusable record with inclusion and exclusion arguments.",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "OD-010",
+      "status": "approved",
+      "decision": "Preserve research and decisions for future sessions and agents.",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "OD-011",
+      "status": "approved",
+      "decision": "Use verified sources.",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "OD-012",
+      "status": "superseded",
+      "decision": "Initial planning-only restriction was superseded by the owner's explicit branch-construction authorization.",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "OD-013",
+      "status": "approved",
+      "decision": "External catalogs may be consulted on a task-scoped basis; no embedded dependency or peer-specific binding.",
+      "date": "2026-12-16"
+    }
+  ]
+}

@@ -1,0 +1,185 @@
+{
+  "schema_version": 1,
+  "categories": [
+    {
+      "id": "CAT-001",
+      "name": "Performance and FPS",
+      "description": "Frame rate, rendering efficiency and client performance."
+    },
+    {
+      "id": "CAT-002",
+      "name": "Memory optimization",
+      "description": "Memory use, allocation and garbage-collection behavior."
+    },
+    {
+      "id": "CAT-003",
+      "name": "Bug fixes and stability",
+      "description": "Vanilla bug fixes, crash prevention and stability."
+    },
+    {
+      "id": "CAT-004",
+      "name": "Dependencies and libraries",
+      "description": "Shared libraries required by other mods."
+    },
+    {
+      "id": "CAT-005",
+      "name": "Loading and startup",
+      "description": "Launch time, world loading and startup behavior."
+    },
+    {
+      "id": "CAT-006",
+      "name": "Tree harvesting",
+      "description": "Whole-tree harvesting and tree-related gathering."
+    },
+    {
+      "id": "CAT-007",
+      "name": "Vein mining",
+      "description": "Connected-ore harvesting and mining convenience."
+    },
+    {
+      "id": "CAT-008",
+      "name": "Resource discovery",
+      "description": "Ore visibility, highlighting and discovery utilities."
+    },
+    {
+      "id": "CAT-009",
+      "name": "Inventory management",
+      "description": "Inventory movement, sorting and management."
+    },
+    {
+      "id": "CAT-010",
+      "name": "Storage improvements",
+      "description": "Containers, storage access and organization."
+    },
+    {
+      "id": "CAT-011",
+      "name": "Crafting and recipes",
+      "description": "Recipe lookup, crafting and recipe-book improvements."
+    },
+    {
+      "id": "CAT-012",
+      "name": "Tools and equipment",
+      "description": "Tool behavior, durability and equipment utilities."
+    },
+    {
+      "id": "CAT-013",
+      "name": "Farming and harvesting",
+      "description": "Crops, farming, food production and harvesting."
+    },
+    {
+      "id": "CAT-014",
+      "name": "Fishing and cooking",
+      "description": "Fishing, food preparation and cooking."
+    },
+    {
+      "id": "CAT-015",
+      "name": "Individual statistics",
+      "description": "Per-player statistics and gameplay records."
+    },
+    {
+      "id": "CAT-016",
+      "name": "Player profiles and identity",
+      "description": "Player profiles, identity and personal records."
+    },
+    {
+      "id": "CAT-017",
+      "name": "Player skills and attributes",
+      "description": "Skills, attributes and activity-based progression."
+    },
+    {
+      "id": "CAT-018",
+      "name": "Achievements and milestones",
+      "description": "Achievements, milestones and accomplishments."
+    },
+    {
+      "id": "CAT-019",
+      "name": "Death and item recovery",
+      "description": "Death locations, graves and item recovery."
+    },
+    {
+      "id": "CAT-020",
+      "name": "Minimap and world map",
+      "description": "Local maps, world maps and map interfaces."
+    },
+    {
+      "id": "CAT-021",
+      "name": "Waypoints and navigation",
+      "description": "Waypoints, coordinates and navigation tools."
+    },
+    {
+      "id": "CAT-022",
+      "name": "Transportation",
+      "description": "Boats, minecarts, horses and travel improvements."
+    },
+    {
+      "id": "CAT-023",
+      "name": "World generation",
+      "description": "Terrain, biomes, caves and world-generation changes."
+    },
+    {
+      "id": "CAT-024",
+      "name": "Structures and exploration",
+      "description": "Structures, dungeons, ruins and exploration."
+    },
+    {
+      "id": "CAT-025",
+      "name": "Villages and villagers",
+      "description": "Villager behavior, villages and trading."
+    },
+    {
+      "id": "CAT-026",
+      "name": "Animals and wildlife",
+      "description": "Animals, wildlife and mob behavior."
+    },
+    {
+      "id": "CAT-027",
+      "name": "Graphics and shaders",
+      "description": "Visual rendering, shaders and graphical presentation."
+    },
+    {
+      "id": "CAT-028",
+      "name": "Animations and particles",
+      "description": "Entity animation, movement and particle effects."
+    },
+    {
+      "id": "CAT-029",
+      "name": "Sound and atmosphere",
+      "description": "Ambient sound, acoustics and atmosphere."
+    },
+    {
+      "id": "CAT-030",
+      "name": "Building and decoration",
+      "description": "Building blocks, decoration and placement."
+    },
+    {
+      "id": "CAT-031",
+      "name": "HUD and interfaces",
+      "description": "Heads-up displays, menus and interface improvements."
+    },
+    {
+      "id": "CAT-032",
+      "name": "Accessibility",
+      "description": "Accessibility, readability and input accommodations."
+    },
+    {
+      "id": "CAT-033",
+      "name": "Multiplayer utilities",
+      "description": "Multiplayer-specific convenience and information."
+    },
+    {
+      "id": "CAT-034",
+      "name": "Communication and social features",
+      "description": "Communication, chat and social interactions."
+    },
+    {
+      "id": "CAT-035",
+      "name": "Backups and world management",
+      "description": "World backups, save management and recovery."
+    },
+    {
+      "id": "CAT-036",
+      "name": "Configuration and customization",
+      "description": "User settings, configuration and optional behavior."
+    }
+  ]
+}

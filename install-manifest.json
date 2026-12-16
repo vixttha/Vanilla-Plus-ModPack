@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "workspace": "Vanilla Plus ModPack — Mod List Discussion",
+  "workspace_version": "v0.0.1",
+  "target_repository": "vixttha/Vanilla-Plus-ModPack",
+  "target_repository_id": 1496184774,
+  "canonical_branch": "mod-list-discussion",
+  "empty_baseline_commit": "48bc2c7a191eff681616845d20d0c9c6803a79f3",
+  "created_at": "2026-12-16",
+  "architecture": {
+    "methodology": "BNAI",
+    "reference_repository": "vixttha/BNAI-Branch-native-agent-infrastructure",
+    "reference_version": "v0.0.0.7",
+    "reference_commit": "d74ef6446c0f23ed5e2b54745ab59bc6b76dd5c8",
+    "blueprint": "BP-02 — Persistent knowledge catalog",
+    "composition": [
+      1,
+      2,
+      3
+    ],
+    "patterns": [
+      "RIP-01",
+      "RIP-03",
+      "RIP-04",
+      "RIP-08",
+      "RIP-11"
+    ],
+    "branch_pattern": "A — Dedicated independent branch"
+  },
+  "storage": {
+    "canonical_records": [
+      "state/mods/",
+      "state/features/",
+      "state/categories.json",
+      "state/decisions.json"
+    ],
+    "derived_views": [
+      "CONFIRMED.md",
+      "POSSIBLE.md",
+      "DENIED.md",
+      "MOD-CATALOG.md",
+      "FEATURE-COVERAGE.md"
+    ],
+    "search": "GitHub repository search; no custom CLI"
+  },
+  "external_catalog_policy": {
+    "mode": "agent-mediated, task-scoped consultation only",
+    "mandatory_dependencies": [],
+    "embedded_peer_bindings": false,
+    "canonical_ownership": "This workspace owns its mod, feature, decision, compatibility and evidence records."
+  },
+  "scope": {
+    "mod_installation": "not_authorized_by_this_branch",
+    "public_release": "not_authorized",
+    "loader_selection": "undecided",
+    "project_license": "not_selected"
+  }
+}

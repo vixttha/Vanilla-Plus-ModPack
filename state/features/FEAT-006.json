@@ -1,0 +1,21 @@
+{
+  "id": "FEAT-006",
+  "slug": "optional-xray",
+  "title": "Optional X-ray utility",
+  "owner_status": "approved",
+  "description": "Make X-ray available as an optional utility, not a default gameplay requirement.",
+  "categories": [
+    "CAT-008",
+    "CAT-036"
+  ],
+  "candidate_mods": [
+    "MOD-000005"
+  ],
+  "acceptance": [
+    "Must be clearly optional.",
+    "Must not be used on public servers unless their rules explicitly permit it."
+  ],
+  "open_questions": [
+    "Should X-ray be distributed in a separate optional profile or kept as a documented add-on?"
+  ]
+}

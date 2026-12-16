@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "id": "MOD-000004",
+  "name": "Ore Harvester",
+  "aliases": [],
+  "author": "Serilum",
+  "project_url": "https://www.curseforge.com/minecraft/mc-mods/ore-harvester",
+  "curseforge_project_id": null,
+  "categories": [
+    "CAT-007",
+    "CAT-012"
+  ],
+  "desired_features": [
+    "FEAT-005"
+  ],
+  "purpose": "Candidate implementation for Instant vein mining.",
+  "benefits": [
+    "Harvests connected ore veins.",
+    "Offers configurable mining behavior and enchantment-aware handling."
+  ],
+  "risks": [
+    "Changes mining balance and resource acquisition.",
+    "Requires Collective.",
+    "Must be tested with protection and skill systems."
+  ],
+  "vanilla_plus_fit": "candidate_review_required",
+  "decision": "possible",
+  "priority": "High",
+  "inclusion_type": "candidate",
+  "compatibility": {
+    "minecraft_target": "26.4",
+    "current_status": "not_revalidated",
+    "historical_research_date": "2026-12-14",
+    "historical_file_version": "2.2",
+    "previously_observed_loaders": [
+      "Forge",
+      "NeoForge",
+      "Fabric"
+    ],
+    "notes": "Historical research note only. Refresh exact file, file ID, loader, release maturity and dependencies before approval."
+  },
+  "environment": "server",
+  "multiplayer": "Requires compatible server installation.",
+  "dependencies": [
+    "MOD-000012"
+  ],
+  "conflicts": [],
+  "overlaps": [
+    "MOD-000013"
+  ],
+  "alternatives": [
+    "MOD-000013"
+  ],
+  "configuration": {
+    "status": "not_selected",
+    "notes": "No configuration has been approved or tested."
+  },
+  "performance": {
+    "status": "not_measured"
+  },
+  "world_safety": {
+    "status": "not_tested"
+  },
+  "licensing": {
+    "status": "not_assessed_for_distribution",
+    "source": "official project listing must be checked"
+  },
+  "installation": {
+    "status": "not_installed"
+  },
+  "testing": {
+    "status": "not_tested",
+    "combined_runtime": false,
+    "public_multiplayer": false
+  },
+  "evidence": [
+    {
+      "type": "official_project_page",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/ore-harvester",
+      "checked_on": "2026-12-14",
+      "claim": "Project listing used in prior research; exact current file must be refreshed."
+    }
+  ],
+  "research_status": "refresh_required",
+  "last_updated": "2026-12-16"
+}

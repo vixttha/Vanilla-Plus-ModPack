@@ -1,0 +1,25 @@
+{
+  "id": "FEAT-010",
+  "slug": "public-multiplayer-where-permitted",
+  "title": "Public multiplayer where permitted",
+  "owner_status": "approved",
+  "description": "Support use on public multiplayer servers where the server's rules and required server-side installation permit it.",
+  "categories": [
+    "CAT-033",
+    "CAT-034"
+  ],
+  "candidate_mods": [
+    "MOD-000001",
+    "MOD-000002",
+    "MOD-000003",
+    "MOD-000004",
+    "MOD-000009"
+  ],
+  "acceptance": [
+    "Client-only and server-required mods must be distinguished.",
+    "No feature may be described as public-server compatible without checking server requirements and rules."
+  ],
+  "open_questions": [
+    "Which features should remain available when joining an unmodified server?"
+  ]
+}

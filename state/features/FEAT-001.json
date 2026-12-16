@@ -1,0 +1,17 @@
+{
+  "id": "FEAT-001",
+  "slug": "vanilla-plus-scope",
+  "title": "Vanilla+ scope boundary",
+  "owner_status": "approved",
+  "description": "Improve quality of life and add small gameplay expansions while preserving the recognizable vanilla Minecraft experience.",
+  "categories": [
+    "CAT-003",
+    "CAT-036"
+  ],
+  "candidate_mods": [],
+  "acceptance": [
+    "No large-scale conversion into a different game.",
+    "Every addition must have a clear vanilla-compatible purpose."
+  ],
+  "open_questions": []
+}

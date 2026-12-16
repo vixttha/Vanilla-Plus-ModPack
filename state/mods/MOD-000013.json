@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "id": "MOD-000013",
+  "name": "All-in-One VeinMiner & TreeFeller",
+  "aliases": [],
+  "author": "in2bubble",
+  "project_url": "https://www.curseforge.com/minecraft/mc-mods/all-in-one-veinminer",
+  "curseforge_project_id": null,
+  "categories": [
+    "CAT-006",
+    "CAT-007",
+    "CAT-012"
+  ],
+  "desired_features": [
+    "FEAT-004",
+    "FEAT-005"
+  ],
+  "purpose": "Candidate implementation for Instant whole-tree harvesting, Instant vein mining.",
+  "benefits": [
+    "Combines tree harvesting and vein mining in one configurable mod.",
+    "May reduce the number of separate mods and dependencies."
+  ],
+  "risks": [
+    "Overlaps with Tree Harvester and Ore Harvester.",
+    "Additional area-digging features may exceed the desired Vanilla+ scope.",
+    "Must be compared for exact loader and server support."
+  ],
+  "vanilla_plus_fit": "candidate_review_required",
+  "decision": "possible",
+  "priority": "High",
+  "inclusion_type": "candidate",
+  "compatibility": {
+    "minecraft_target": "26.4",
+    "current_status": "not_revalidated",
+    "historical_research_date": "2026-12-14",
+    "historical_file_version": "1.1.9",
+    "previously_observed_loaders": [
+      "Forge"
+    ],
+    "notes": "Historical research note only. Refresh exact file, file ID, loader, release maturity and dependencies before approval."
+  },
+  "environment": "server",
+  "multiplayer": "Requires compatible server installation.",
+  "dependencies": [],
+  "conflicts": [],
+  "overlaps": [
+    "MOD-000003",
+    "MOD-000004"
+  ],
+  "alternatives": [
+    "MOD-000003",
+    "MOD-000004"
+  ],
+  "configuration": {
+    "status": "not_selected",
+    "notes": "No configuration has been approved or tested."
+  },
+  "performance": {
+    "status": "not_measured"
+  },
+  "world_safety": {
+    "status": "not_tested"
+  },
+  "licensing": {
+    "status": "not_assessed_for_distribution",
+    "source": "official project listing must be checked"
+  },
+  "installation": {
+    "status": "not_installed"
+  },
+  "testing": {
+    "status": "not_tested",
+    "combined_runtime": false,
+    "public_multiplayer": false
+  },
+  "evidence": [
+    {
+      "type": "official_project_page",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/all-in-one-veinminer",
+      "checked_on": "2026-12-14",
+      "claim": "Project listing used in prior research; exact current file must be refreshed."
+    }
+  ],
+  "research_status": "refresh_required",
+  "last_updated": "2026-12-16"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "FEAT-007",
+  "slug": "individual-player-statistics",
+  "title": "Individual player statistics",
+  "owner_status": "approved",
+  "description": "Make each player's gameplay statistics and personal records easy to inspect.",
+  "categories": [
+    "CAT-015",
+    "CAT-031"
+  ],
+  "candidate_mods": [
+    "MOD-000006",
+    "MOD-000009"
+  ],
+  "acceptance": [
+    "Statistics must be attributable to the correct player.",
+    "The distinction between vanilla statistics and added statistics must be documented."
+  ],
+  "open_questions": [
+    "Which statistics should be visible in multiplayer?"
+  ]
+}

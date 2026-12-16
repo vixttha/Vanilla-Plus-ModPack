@@ -1,0 +1,23 @@
+{
+  "id": "FEAT-005",
+  "slug": "instant-vein-mining",
+  "title": "Instant vein mining",
+  "owner_status": "approved",
+  "description": "Breaking one ore block should harvest its connected vein immediately.",
+  "categories": [
+    "CAT-007",
+    "CAT-012"
+  ],
+  "candidate_mods": [
+    "MOD-000004",
+    "MOD-000013"
+  ],
+  "acceptance": [
+    "Connected ore harvesting must be demonstrated in a test world.",
+    "Tool, enchantment and durability behavior must be documented."
+  ],
+  "open_questions": [
+    "Should vein size be limited?",
+    "How should tool durability be consumed?"
+  ]
+}

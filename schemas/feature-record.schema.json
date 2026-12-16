@@ -1,0 +1,37 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "id",
+    "slug",
+    "title",
+    "owner_status",
+    "candidate_mods"
+  ],
+  "properties": {
+    "id": {
+      "pattern": "^FEAT-[0-9]{3}$"
+    },
+    "slug": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "owner_status": {
+      "enum": [
+        "approved",
+        "requested",
+        "proposed",
+        "deferred"
+      ]
+    },
+    "candidate_mods": {
+      "type": "array",
+      "items": {
+        "pattern": "^MOD-[0-9]{6}$"
+      }
+    }
+  },
+  "additionalProperties": true
+}

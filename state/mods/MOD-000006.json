@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "id": "MOD-000006",
+  "name": "Better Statistics Screen",
+  "aliases": [],
+  "author": "TheCSDev",
+  "project_url": "https://www.curseforge.com/minecraft/mc-mods/betterstats",
+  "curseforge_project_id": null,
+  "categories": [
+    "CAT-015",
+    "CAT-031"
+  ],
+  "desired_features": [
+    "FEAT-007"
+  ],
+  "purpose": "Candidate implementation for Individual player statistics.",
+  "benefits": [
+    "Improves access to Minecraft's existing statistics.",
+    "Supports a more readable statistics interface."
+  ],
+  "risks": [
+    "Earlier research found no Forge 26.4 file.",
+    "Does not by itself provide a separate profile or skill system."
+  ],
+  "vanilla_plus_fit": "candidate_review_required",
+  "decision": "possible",
+  "priority": "High",
+  "inclusion_type": "candidate",
+  "compatibility": {
+    "minecraft_target": "26.4",
+    "current_status": "not_revalidated",
+    "historical_research_date": "2026-12-14",
+    "historical_file_version": "5.11.0",
+    "previously_observed_loaders": [
+      "NeoForge",
+      "Fabric"
+    ],
+    "notes": "Historical research note only. Refresh exact file, file ID, loader, release maturity and dependencies before approval."
+  },
+  "environment": "client",
+  "multiplayer": "Client interface; exact server statistic availability depends on Minecraft.",
+  "dependencies": [],
+  "conflicts": [],
+  "overlaps": [
+    "MOD-000009"
+  ],
+  "alternatives": [],
+  "configuration": {
+    "status": "not_selected",
+    "notes": "No configuration has been approved or tested."
+  },
+  "performance": {
+    "status": "not_measured"
+  },
+  "world_safety": {
+    "status": "not_tested"
+  },
+  "licensing": {
+    "status": "not_assessed_for_distribution",
+    "source": "official project listing must be checked"
+  },
+  "installation": {
+    "status": "not_installed"
+  },
+  "testing": {
+    "status": "not_tested",
+    "combined_runtime": false,
+    "public_multiplayer": false
+  },
+  "evidence": [
+    {
+      "type": "official_project_page",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/betterstats",
+      "checked_on": "2026-12-14",
+      "claim": "Project listing used in prior research; exact current file must be refreshed."
+    }
+  ],
+  "research_status": "refresh_required",
+  "last_updated": "2026-12-16"
+}

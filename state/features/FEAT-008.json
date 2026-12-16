@@ -1,0 +1,21 @@
+{
+  "id": "FEAT-008",
+  "slug": "individual-player-profiles",
+  "title": "Individual player profiles",
+  "owner_status": "approved",
+  "description": "Give each player an individual profile and persistent identity/history where supported.",
+  "categories": [
+    "CAT-016",
+    "CAT-015"
+  ],
+  "candidate_mods": [
+    "MOD-000007"
+  ],
+  "acceptance": [
+    "Player records must remain associated with the correct player.",
+    "Persistence and privacy behavior must be documented."
+  ],
+  "open_questions": [
+    "Which profile fields are wanted?"
+  ]
+}

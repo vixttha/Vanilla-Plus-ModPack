@@ -1,0 +1,17 @@
+{
+  "id": "FEAT-011",
+  "slug": "loader-research",
+  "title": "Research all three mod loaders",
+  "owner_status": "approved",
+  "description": "Compare Forge, NeoForge and Fabric before selecting the mod loader.",
+  "categories": [
+    "CAT-004",
+    "CAT-036"
+  ],
+  "candidate_mods": [],
+  "acceptance": [
+    "Compare exact 26.4 files, dependencies, maturity and multiplayer requirements.",
+    "Do not choose a loader solely from a small shortlist."
+  ],
+  "open_questions": []
+}

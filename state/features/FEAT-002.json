@@ -1,0 +1,20 @@
+{
+  "id": "FEAT-002",
+  "slug": "minimap-and-waypoints",
+  "title": "Minimap and waypoints",
+  "owner_status": "requested",
+  "description": "Provide a convenient minimap and navigation markers.",
+  "categories": [
+    "CAT-020",
+    "CAT-021"
+  ],
+  "candidate_mods": [
+    "MOD-000001"
+  ],
+  "acceptance": [
+    "The exact mod and its public-server behavior must be verified."
+  ],
+  "open_questions": [
+    "Which map and waypoint features should be enabled by default?"
+  ]
+}
