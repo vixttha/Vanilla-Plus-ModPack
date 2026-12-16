@@ -1,0 +1,49 @@
+{
+  "branches": [],
+  "canonical_digest": "08dda7bcfa76e5b2727ee7ad74784df6a5c5c8e60d05f7b226a968d31265c37a",
+  "counts": {
+    "absent": 0,
+    "present": 0,
+    "total": 0,
+    "unresolved": 0
+  },
+  "coverage": "unavailable",
+  "freshness": "unavailable",
+  "generated_at": "2026-12-16T21:20:29Z",
+  "installed_source_revision": "bb83501c4519a69084a02c4f88edb57e5949c197",
+  "investigation": {
+    "history_count": 0,
+    "latest_event_path": null,
+    "latest_receipt_path": null,
+    "latest_request_path": null,
+    "pending": [],
+    "receipt_count": 0,
+    "request_count": 0
+  },
+  "last_observed_at": null,
+  "last_successful_observation_at": null,
+  "last_successful_observation_id": null,
+  "limitations": [
+    "no observation recorded"
+  ],
+  "observation_configuration": {
+    "host_schedule_activation": "unverified",
+    "interval_seconds": null,
+    "mode": "manual"
+  },
+  "observation_id": null,
+  "observation_path": null,
+  "observation_provenance": null,
+  "observation_source": null,
+  "operational_status": {
+    "latest_attempt_complete": false,
+    "live_inventory": "unverified",
+    "live_schedule": "unverified",
+    "pending_operations": 0
+  },
+  "repository": "vixttha/Vanilla-Plus-ModPack",
+  "repository_id": "repo_dc5e953213f748e0947ec4fa071f4d23",
+  "source_head": "f5e5cde1a21a46782f4a093ccfb271ad9a216818",
+  "stale_after_seconds": 604800,
+  "view_version": 1
+}
