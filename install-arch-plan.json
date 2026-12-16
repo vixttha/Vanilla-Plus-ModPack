@@ -17,7 +17,7 @@
   },
   "source_repository": "vixttha/A.R.C.H-Active-Retired-Continuous-History",
   "source_branch": "main",
-  "source_commit": "bb83501c4519a69084edb57e5949c197e1",
+  "source_commit": "bb83501c4519a69084a02c4f88edb57e5949c197",
   "source_version": "v0.0.1.7",
   "expected_source_version_file": "v0.0.1.7",
   "authorization": "Owner explicitly authorizes installation of the latest integrated A.R.C.H v0.0.1.7 distribution on a new dedicated A.R.C.H branch in vixttha/Vanilla-Plus-ModPack, initial complete branch inventory observation, and production verification. Preserve main and every pre-existing branch. No lifecycle classifications, workspace memberships, merge, release, external repository writes or advanced qualification.",
@@ -30,5 +30,6 @@
   "branch_inventory_policy": "Exact pre-install branch names and tips are pinned in expected_branch_heads. The adapter branch itself must equal GITHUB_SHA. A.R.C.H must not exist before installation. All pre-existing refs must remain unchanged after installation.",
   "post_install_policy": "Do not change any inventoried branch after the initial observation. Any later branch change requires a separately authorized A.R.C.H observation refresh.",
   "receipt_policy": "Upload the installation receipt as a GitHub Actions artifact. Do not commit a receipt to the adapter branch after observation because that branch is part of the observed repository inventory.",
-  "no_automatic_retries": true
+  "no_automatic_retries": true,
+  "install_attempt": 2
 }

@@ -200,7 +200,8 @@ def main():
                     raise RuntimeError("A.R.C.H observation authority request mismatch: " + key)
             if not isinstance(request.get("branch_id"), str) or not request["branch_id"]:
                 raise RuntimeError("Observation branch identity is missing.")
-            if not core.sha(request.get("payload_digest")):
+            payload_digest = request.get("payload_digest")
+            if not isinstance(payload_digest, str) or len(payload_digest) != 64 or any(ch not in "0123456789abcdef" for ch in payload_digest):
                 raise RuntimeError("Observation payload digest is invalid.")
             return {"request": request, "allowed": True,
                     "reference": PLAN["observation_authority_reference"]}
