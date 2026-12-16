@@ -1,0 +1,15 @@
+{
+  "after": {
+    "name": "mod-list-discussion",
+    "presence": "present",
+    "tip": "cfeae95cfea5d4b7b7a689decfe2e24d0bdba9a3"
+  },
+  "before": null,
+  "branch_id": "br_2d6c14aa0d5f488a88faae98f5e11ea7",
+  "id": "evt_b0c19c7077674f29b22faa3956cc98fc",
+  "kind": "discovered",
+  "observation_id": "obs_cf52320fd6894360b0de9db19894c3dc",
+  "recorded_at": "2026-12-16T21:24:19Z",
+  "repository_id": "repo_dc5e953213f748e0947ec4fa071f4d23",
+  "schema_version": 1
+}

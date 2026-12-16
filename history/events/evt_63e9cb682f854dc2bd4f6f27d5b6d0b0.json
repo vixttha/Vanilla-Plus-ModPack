@@ -1,0 +1,15 @@
+{
+  "after": {
+    "name": "readme-hq",
+    "presence": "present",
+    "tip": "402e28b6c963be3150c20b1241e96d4a73d2f9b3"
+  },
+  "before": null,
+  "branch_id": "br_63a8a42c9c9e494e986431223b164a3d",
+  "id": "evt_63e9cb682f854dc2bd4f6f27d5b6d0b0",
+  "kind": "discovered",
+  "observation_id": "obs_cf52320fd6894360b0de9db19894c3dc",
+  "recorded_at": "2026-12-16T21:24:19Z",
+  "repository_id": "repo_dc5e953213f748e0947ec4fa071f4d23",
+  "schema_version": 1
+}

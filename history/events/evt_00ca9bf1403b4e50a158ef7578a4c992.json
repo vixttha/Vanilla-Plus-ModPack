@@ -1,0 +1,15 @@
+{
+  "after": {
+    "name": "A.R.C.H-Install-Adapter",
+    "presence": "present",
+    "tip": "bfd0af4367a1e99e3ae711177729fa54adefd0b4"
+  },
+  "before": null,
+  "branch_id": "br_aca0e6ebc44c4573b91bc2f371c72f35",
+  "id": "evt_00ca9bf1403b4e50a158ef7578a4c992",
+  "kind": "discovered",
+  "observation_id": "obs_cf52320fd6894360b0de9db19894c3dc",
+  "recorded_at": "2026-12-16T21:24:19Z",
+  "repository_id": "repo_dc5e953213f748e0947ec4fa071f4d23",
+  "schema_version": 1
+}

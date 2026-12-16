@@ -4,25 +4,25 @@ Derived navigation only. Canonical records remain authoritative.
 
 Repository: vixttha&#47;Vanilla&#45;Plus&#45;ModPack
 
-Projection input head: f5e5cde1a21a46782f4a093ccfb271ad9a216818
+Projection input head: 3aa4abe249f5f6ca7b7f2be282348fd8cbc28706
 
 Installed source revision: bb83501c4519a69084a02c4f88edb57e5949c197
 
-Generated: 2026&#45;12&#45;16T21&#58;20&#58;29Z
+Generated: 2026&#45;12&#45;16T21&#58;24&#58;19Z
 
-Coverage: unavailable | Freshness: unavailable
+Coverage: complete | Freshness: fresh
 
-Observation source: unavailable
+Observation source: github&#58;branches
 
-Last attempted observation: unavailable
+Last attempted observation: 2026&#45;12&#45;16T21&#58;24&#58;19Z
 
-Last complete observation: unavailable
+Last complete observation: 2026&#45;12&#45;16T21&#58;24&#58;19Z
 
 [Workspace Branch Coordination](WORKSPACE.md) · [Machine-readable index](branch-index.json)
 
 Recorded SHAs are references, not backups. Source reachability, dependencies and classification authority are not verified by this view.
 
-Known identities: 0 | Present: 0 | Absent: 0 | Unresolved: 0
+Known identities: 7 | Present: 7 | Absent: 0 | Unresolved: 0
 
 
 ## Start here
@@ -32,6 +32,7 @@ Known identities: 0 | Present: 0 | Absent: 0 | Unresolved: 0
 - Read, report, accept decisions and execute are separate authority boundaries. Reading grants no write authority.
 - Pin the actual A.R.C.H branch head through the host. The projection input below is not the containing output commit; observation freshness is evaluated at generation time, not live.
 
+- [Latest recorded event](../history/events/evt_b0c19c7077674f29b22faa3956cc98fc.json) — use the branch record and machine-readable index to select other events.
 
 ## Lifecycle investigation
 
@@ -39,15 +40,18 @@ Use lifecycle_preflight to explain recorded prerequisites, dependency_review_con
 
 ## Historical investigation
 
-Recorded branch events: 0. Use the machine-readable index, historical_timeline (record-level search) and historical_revisions (exact observed revisions). Recorded time is not occurrence time; source availability remains unverified.
+Recorded branch events: 7. Use the machine-readable index, historical_timeline (record-level search) and historical_revisions (exact observed revisions). Recorded time is not occurrence time; source availability remains unverified.
+
+[Latest observation receipt](../observations/runs/obs_cf52320fd6894360b0de9db19894c3dc.json)
 
 
 Observation configuration: manual | External triggering: not established by saved view
 
 Live inventory: unverified by saved view | Pending operations: 0
 
-Detailed source/access provenance unavailable (legacy receipt or no observation).
-- Coverage limitation: no observation recorded
+Scope: visible&#95;repository&#95;heads | Access: authorized&#95;visible
+
+Metadata: activity&#58; not&#95;requested&#44; integration&#58; not&#95;requested&#44; release&#58; not&#95;requested
 
 ## Find branches
 
@@ -55,13 +59,13 @@ Choose a purpose or historical role independently of disposition. Unknown means 
 
 Use compact, explained search results for selective inspection; follow the canonical record and exact context event. Search matches may come from prior revisions or scope evidence, not current instructions.
 
-- Purpose: no recorded identities
-- Disposition: no recorded identities
-- Historical role: no recorded identities
-- Activity: no recorded identities
-- Completion: no recorded identities
-- Integration: no recorded identities
-- Restrictions: no recorded identities
+- Purpose: Unknown 7
+- Disposition: Unknown 7
+- Historical role: Unknown 7
+- Activity: Unknown 7
+- Completion: Unknown 7
+- Integration: Unknown 7
+- Restrictions: Unknown 7
 
 ## Inventory
 
@@ -69,5 +73,33 @@ Search the JSON index or use the read-only library helper to filter independent 
 
 Each identity appears once below. Open its record or context for detail; exact observations and history remain linked.
 
+- [A&#46;R&#46;C&#46;H](../branches/records/br_8ae1fc892073407fbc35e8309067f6dd.json) (canonical system branch) — present / fresh / identity observed
+  - Purpose / disposition / historical role: Unknown / Unknown / Unknown
+  - Activity / completion / integration / restrictions: Unknown / Unknown / Unknown / Unknown
+  - [Observation](../observations/runs/obs_cf52320fd6894360b0de9db19894c3dc.json) · tip 3aa4abe249f5f6ca7b7f2be282348fd8cbc28706 · [discovered](../history/events/evt_4e2c570848f9435d9d84e4ad1a5e61c0.json) · 1 event(s)
+- [A&#46;R&#46;C&#46;H&#45;Install&#45;Adapter](../branches/records/br_aca0e6ebc44c4573b91bc2f371c72f35.json) — present / fresh / identity observed
+  - Purpose / disposition / historical role: Unknown / Unknown / Unknown
+  - Activity / completion / integration / restrictions: Unknown / Unknown / Unknown / Unknown
+  - [Observation](../observations/runs/obs_cf52320fd6894360b0de9db19894c3dc.json) · tip bfd0af4367a1e99e3ae711177729fa54adefd0b4 · [discovered](../history/events/evt_00ca9bf1403b4e50a158ef7578a4c992.json) · 1 event(s)
+- [Lydite&#45;Test&#45;Vault](../branches/records/br_42f06b39d9a043cdb39624ed9870dd46.json) — present / fresh / identity observed
+  - Purpose / disposition / historical role: Unknown / Unknown / Unknown
+  - Activity / completion / integration / restrictions: Unknown / Unknown / Unknown / Unknown
+  - [Observation](../observations/runs/obs_cf52320fd6894360b0de9db19894c3dc.json) · tip fed64e7e1527ab142fb8f893353647c32c4013e2 · [discovered](../history/events/evt_138308e25beb4e01b5f3dbaaf2631619.json) · 1 event(s)
+- [main](../branches/records/br_c4bf2ff1953e4867962fd4a7b46176fa.json) (default branch) — present / fresh / identity observed
+  - Purpose / disposition / historical role: Unknown / Unknown / Unknown
+  - Activity / completion / integration / restrictions: Unknown / Unknown / Unknown / Unknown
+  - [Observation](../observations/runs/obs_cf52320fd6894360b0de9db19894c3dc.json) · tip f5e5cde1a21a46782f4a093ccfb271ad9a216818 · [discovered](../history/events/evt_52b2dca2ca1d4cac8a84d3995ee5fe9d.json) · 1 event(s)
+- [mod&#45;list&#45;discussion](../branches/records/br_2d6c14aa0d5f488a88faae98f5e11ea7.json) — present / fresh / identity observed
+  - Purpose / disposition / historical role: Unknown / Unknown / Unknown
+  - Activity / completion / integration / restrictions: Unknown / Unknown / Unknown / Unknown
+  - [Observation](../observations/runs/obs_cf52320fd6894360b0de9db19894c3dc.json) · tip cfeae95cfea5d4b7b7a689decfe2e24d0bdba9a3 · [discovered](../history/events/evt_b0c19c7077674f29b22faa3956cc98fc.json) · 1 event(s)
+- [readme&#45;hq](../branches/records/br_63a8a42c9c9e494e986431223b164a3d.json) — present / fresh / identity observed
+  - Purpose / disposition / historical role: Unknown / Unknown / Unknown
+  - Activity / completion / integration / restrictions: Unknown / Unknown / Unknown / Unknown
+  - [Observation](../observations/runs/obs_cf52320fd6894360b0de9db19894c3dc.json) · tip 402e28b6c963be3150c20b1241e96d4a73d2f9b3 · [discovered](../history/events/evt_63e9cb682f854dc2bd4f6f27d5b6d0b0.json) · 1 event(s)
+- [Veraphify](../branches/records/br_48cc40f90c7b41648056500731899710.json) — present / fresh / identity observed
+  - Purpose / disposition / historical role: Unknown / Unknown / Unknown
+  - Activity / completion / integration / restrictions: Unknown / Unknown / Unknown / Unknown
+  - [Observation](../observations/runs/obs_cf52320fd6894360b0de9db19894c3dc.json) · tip 1c2ef30af66f4c118022aac911311e05990d4698 · [discovered](../history/events/evt_3618887ca912438fbffcf593cf790793.json) · 1 event(s)
 
 Each row links to the latest branch receipt and most recent event; the machine-readable index lists every recorded event and its evidence. Recorded classifications are not authenticated decisions.

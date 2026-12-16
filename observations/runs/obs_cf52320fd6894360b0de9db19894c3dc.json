@@ -1,0 +1,33 @@
+{
+  "coverage": "complete",
+  "expected_head": "3aa4abe249f5f6ca7b7f2be282348fd8cbc28706",
+  "id": "obs_cf52320fd6894360b0de9db19894c3dc",
+  "limitations": [],
+  "pages": 1,
+  "provenance": {
+    "activity": {},
+    "completed_at": "2026-12-16T21:24:19Z",
+    "metadata": {
+      "activity": "not_requested",
+      "integration": "not_requested",
+      "release": "not_requested"
+    },
+    "permission_scope": "authorized_visible",
+    "reference": "GitHub REST branches API cross-checked against the target repository bare Git refs; authority: owner-approval:2026-12-16:Vanilla-Plus-ModPack:A.R.C.H:initial-observation; actor: vixttha; request digest: 941d14ef2519f8ed689543c74fabd8a49909141947f3df84e4b914f113c8da6f",
+    "scope": "visible_repository_heads",
+    "started_at": "2026-12-16T21:24:19Z"
+  },
+  "recorded_at": "2026-12-16T21:24:19Z",
+  "refs": {
+    "A.R.C.H": "3aa4abe249f5f6ca7b7f2be282348fd8cbc28706",
+    "A.R.C.H-Install-Adapter": "bfd0af4367a1e99e3ae711177729fa54adefd0b4",
+    "Lydite-Test-Vault": "fed64e7e1527ab142fb8f893353647c32c4013e2",
+    "Veraphify": "1c2ef30af66f4c118022aac911311e05990d4698",
+    "main": "f5e5cde1a21a46782f4a093ccfb271ad9a216818",
+    "mod-list-discussion": "cfeae95cfea5d4b7b7a689decfe2e24d0bdba9a3",
+    "readme-hq": "402e28b6c963be3150c20b1241e96d4a73d2f9b3"
+  },
+  "repository_id": "repo_dc5e953213f748e0947ec4fa071f4d23",
+  "schema_version": 1,
+  "source": "github:branches"
+}

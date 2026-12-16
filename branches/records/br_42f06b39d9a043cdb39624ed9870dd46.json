@@ -1,0 +1,22 @@
+{
+  "activity": "Unknown",
+  "completion": "Unknown",
+  "disposition": "Unknown",
+  "first_seen": "2026-12-16T21:24:19Z",
+  "historical_role": "Unknown",
+  "id": "br_42f06b39d9a043cdb39624ed9870dd46",
+  "identity_state": "observed",
+  "integration": "Unknown",
+  "last_observation": "obs_cf52320fd6894360b0de9db19894c3dc",
+  "last_seen": "2026-12-16T21:24:19Z",
+  "name": "Lydite-Test-Vault",
+  "possible_predecessors": [],
+  "presence": "present",
+  "previous_names": [],
+  "purpose": "Unknown",
+  "repository_id": "repo_dc5e953213f748e0947ec4fa071f4d23",
+  "restrictions": "Unknown",
+  "schema_version": 1,
+  "system_branch": false,
+  "tip": "fed64e7e1527ab142fb8f893353647c32c4013e2"
+}
