@@ -1,4 +1,4 @@
-name: Owner-authorized A.R.C.H initial observation
+name: Owner-authorized final A.R.C.H inventory refresh
 on:
   push:
     branches: [A.R.C.H-Install-Adapter]
@@ -18,7 +18,7 @@ jobs:
       - uses: actions/setup-python@a309ff8b426b58ec0e2a45f0f869d46889d02405
         with:
           python-version: "3.12"
-      - name: Publish the one authorized initial observation and verify A.R.C.H
+      - name: Publish one final inventory refresh and verify A.R.C.H
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python3 scripts/observe_arch.py
@@ -26,7 +26,7 @@ jobs:
         if: always()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
-          name: arch-initial-observation-receipt
-          path: out/ARCH-INITIAL-OBSERVATION-RECEIPT.json
+          name: arch-final-observation-refresh-receipt
+          path: out/ARCH-FINAL-OBSERVATION-REFRESH-RECEIPT.json
           if-no-files-found: warn
           retention-days: 30
