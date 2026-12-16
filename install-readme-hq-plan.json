@@ -28,5 +28,8 @@
   ],
   "excluded_source_paths": [
     ".github/workflows/* — upstream source-repository CI, replaced by adopter-local validation"
-  ]
+  ],
+  "install_attempt": 3,
+  "target_validation": "deferred until upstream workflows are restored via GitHub repository writer",
+  "updated_at": "2026-12-16"
 }
