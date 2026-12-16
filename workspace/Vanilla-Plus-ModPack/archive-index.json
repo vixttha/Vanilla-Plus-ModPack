@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "project": "Vanilla Plus ModPack",
+  "status": "draft_only",
+  "drafts": [
+    {
+      "version": "v0.0.1",
+      "path": "v0.0.1/README-DRAFT.md",
+      "guide": "v0.0.1/GUIDE.md",
+      "evidence": "v0.0.1/EVIDENCE.md",
+      "target_branch": "mod-list-discussion",
+      "target_commit": "cfeae95cfea5d4b7b7a689decfe2e24d0bdba9a3",
+      "accepted": false,
+      "published": false
+    }
+  ],
+  "accepted_archives": [],
+  "published_homepage": null
+}
