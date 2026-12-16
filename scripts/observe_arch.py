@@ -129,7 +129,7 @@ def main():
                 "required_role": "Operator",
                 "repository": repo,
                 "provider_id": meta["id"],
-                "repository_id": meta["id"],
+                "repository_id": manifest["id"],
                 "actor": actor,
                 "authorization": PLAN["observation_authorization"],
                 "expected_head": initial_head,

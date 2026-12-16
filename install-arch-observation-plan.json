@@ -32,6 +32,6 @@
     "Do not update this adapter branch after the observation.",
     "No automatic retries, merges, releases or advanced qualification."
   ],
-  "attempt": 2,
-  "corrective_note": "Use core.observation_provenance return value directly as the complete six-field snapshot; it already contains the top-level source and nested provenance required by the official schema."
+  "attempt": 3,
+  "corrective_note": "Bind repository_id to the internal A.R.C.H manifest record ID (manifest.id), while provider_id remains the GitHub repository numeric ID."
 }
