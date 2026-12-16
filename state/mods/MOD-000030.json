@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "id": "MOD-000030",
+  "name": "Repurposed Structures (Fabric)",
+  "aliases": [],
+  "author": "telepathicgrunt",
+  "project_url": "https://www.curseforge.com/minecraft/mc-mods/repurposed-structures-fabric",
+  "curseforge_project_id": 391366,
+  "categories": [
+    "CAT-024",
+    "CAT-023"
+  ],
+  "desired_features": [
+    "FEAT-019"
+  ],
+  "purpose": "Add biome variants and variations of familiar vanilla structures.",
+  "benefits": [
+    "Large established project; server-side and author says vanilla clients can connect."
+  ],
+  "risks": [
+    "New structures generate in new chunks; review frequency, loot and spawner settings."
+  ],
+  "vanilla_plus_fit": "high_candidate_fit",
+  "decision": "possible",
+  "priority": "High",
+  "inclusion_type": "candidate",
+  "dependencies": [],
+  "conflicts": [],
+  "overlaps": [],
+  "alternatives": [],
+  "configuration": {
+    "status": "not_selected",
+    "notes": "Research only; no configuration or installation approved."
+  },
+  "compatibility": {
+    "minecraft_target": "26.4",
+    "current_status": "verified_release_file",
+    "selected_loader": "Fabric",
+    "verified_file": {
+      "minecraft_version": "26.4",
+      "loader": "Fabric",
+      "version": "7.9.1",
+      "file_name": "repurposed_structures-7.9.1-26.4-fabric.jar",
+      "file_id": "10325632",
+      "release_maturity": "release",
+      "uploaded": "2026-12-15",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/repurposed-structures-fabric/files/10325632",
+      "checked_on": "2026-12-16"
+    },
+    "notes": "Exact Fabric 26.4 Release file recorded."
+  },
+  "environment": "server",
+  "multiplayer": "Server-side; author says vanilla clients can connect.",
+  "performance": {
+    "status": "not_measured"
+  },
+  "world_safety": {
+    "status": "not_tested"
+  },
+  "licensing": {
+    "status": "source_license_recorded_distribution_review_required",
+    "source": "CurseForge project listing",
+    "project_license": "GNU Lesser General Public License version 3 (LGPLv3)",
+    "checked_on": "2026-12-16",
+    "distribution_note": "Third-party license remains authoritative. Review actual terms and CurseForge manifest distribution rules before public release."
+  },
+  "installation": {
+    "status": "not_installed"
+  },
+  "testing": {
+    "status": "not_tested",
+    "combined_runtime": false,
+    "public_multiplayer": false
+  },
+  "evidence": [
+    {
+      "type": "official_project_page",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/repurposed-structures-fabric",
+      "checked_on": "2026-12-16",
+      "claim": "Official project page reviewed for identity, features, environment and license."
+    },
+    {
+      "type": "official_file_page",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/repurposed-structures-fabric/files/10325632",
+      "checked_on": "2026-12-16",
+      "claim": "Exact Fabric 26.4 Release 7.9.1, file ID 10325632.",
+      "file_id": "10325632",
+      "minecraft_version": "26.4",
+      "loader": "Fabric",
+      "version": "7.9.1",
+      "release_maturity": "release"
+    }
+  ],
+  "research_status": "current",
+  "last_updated": "2026-12-16",
+  "owner_selection": "research_candidate",
+  "proposed_role": "research_only"
+}

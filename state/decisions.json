@@ -114,6 +114,12 @@
       "status": "approved",
       "decision": "Select Sodium, Lithium, Jade and Better Statistics Screen for the proposed core quality-of-life set.",
       "date": "2026-12-16"
+    },
+    {
+      "id": "OD-020",
+      "status": "approved",
+      "decision": "Expand the research catalog to inventory management, backpacks, building, exploration, farming, animals, sound, animations, accessibility and world improvements. This is research-only; it does not authorize installation or selection into the pack.",
+      "date": "2026-12-16"
     }
   ]
 }

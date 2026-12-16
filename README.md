@@ -11,6 +11,7 @@
 - Multiplayer: public servers only where their rules and technical requirements permit the selected mods.
 - Seven mods are selected for a **proposed core**; they remain Possible until separately promoted to Confirmed.
 - Two optional candidates and one profile mod remain outside the default core.
+- Research catalog expanded to 42 Possible records, including 27 new inventory, backpack, building, farming, animal, exploration, world, sound, animation and accessibility candidates.
 
 ## Decision lists
 
@@ -20,6 +21,7 @@
 - [100% denied mods](DENIED.md)
 - [Complete mod catalog](MOD-CATALOG.md)
 - [Feature coverage](FEATURE-COVERAGE.md)
+- [Expanded research findings](RESEARCH-EXPANSION.md)
 
 The decision lists are derived from canonical JSON records in `state/mods/`. The separate proposed selection is canonical in `state/pack-selection.json`; proposed does not mean Confirmed, installed or tested.
 

@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "id": "MOD-000024",
+  "name": "MDM (Modern Decorations Mod)",
+  "aliases": [],
+  "author": "opaleq",
+  "project_url": "https://www.curseforge.com/minecraft/mc-mods/m-d-m",
+  "curseforge_project_id": 920908,
+  "categories": [
+    "CAT-030",
+    "CAT-010"
+  ],
+  "desired_features": [
+    "FEAT-016"
+  ],
+  "purpose": "Modern-style furniture and decorative blocks.",
+  "benefits": [
+    "Established furniture project with a current Fabric 26.4 file."
+  ],
+  "risks": [
+    "Modern aesthetic may not match vanilla-plus; overlaps other decoration mods; All Rights Reserved."
+  ],
+  "vanilla_plus_fit": "conditional_candidate_fit",
+  "decision": "possible",
+  "priority": "Low",
+  "inclusion_type": "candidate",
+  "dependencies": [],
+  "conflicts": [],
+  "overlaps": [
+    "MOD-000021",
+    "MOD-000022",
+    "MOD-000023"
+  ],
+  "alternatives": [
+    "MOD-000021",
+    "MOD-000022",
+    "MOD-000023"
+  ],
+  "configuration": {
+    "status": "not_selected",
+    "notes": "Research only; no configuration or installation approved."
+  },
+  "compatibility": {
+    "minecraft_target": "26.4",
+    "current_status": "verified_release_file",
+    "selected_loader": "Fabric",
+    "verified_file": {
+      "minecraft_version": "26.4",
+      "loader": "Fabric",
+      "version": "3.2.1",
+      "file_name": "mdm-3.2.1-fabric-26.4.jar",
+      "file_id": "10250287",
+      "release_maturity": "release",
+      "uploaded": "2026-12-12",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/m-d-m/files/10250287",
+      "checked_on": "2026-12-16"
+    },
+    "notes": "Exact Fabric 26.4 Release file recorded."
+  },
+  "environment": "client & server",
+  "multiplayer": "Follow project client/server instructions; verify dependencies before installation.",
+  "performance": {
+    "status": "not_measured"
+  },
+  "world_safety": {
+    "status": "not_tested"
+  },
+  "licensing": {
+    "status": "source_license_recorded_distribution_review_required",
+    "source": "CurseForge project listing",
+    "project_license": "All Rights Reserved",
+    "checked_on": "2026-12-16",
+    "distribution_note": "Third-party license remains authoritative. Review actual terms and CurseForge manifest distribution rules before public release."
+  },
+  "installation": {
+    "status": "not_installed"
+  },
+  "testing": {
+    "status": "not_tested",
+    "combined_runtime": false,
+    "public_multiplayer": false
+  },
+  "evidence": [
+    {
+      "type": "official_project_page",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/m-d-m",
+      "checked_on": "2026-12-16",
+      "claim": "Official project page reviewed for identity, features, environment and license."
+    },
+    {
+      "type": "official_file_page",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/m-d-m/files/10250287",
+      "checked_on": "2026-12-16",
+      "claim": "Exact Fabric 26.4 Release 3.2.1, file ID 10250287.",
+      "file_id": "10250287",
+      "minecraft_version": "26.4",
+      "loader": "Fabric",
+      "version": "3.2.1",
+      "release_maturity": "release"
+    }
+  ],
+  "research_status": "current",
+  "last_updated": "2026-12-16",
+  "owner_selection": "research_candidate",
+  "proposed_role": "research_only"
+}

@@ -59,3 +59,71 @@ A current official project/file listing proves that a compatible file is publish
 ## Licensing and distribution gate
 
 The licenses above are the project-page labels observed on Dec 16, 2026. Some are All Rights Reserved or custom licenses. Review the actual license terms and CurseForge modpack/manifest distribution rules before public release. The repository's own license does not override any mod author's license.
+
+
+## Expanded research candidates — Minecraft 26.4 Fabric
+
+All entries below are Possible research candidates, not confirmed or installed. Published file availability does not prove combined runtime or multiplayer compatibility.
+
+| ID | Candidate | Version | File ID | Key consideration |
+|---|---|---|---:|---|
+| MOD-000016 | Inventory Management | 2.0.3 | 10223421 | Research only |
+| MOD-000017 | Packed Up (Backpacks) | 1.1.2 | 10144614 | Research only |
+| MOD-000018 | Traveler's Backpack [Fabric] | 11.5.2 | 10347005 | Research only |
+| MOD-000019 | Backpacks OG | 1.4.0 | 10171654 | Research only |
+| MOD-000020 | Effortless Structure | 4.1.1 | 10187685 | Research only |
+| MOD-000021 | BetterDeco: Vanilla Furniture Mod | 2.0.7 | 10172778 | Research only |
+| MOD-000022 | CivicCraft Furniture | 1.1.1 | 10197756 | Research only |
+| MOD-000023 | Chiseleded OG | 1.3.4 | 10161241 | Lower-priority candidate |
+| MOD-000024 | MDM (Modern Decorations Mod) | 3.2.1 | 10250287 | Lower-priority candidate |
+| MOD-000025 | Croptopia | 4.4.1 | Pending | Research only |
+| MOD-000026 | Farming for Blockheads | 26.4.0.1 | 10145819 | Research only |
+| MOD-000027 | TONI's Farming Expansion | 1.1.25 | 10348095 | Lower-priority candidate |
+| MOD-000028 | Companion (Fabric) | 26.4.0 | 10154238 | Research only |
+| MOD-000029 | Mob Breeder | 0.9.5 | 10239933 | Lower-priority candidate |
+| MOD-000030 | Repurposed Structures (Fabric) | 7.9.1 | 10325632 | Research only |
+| MOD-000031 | ReTerraForged: From the Ashes | 0.0.38 | 10324739 | Lower-priority candidate |
+| MOD-000032 | Better World Generation | 1.5.2 | 10296425 | Lower-priority candidate |
+| MOD-000033 | Countered's Terrain Slabs | 3.5.2 | 10333967 | Research only |
+| MOD-000034 | Simple Zoom | 1.5.0 | 10143085 | Research only |
+| MOD-000035 | Control Freak | 1.3.0 | 10288274 | Research only |
+| MOD-000036 | Tactile: Immersive Ambience & Animations | 0.27.0 | 10338020 | Research only |
+| MOD-000037 | Not Enough Animations | 1.12.8 | 10158147 | Research only |
+| MOD-000038 | Sounds | 2.7.0 | 10175901 | Research only |
+| MOD-000039 | AmbientSounds 6 | 6.3.12 | 10214373 | Research only |
+| MOD-000040 | Atmosfera | 2.7.6 | 10200726 | Research only |
+| MOD-000041 | Accessibility Alerts | No Fabric 26.4 file found | Pending | No 26.4 file |
+| MOD-000042 | Balm | 26.4.0.3 | 10227847 | Dependency only |
+
+### Dependency reconciliation
+- Farming for Blockheads requires **Balm**. MOD-000026 references MOD-000042.
+- Do not add Balm unless Farming for Blockheads or another selected mod requires it.
+- Verify dependencies and client/server placement in CurseForge App before installation.
+
+### World-generation safety
+- Repurposed Structures adds familiar structure variants; new structures generate in new chunks.
+- ReTerraForged and Better World Generation are terrain presets, not additive decoration mods. Do not combine them.
+- ReTerraForged is a new-world-only decision. Its author documents that 26.3 preset worlds do not open on 26.4 because Minecraft removed the `minecraft:interpolated` registry key used by the old preset datapack.
+- Terrain Slabs is separate from a full terrain overhaul. Its 3.5.2 release fixes a Lithium raycast compatibility crash, but the combination still requires our own test.
+
+### Sound and animation overlap
+- Tactile combines ambience, particles, weather, wildlife and some animations.
+- Sounds focuses on interaction/UI effects.
+- AmbientSounds 6 and Atmosfera focus on ambient soundscapes.
+- Not Enough Animations focuses on third-person player actions.
+- Do not include multiple overlapping sound or animation suites by default.
+
+### Accessibility status
+- Simple Zoom provides client-side magnification.
+- Control Freak improves keybind organization; it is not a complete accessibility suite.
+- Preserve Minecraft Java's built-in accessibility menu and subtitles.
+- Accessibility Alerts is useful in concept but has no verified 26.4 Fabric release.
+
+### Backpack comparison
+| Candidate | Strength | Main concern |
+|---|---|---|
+| Packed Up | Straightforward backpack storage | All Rights Reserved; check dependencies |
+| Traveler's Backpack | Mature project and wearable/customizable storage | Exact 26.4 file newly published |
+| Backpacks OG | Large upgrade path, quick stash and fluid tank | Up to 216 slots can overpower survival inventory |
+
+Initial comparison priority: **Packed Up and Traveler's Backpack**. Keep Backpacks OG as the higher-capacity alternative. Never stack all three without a specific reason.

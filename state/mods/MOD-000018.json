@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "id": "MOD-000018",
+  "name": "Traveler's Backpack [Fabric]",
+  "aliases": [],
+  "author": "Tiviacz1337",
+  "project_url": "https://www.curseforge.com/minecraft/mc-mods/travelers-backpack-fabric",
+  "curseforge_project_id": 541171,
+  "categories": [
+    "CAT-009",
+    "CAT-010",
+    "CAT-012",
+    "CAT-022"
+  ],
+  "desired_features": [
+    "FEAT-015"
+  ],
+  "purpose": "Wearable customizable backpacks with expanded travel storage and Trinkets integration.",
+  "benefits": [
+    "Mature project with large historical adoption."
+  ],
+  "risks": [
+    "Exact 26.4 file published today; very low file adoption so far; test integrations and save persistence."
+  ],
+  "vanilla_plus_fit": "high_candidate_fit",
+  "decision": "possible",
+  "priority": "High",
+  "inclusion_type": "candidate",
+  "dependencies": [],
+  "conflicts": [],
+  "overlaps": [
+    "MOD-000017",
+    "MOD-000019"
+  ],
+  "alternatives": [
+    "MOD-000017",
+    "MOD-000019"
+  ],
+  "configuration": {
+    "status": "not_selected",
+    "notes": "Research only; no configuration or installation approved."
+  },
+  "compatibility": {
+    "minecraft_target": "26.4",
+    "current_status": "verified_release_file",
+    "selected_loader": "Fabric",
+    "verified_file": {
+      "minecraft_version": "26.4",
+      "loader": "Fabric",
+      "version": "11.5.2",
+      "file_name": "travelersbackpack-fabric-26.4-11.5.2.jar",
+      "file_id": "10347005",
+      "release_maturity": "release",
+      "uploaded": "2026-12-16",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/travelers-backpack-fabric/files/10347005",
+      "checked_on": "2026-12-16"
+    },
+    "notes": "Exact Fabric 26.4 Release file recorded."
+  },
+  "environment": "client & server",
+  "multiplayer": "Follow project client/server instructions; verify dependencies before installation.",
+  "performance": {
+    "status": "not_measured"
+  },
+  "world_safety": {
+    "status": "not_tested"
+  },
+  "licensing": {
+    "status": "source_license_recorded_distribution_review_required",
+    "source": "CurseForge project listing",
+    "project_license": "GNU Lesser General Public License version 3 (LGPLv3)",
+    "checked_on": "2026-12-16",
+    "distribution_note": "Third-party license remains authoritative. Review actual terms and CurseForge manifest distribution rules before public release."
+  },
+  "installation": {
+    "status": "not_installed"
+  },
+  "testing": {
+    "status": "not_tested",
+    "combined_runtime": false,
+    "public_multiplayer": false
+  },
+  "evidence": [
+    {
+      "type": "official_project_page",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/travelers-backpack-fabric",
+      "checked_on": "2026-12-16",
+      "claim": "Official project page reviewed for identity, features, environment and license."
+    },
+    {
+      "type": "official_file_page",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/travelers-backpack-fabric/files/10347005",
+      "checked_on": "2026-12-16",
+      "claim": "Exact Fabric 26.4 Release 11.5.2, file ID 10347005.",
+      "file_id": "10347005",
+      "minecraft_version": "26.4",
+      "loader": "Fabric",
+      "version": "11.5.2",
+      "release_maturity": "release"
+    }
+  ],
+  "research_status": "current",
+  "last_updated": "2026-12-16",
+  "owner_selection": "research_candidate",
+  "proposed_role": "research_only"
+}

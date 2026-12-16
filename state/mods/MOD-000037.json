@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "id": "MOD-000037",
+  "name": "Not Enough Animations",
+  "aliases": [],
+  "author": "tr7zw",
+  "project_url": "https://www.curseforge.com/minecraft/mc-mods/not-enough-animations",
+  "curseforge_project_id": 433760,
+  "categories": [
+    "CAT-028"
+  ],
+  "desired_features": [
+    "FEAT-021"
+  ],
+  "purpose": "Show more first-person player actions through third-person animations.",
+  "benefits": [
+    "Long-running widely used client-side animation project."
+  ],
+  "risks": [
+    "Custom license must be reviewed; check conflicts with Tactile or other player-animation mods."
+  ],
+  "vanilla_plus_fit": "high_candidate_fit",
+  "decision": "possible",
+  "priority": "High",
+  "inclusion_type": "candidate",
+  "dependencies": [],
+  "conflicts": [],
+  "overlaps": [
+    "MOD-000036"
+  ],
+  "alternatives": [
+    "MOD-000036"
+  ],
+  "configuration": {
+    "status": "not_selected",
+    "notes": "Research only; no configuration or installation approved."
+  },
+  "compatibility": {
+    "minecraft_target": "26.4",
+    "current_status": "verified_release_file",
+    "selected_loader": "Fabric",
+    "verified_file": {
+      "minecraft_version": "26.4",
+      "loader": "Fabric",
+      "version": "1.12.8-26.4",
+      "file_name": "notenoughanimations-fabric-1.12.8-mc26.4.jar",
+      "file_id": "10158147",
+      "release_maturity": "release",
+      "uploaded": "2026-12-09",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/not-enough-animations/files/10158147",
+      "checked_on": "2026-12-16"
+    },
+    "notes": "Exact Fabric 26.4 Release file recorded."
+  },
+  "environment": "client",
+  "multiplayer": "Client-side only; server installation is not required.",
+  "performance": {
+    "status": "not_measured"
+  },
+  "world_safety": {
+    "status": "not_tested"
+  },
+  "licensing": {
+    "status": "source_license_recorded_distribution_review_required",
+    "source": "CurseForge project listing",
+    "project_license": "Custom License",
+    "checked_on": "2026-12-16",
+    "distribution_note": "Third-party license remains authoritative. Review actual terms and CurseForge manifest distribution rules before public release."
+  },
+  "installation": {
+    "status": "not_installed"
+  },
+  "testing": {
+    "status": "not_tested",
+    "combined_runtime": false,
+    "public_multiplayer": false
+  },
+  "evidence": [
+    {
+      "type": "official_project_page",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/not-enough-animations",
+      "checked_on": "2026-12-16",
+      "claim": "Official project page reviewed for identity, features, environment and license."
+    },
+    {
+      "type": "official_file_page",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/not-enough-animations/files/10158147",
+      "checked_on": "2026-12-16",
+      "claim": "Exact Fabric 26.4 Release 1.12.8-26.4, file ID 10158147.",
+      "file_id": "10158147",
+      "minecraft_version": "26.4",
+      "loader": "Fabric",
+      "version": "1.12.8-26.4",
+      "release_maturity": "release"
+    }
+  ],
+  "research_status": "current",
+  "last_updated": "2026-12-16",
+  "owner_selection": "research_candidate",
+  "proposed_role": "research_only"
+}

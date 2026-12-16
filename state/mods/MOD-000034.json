@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "id": "MOD-000034",
+  "name": "Simple Zoom",
+  "aliases": [],
+  "author": "MrRockis",
+  "project_url": "https://www.curseforge.com/minecraft/mc-mods/zoom-simple",
+  "curseforge_project_id": 1454908,
+  "categories": [
+    "CAT-032",
+    "CAT-031",
+    "CAT-020"
+  ],
+  "desired_features": [
+    "FEAT-022",
+    "FEAT-019"
+  ],
+  "purpose": "Lightweight configurable zoom key with mouse-wheel magnification.",
+  "benefits": [
+    "Client-side; configurable vanilla Controls keybind; up to 50x zoom."
+  ],
+  "risks": [
+    "Visual magnification is not a substitute for captions/narration; check keybind conflicts and motion comfort."
+  ],
+  "vanilla_plus_fit": "high_candidate_fit",
+  "decision": "possible",
+  "priority": "High",
+  "inclusion_type": "candidate",
+  "dependencies": [],
+  "conflicts": [],
+  "overlaps": [],
+  "alternatives": [],
+  "configuration": {
+    "status": "not_selected",
+    "notes": "Research only; no configuration or installation approved."
+  },
+  "compatibility": {
+    "minecraft_target": "26.4",
+    "current_status": "verified_release_file",
+    "selected_loader": "Fabric",
+    "verified_file": {
+      "minecraft_version": "26.4",
+      "loader": "Fabric",
+      "version": "1.5.0",
+      "file_name": "simplezoom-fabric-26.4-1.5.0.jar",
+      "file_id": "10143085",
+      "release_maturity": "release",
+      "uploaded": "2026-12-08",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/zoom-simple/files/10143085",
+      "checked_on": "2026-12-16"
+    },
+    "notes": "Exact Fabric 26.4 Release file recorded."
+  },
+  "environment": "client",
+  "multiplayer": "Client-side only; server installation is not required.",
+  "performance": {
+    "status": "not_measured"
+  },
+  "world_safety": {
+    "status": "not_tested"
+  },
+  "licensing": {
+    "status": "source_license_recorded_distribution_review_required",
+    "source": "CurseForge project listing",
+    "project_license": "MIT License",
+    "checked_on": "2026-12-16",
+    "distribution_note": "Third-party license remains authoritative. Review actual terms and CurseForge manifest distribution rules before public release."
+  },
+  "installation": {
+    "status": "not_installed"
+  },
+  "testing": {
+    "status": "not_tested",
+    "combined_runtime": false,
+    "public_multiplayer": false
+  },
+  "evidence": [
+    {
+      "type": "official_project_page",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/zoom-simple",
+      "checked_on": "2026-12-16",
+      "claim": "Official project page reviewed for identity, features, environment and license."
+    },
+    {
+      "type": "official_file_page",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/zoom-simple/files/10143085",
+      "checked_on": "2026-12-16",
+      "claim": "Exact Fabric 26.4 Release 1.5.0, file ID 10143085.",
+      "file_id": "10143085",
+      "minecraft_version": "26.4",
+      "loader": "Fabric",
+      "version": "1.5.0",
+      "release_maturity": "release"
+    }
+  ],
+  "research_status": "current",
+  "last_updated": "2026-12-16",
+  "owner_selection": "research_candidate",
+  "proposed_role": "research_only"
+}

@@ -4,28 +4,27 @@
 - Canonical branch: `mod-list-discussion`.
 - BNAI blueprint: BP-02, Layers 1–3.
 - Provenistem v0.0.2.32 is an optional reference only; no mandatory dependency.
-- Canonical mod records: 15; all remain Possible until individually confirmed or denied.
-- Canonical feature records: 14.
+- Canonical mod records: 42; all remain Possible until individually confirmed or denied.
+- Canonical feature records: 22.
 - Categories: 36.
-- Proposed core: 7 mods.
-- Optional candidates: Better X-ray and Experience Skills.
-- Investigation candidate: Player Profiles.
-- Confirmed mods: 0.
-- Denied mods: 0.
-- Minecraft target: 26.4.
-- Loader: Fabric selected; Fabric Loader 0.20.1 stable; Fabric API 0.169.4+26.4 stable.
-- Exact current file evidence refreshed for selected candidates; All-in-One's exact individual file ID still needs capture in the CurseForge App.
-- Combined runtime tests: none.
-- Dedicated-server tests: none.
-- Public multiplayer tests: none.
-- CurseForge profile changes: none.
-- Main branch changes: none.
+- Existing proposed core: 7 mods, unchanged.
+- Existing optional candidates: Better X-ray and Experience Skills, unchanged.
+- Existing investigation candidate: Player Profiles, unchanged.
+- New research-only records: 27 (MOD-000016–MOD-000042).
+- Research topics: inventory, backpacks, building, farming, animals, exploration/world generation, sound, animations and accessibility.
+- Confirmed mods: 0. Denied mods: 0. Installed mods: 0.
+- Minecraft target: 26.4; loader: Fabric.
+- New evidence gaps: Croptopia individual Fabric file ID pending; Accessibility Alerts has no 26.4 Fabric file.
+- Required library discovered: Balm for Farming for Blockheads.
+- Combined runtime tests: none. Dedicated-server tests: none. Public multiplayer tests: none.
+- CurseForge profile changes: none. Main branch changes: none.
 
-## Next authorized work
-
-1. Complete the All-in-One exact file-ID check and dependency review.
-2. Review each selected mod's config and server/client placement.
-3. Review third-party licenses and CurseForge manifest distribution rules.
-4. Expand the candidate catalog with more Vanilla+ categories and alternatives.
-5. Obtain explicit owner approval before promoting proposed mods to Confirmed.
-6. Only after selection approval, separately authorize installation into a CurseForge test profile.
+## Next research gates
+1. Compare one backpack option and validate recipes, capacity, persistence and multiplayer.
+2. Compare inventory management and container behavior.
+3. Prioritize additive structures, building tools and pet safety before worldgen overhauls or automation.
+4. Recheck dependencies and client/server placement in CurseForge App.
+5. Review third-party licenses and manifest distribution rules.
+6. Capture Croptopia's exact file ID and monitor for a 26.4 Accessibility Alerts port.
+7. Obtain explicit owner approval before promoting any research candidate to the proposed core or Confirmed list.
+8. Installation remains separately unauthorized.

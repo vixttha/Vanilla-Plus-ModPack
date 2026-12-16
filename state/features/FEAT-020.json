@@ -1,0 +1,23 @@
+{
+  "id": "FEAT-020",
+  "slug": "ambient-sound-and-atmosphere",
+  "title": "Ambient sound and atmosphere",
+  "owner_status": "requested",
+  "description": "Compare ambient sound and interaction sound options that make the world feel alive without overwhelming gameplay.",
+  "categories": [
+    "CAT-029"
+  ],
+  "candidate_mods": [
+    "MOD-000036",
+    "MOD-000038",
+    "MOD-000039",
+    "MOD-000040"
+  ],
+  "acceptance": [
+    "Compare file size, configurability, sound intensity and client/server placement.",
+    "Avoid overlapping sound suites by default."
+  ],
+  "open_questions": [
+    "Prefer environmental ambience or improved block/UI interaction sounds?"
+  ]
+}

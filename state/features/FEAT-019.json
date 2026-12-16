@@ -1,0 +1,29 @@
+{
+  "id": "FEAT-019",
+  "slug": "exploration-and-world-improvements",
+  "title": "Exploration, structures and world improvements",
+  "owner_status": "requested",
+  "description": "Add reasons to explore and improve terrain or structures without unnecessarily replacing vanilla world generation.",
+  "categories": [
+    "CAT-023",
+    "CAT-024",
+    "CAT-020",
+    "CAT-022"
+  ],
+  "candidate_mods": [
+    "MOD-000030",
+    "MOD-000031",
+    "MOD-000032",
+    "MOD-000033",
+    "MOD-000034"
+  ],
+  "acceptance": [
+    "Prefer additive structure variety before full terrain overhauls.",
+    "Treat world-generation presets as new-world-only decisions.",
+    "Do not combine terrain-generation overhauls without exact compatibility evidence."
+  ],
+  "open_questions": [
+    "Are additional vanilla-style structures enough, or is a new terrain preset desired?",
+    "Must all additions preserve existing world saves?"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "FEAT-018",
+  "slug": "pets-and-animal-husbandry",
+  "title": "Pets, animal care and husbandry",
+  "owner_status": "requested",
+  "description": "Improve pet safety and investigate optional animal breeding/raising conveniences.",
+  "categories": [
+    "CAT-026",
+    "CAT-013"
+  ],
+  "candidate_mods": [
+    "MOD-000028",
+    "MOD-000029"
+  ],
+  "acceptance": [
+    "Prioritize pet safety before animal automation.",
+    "Test mob caps, breeding rates, pathfinding and server authority."
+  ],
+  "open_questions": [
+    "Should the pack improve only pet safety or also automate animal breeding?"
+  ]
+}

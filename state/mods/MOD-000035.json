@@ -1,0 +1,99 @@
+{
+  "schema_version": 1,
+  "id": "MOD-000035",
+  "name": "Control Freak",
+  "aliases": [],
+  "author": "CraisinLord",
+  "project_url": "https://www.curseforge.com/minecraft/mc-mods/control-freak",
+  "curseforge_project_id": 1847599,
+  "categories": [
+    "CAT-032",
+    "CAT-031",
+    "CAT-036"
+  ],
+  "desired_features": [
+    "FEAT-022"
+  ],
+  "purpose": "Organize keybind lists with collapsible categories, profiles, visual map and conflict assistance.",
+  "benefits": [
+    "Client-side; improves large modpack Controls menus."
+  ],
+  "risks": [
+    "New project with low exact-file adoption; test UI conflicts; GPLv3 obligations need review if distributing modified code."
+  ],
+  "vanilla_plus_fit": "moderate_candidate_fit",
+  "decision": "possible",
+  "priority": "Medium",
+  "inclusion_type": "candidate",
+  "dependencies": [],
+  "conflicts": [],
+  "overlaps": [],
+  "alternatives": [],
+  "configuration": {
+    "status": "not_selected",
+    "notes": "Research only; no configuration or installation approved."
+  },
+  "compatibility": {
+    "minecraft_target": "26.4",
+    "current_status": "verified_release_file",
+    "selected_loader": "Fabric",
+    "verified_file": {
+      "minecraft_version": "26.4",
+      "loader": "Fabric",
+      "version": "1.3.0",
+      "file_name": "control_freak-fabric-26.4-1.3.0.jar",
+      "file_id": "10288274",
+      "release_maturity": "release",
+      "uploaded": "2026-12-13",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/control-freak/files/10288274",
+      "checked_on": "2026-12-16"
+    },
+    "notes": "Exact Fabric 26.4 Release file recorded."
+  },
+  "environment": "client",
+  "multiplayer": "Client-side only; server installation is not required.",
+  "performance": {
+    "status": "not_measured"
+  },
+  "world_safety": {
+    "status": "not_tested"
+  },
+  "licensing": {
+    "status": "source_license_recorded_distribution_review_required",
+    "source": "CurseForge project listing",
+    "project_license": "GNU General Public License version 3 (GPLv3)",
+    "checked_on": "2026-12-16",
+    "distribution_note": "Third-party license remains authoritative. Review actual terms and CurseForge manifest distribution rules before public release."
+  },
+  "installation": {
+    "status": "not_installed"
+  },
+  "testing": {
+    "status": "not_tested",
+    "combined_runtime": false,
+    "public_multiplayer": false
+  },
+  "evidence": [
+    {
+      "type": "official_project_page",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/control-freak",
+      "checked_on": "2026-12-16",
+      "claim": "Official project page reviewed for identity, features, environment and license."
+    },
+    {
+      "type": "official_file_page",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/control-freak/files/10288274",
+      "checked_on": "2026-12-16",
+      "claim": "Exact Fabric 26.4 Release 1.3.0, file ID 10288274.",
+      "file_id": "10288274",
+      "minecraft_version": "26.4",
+      "loader": "Fabric",
+      "version": "1.3.0",
+      "release_maturity": "release"
+    }
+  ],
+  "research_status": "current",
+  "last_updated": "2026-12-16",
+  "owner_selection": "research_candidate",
+  "proposed_role": "research_only"
+}

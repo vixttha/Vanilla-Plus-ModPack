@@ -27,3 +27,4 @@ The following decisions are preserved from the owner's explicit design choices. 
 ## Provenance
 
 The BNAI foundation is based on the pinned BNAI v0.0.0.7 source revision recorded in `install-manifest.json`. The approved external catalog reference is not an installation or dependency of this branch.
+| OD-020 | Expand the research catalog to inventory management, backpacks, building, exploration, farming, animals, sound, animations, accessibility and world improvements; research only, no installation or pack selection | Approved |

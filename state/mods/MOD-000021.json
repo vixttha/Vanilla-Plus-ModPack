@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "id": "MOD-000021",
+  "name": "BetterDeco: Vanilla Furniture Mod",
+  "aliases": [],
+  "author": "Tier1234",
+  "project_url": "https://www.curseforge.com/minecraft/mc-mods/betterdeco",
+  "curseforge_project_id": 1343678,
+  "categories": [
+    "CAT-030"
+  ],
+  "desired_features": [
+    "FEAT-016"
+  ],
+  "purpose": "Vanilla-friendly furniture and decoration additions.",
+  "benefits": [
+    "Explicitly aims for vanilla-friendly styling."
+  ],
+  "risks": [
+    "Review palette, recipes, block count and overlap with furniture mods."
+  ],
+  "vanilla_plus_fit": "high_candidate_fit",
+  "decision": "possible",
+  "priority": "High",
+  "inclusion_type": "candidate",
+  "dependencies": [],
+  "conflicts": [],
+  "overlaps": [],
+  "alternatives": [],
+  "configuration": {
+    "status": "not_selected",
+    "notes": "Research only; no configuration or installation approved."
+  },
+  "compatibility": {
+    "minecraft_target": "26.4",
+    "current_status": "verified_release_file",
+    "selected_loader": "Fabric",
+    "verified_file": {
+      "minecraft_version": "26.4",
+      "loader": "Fabric",
+      "version": "2.0.7",
+      "file_name": "better_deco-fabric-26.4-2.0.7.jar",
+      "file_id": "10172778",
+      "release_maturity": "release",
+      "uploaded": "2026-12-09",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/betterdeco/files/10172778",
+      "checked_on": "2026-12-16"
+    },
+    "notes": "Exact Fabric 26.4 Release file recorded."
+  },
+  "environment": "client & server",
+  "multiplayer": "Follow project client/server instructions; verify dependencies before installation.",
+  "performance": {
+    "status": "not_measured"
+  },
+  "world_safety": {
+    "status": "not_tested"
+  },
+  "licensing": {
+    "status": "source_license_recorded_distribution_review_required",
+    "source": "CurseForge project listing",
+    "project_license": "MIT License",
+    "checked_on": "2026-12-16",
+    "distribution_note": "Third-party license remains authoritative. Review actual terms and CurseForge manifest distribution rules before public release."
+  },
+  "installation": {
+    "status": "not_installed"
+  },
+  "testing": {
+    "status": "not_tested",
+    "combined_runtime": false,
+    "public_multiplayer": false
+  },
+  "evidence": [
+    {
+      "type": "official_project_page",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/betterdeco",
+      "checked_on": "2026-12-16",
+      "claim": "Official project page reviewed for identity, features, environment and license."
+    },
+    {
+      "type": "official_file_page",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/betterdeco/files/10172778",
+      "checked_on": "2026-12-16",
+      "claim": "Exact Fabric 26.4 Release 2.0.7, file ID 10172778.",
+      "file_id": "10172778",
+      "minecraft_version": "26.4",
+      "loader": "Fabric",
+      "version": "2.0.7",
+      "release_maturity": "release"
+    }
+  ],
+  "research_status": "current",
+  "last_updated": "2026-12-16",
+  "owner_selection": "research_candidate",
+  "proposed_role": "research_only"
+}

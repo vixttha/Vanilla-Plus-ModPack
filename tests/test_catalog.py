@@ -105,5 +105,22 @@ class CatalogTests(unittest.TestCase):
             self.assertIn(mod_id, proposed_text)
         self.assertFalse(any(m["decision"] == "confirmed" for m in self.mods))
 
+
+    def test_research_expansion_stays_outside_the_proposed_core(self):
+        selection = read_json(STATE / "pack-selection.json")
+        research_ids = {f"MOD-{i:06d}" for i in range(16, 43)}
+        self.assertEqual(set(selection["research_scope"]["candidate_ids"]), research_ids)
+        core = {x["mod_id"] for x in selection["proposed_core_mods"]}
+        self.assertTrue(research_ids.isdisjoint(core))
+        for mod in self.mods:
+            if mod["id"] in research_ids:
+                self.assertEqual(mod["decision"], "possible")
+                self.assertIn(mod["research_status"], {"current", "blocked"})
+                self.assertEqual(mod["installation"]["status"], "not_installed")
+        self.assertEqual(len(self.mods), 42)
+        self.assertEqual(len(self.features), 22)
+        self.assertEqual(next(m for m in self.mods if m["id"] == "MOD-000026")["dependencies"], ["MOD-000042"])
+        self.assertEqual(next(m for m in self.mods if m["id"] == "MOD-000041")["research_status"], "blocked")
+
 if __name__ == "__main__":
     unittest.main()

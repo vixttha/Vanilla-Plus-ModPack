@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "id": "MOD-000042",
+  "name": "Balm",
+  "aliases": [],
+  "author": "BlayTheNinth",
+  "project_url": "https://www.curseforge.com/minecraft/mc-mods/balm",
+  "curseforge_project_id": 531761,
+  "categories": [
+    "CAT-004"
+  ],
+  "desired_features": [],
+  "purpose": "Shared abstraction/API library required by Farming for Blockheads.",
+  "benefits": [
+    "Exact Fabric 26.4 release; established library."
+  ],
+  "risks": [
+    "Dependency-only candidate; include only if Farming for Blockheads or another selected mod requires it; distribution terms need review."
+  ],
+  "vanilla_plus_fit": "high_candidate_fit",
+  "decision": "possible",
+  "priority": "Dependency",
+  "inclusion_type": "dependency_candidate",
+  "dependencies": [],
+  "conflicts": [],
+  "overlaps": [],
+  "alternatives": [],
+  "configuration": {
+    "status": "not_selected",
+    "notes": "Research only; no configuration or installation approved."
+  },
+  "compatibility": {
+    "minecraft_target": "26.4",
+    "current_status": "verified_release_file",
+    "selected_loader": "Fabric",
+    "verified_file": {
+      "minecraft_version": "26.4",
+      "loader": "Fabric",
+      "version": "26.4.0.3",
+      "file_name": "balm-fabric-26.4-26.4.0.3.jar",
+      "file_id": "10227847",
+      "release_maturity": "release",
+      "uploaded": "2026-12-11",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/balm/files/10227847",
+      "checked_on": "2026-12-16"
+    },
+    "notes": "Exact Fabric 26.4 Release file recorded."
+  },
+  "environment": "client & server",
+  "multiplayer": "Follow project client/server instructions; verify dependencies before installation.",
+  "performance": {
+    "status": "not_measured"
+  },
+  "world_safety": {
+    "status": "not_tested"
+  },
+  "licensing": {
+    "status": "source_license_recorded_distribution_review_required",
+    "source": "CurseForge project listing",
+    "project_license": "All Rights Reserved",
+    "checked_on": "2026-12-16",
+    "distribution_note": "Third-party license remains authoritative. Review actual terms and CurseForge manifest distribution rules before public release."
+  },
+  "installation": {
+    "status": "not_installed"
+  },
+  "testing": {
+    "status": "not_tested",
+    "combined_runtime": false,
+    "public_multiplayer": false
+  },
+  "evidence": [
+    {
+      "type": "official_project_page",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/balm",
+      "checked_on": "2026-12-16",
+      "claim": "Official project page reviewed for identity, features, environment and license."
+    },
+    {
+      "type": "official_file_page",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/balm/files/10227847",
+      "checked_on": "2026-12-16",
+      "claim": "Exact Fabric 26.4 Release 26.4.0.3, file ID 10227847.",
+      "file_id": "10227847",
+      "minecraft_version": "26.4",
+      "loader": "Fabric",
+      "version": "26.4.0.3",
+      "release_maturity": "release"
+    }
+  ],
+  "research_status": "current",
+  "last_updated": "2026-12-16",
+  "owner_selection": "dependency_candidate",
+  "proposed_role": "research_only"
+}

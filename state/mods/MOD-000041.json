@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "id": "MOD-000041",
+  "name": "Accessibility Alerts",
+  "aliases": [],
+  "author": "Not captured — verify on project page",
+  "project_url": "https://www.curseforge.com/minecraft/mc-mods/accessibility-alerts",
+  "curseforge_project_id": null,
+  "categories": [
+    "CAT-032",
+    "CAT-031"
+  ],
+  "desired_features": [
+    "FEAT-022"
+  ],
+  "purpose": "Directional visual alerts for important sounds and threats, supporting deaf/hard-of-hearing players and people playing without audio.",
+  "benefits": [
+    "Visual sound-direction and hostile-mob warnings with configurable ranges and display scaling."
+  ],
+  "risks": [
+    "No Fabric 26.4 file found; official listing only showed 1.21.1 and 26.1–26.3. Keep blocked until 26.4 release."
+  ],
+  "vanilla_plus_fit": "conditional_candidate_fit",
+  "decision": "possible",
+  "priority": "Blocked",
+  "inclusion_type": "blocked_candidate",
+  "dependencies": [],
+  "conflicts": [],
+  "overlaps": [],
+  "alternatives": [],
+  "configuration": {
+    "status": "not_selected",
+    "notes": "Research only; no configuration or installation approved."
+  },
+  "compatibility": {
+    "minecraft_target": "26.4",
+    "current_status": "no_26_4_file_found",
+    "selected_loader": "Fabric",
+    "verified_file": null,
+    "notes": "No Fabric 26.4 file found; latest listed compatibility is 26.3."
+  },
+  "environment": "client",
+  "multiplayer": "Client-side only; server installation is not required.",
+  "performance": {
+    "status": "not_measured"
+  },
+  "world_safety": {
+    "status": "not_tested"
+  },
+  "licensing": {
+    "status": "source_license_recorded_distribution_review_required",
+    "source": "CurseForge project listing",
+    "project_license": "MIT License",
+    "checked_on": "2026-12-16",
+    "distribution_note": "Third-party license remains authoritative. Review actual terms and CurseForge manifest distribution rules before public release."
+  },
+  "installation": {
+    "status": "not_installed"
+  },
+  "testing": {
+    "status": "not_tested",
+    "combined_runtime": false,
+    "public_multiplayer": false
+  },
+  "evidence": [
+    {
+      "type": "official_project_page",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/accessibility-alerts",
+      "checked_on": "2026-12-16",
+      "claim": "Official project page reviewed for identity, features, environment and license."
+    },
+    {
+      "type": "official_compatibility_listing",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/accessibility-alerts",
+      "checked_on": "2026-12-16",
+      "claim": "No Fabric 26.4 file found; latest listed compatibility is 26.3.",
+      "file_id": null,
+      "minecraft_version": "26.3",
+      "loader": "Fabric",
+      "version": "1.0.0 (last listed for 26.3)",
+      "release_maturity": "release"
+    }
+  ],
+  "research_status": "blocked",
+  "last_updated": "2026-12-16",
+  "owner_selection": "blocked_candidate",
+  "proposed_role": "research_only"
+}

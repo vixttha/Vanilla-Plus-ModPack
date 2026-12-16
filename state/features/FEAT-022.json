@@ -1,0 +1,26 @@
+{
+  "id": "FEAT-022",
+  "slug": "accessibility-and-input-controls",
+  "title": "Accessibility, magnification and input controls",
+  "owner_status": "requested",
+  "description": "Explore visual magnification, more manageable controls and accessibility-first visual alerts while preserving Minecraft's built-in accessibility settings.",
+  "categories": [
+    "CAT-032",
+    "CAT-031",
+    "CAT-036"
+  ],
+  "candidate_mods": [
+    "MOD-000034",
+    "MOD-000035",
+    "MOD-000041"
+  ],
+  "acceptance": [
+    "Preserve vanilla subtitles and accessibility options.",
+    "Only select a caption/visual-alert enhancement with an exact 26.4 Fabric release.",
+    "Review keybinds, readability and motion comfort."
+  ],
+  "open_questions": [
+    "Find a supported 26.4 Fabric caption or visual-alert enhancement.",
+    "Which controls and readability accommodations should be improved?"
+  ]
+}

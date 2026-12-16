@@ -161,5 +161,50 @@
     "public_multiplayer_tested": false,
     "confirmed_mods": 0,
     "denied_mods": 0
+  },
+  "research_scope": {
+    "status": "research_only_not_selected",
+    "candidate_ids": [
+      "MOD-000016",
+      "MOD-000017",
+      "MOD-000018",
+      "MOD-000019",
+      "MOD-000020",
+      "MOD-000021",
+      "MOD-000022",
+      "MOD-000023",
+      "MOD-000024",
+      "MOD-000025",
+      "MOD-000026",
+      "MOD-000027",
+      "MOD-000028",
+      "MOD-000029",
+      "MOD-000030",
+      "MOD-000031",
+      "MOD-000032",
+      "MOD-000033",
+      "MOD-000034",
+      "MOD-000035",
+      "MOD-000036",
+      "MOD-000037",
+      "MOD-000038",
+      "MOD-000039",
+      "MOD-000040",
+      "MOD-000041",
+      "MOD-000042"
+    ],
+    "categories": [
+      "inventory management",
+      "backpacks",
+      "building and decoration",
+      "farming and food",
+      "animals and pets",
+      "exploration and structures",
+      "world improvements",
+      "sound and atmosphere",
+      "animations",
+      "accessibility and input controls"
+    ],
+    "notes": "All new records remain Possible. Existing seven-mod proposed core, two optional candidates and one investigation candidate are unchanged. No installation or profile changes authorized."
   }
 }

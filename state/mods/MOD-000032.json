@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "id": "MOD-000032",
+  "name": "Better World Generation",
+  "aliases": [],
+  "author": "BuildWithoutReason",
+  "project_url": "https://www.curseforge.com/minecraft/mc-mods/better-world-generation",
+  "curseforge_project_id": 1656177,
+  "categories": [
+    "CAT-023"
+  ],
+  "desired_features": [
+    "FEAT-019"
+  ],
+  "purpose": "Configurable oceans, continents, mountains, terrain and climate at world creation.",
+  "benefits": [
+    "World-generation settings at world creation; exact Fabric 26.4 release published."
+  ],
+  "risks": [
+    "Zero downloads shown for exact Fabric file at research time; low maturity; do not combine with another terrain overhaul."
+  ],
+  "vanilla_plus_fit": "conditional_candidate_fit",
+  "decision": "possible",
+  "priority": "Low",
+  "inclusion_type": "candidate",
+  "dependencies": [],
+  "conflicts": [],
+  "overlaps": [],
+  "alternatives": [],
+  "configuration": {
+    "status": "not_selected",
+    "notes": "Research only; no configuration or installation approved."
+  },
+  "compatibility": {
+    "minecraft_target": "26.4",
+    "current_status": "verified_release_file",
+    "selected_loader": "Fabric",
+    "verified_file": {
+      "minecraft_version": "26.4",
+      "loader": "Fabric",
+      "version": "1.5.2",
+      "file_name": "betterworldgen-1.5.2-mc26.4-fabric.jar",
+      "file_id": "10296425",
+      "release_maturity": "release",
+      "uploaded": "2026-12-14",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/better-world-generation/files/10296425",
+      "checked_on": "2026-12-16"
+    },
+    "notes": "Exact Fabric 26.4 Release file recorded."
+  },
+  "environment": "client & server",
+  "multiplayer": "Follow project client/server instructions; verify dependencies before installation.",
+  "performance": {
+    "status": "not_measured"
+  },
+  "world_safety": {
+    "status": "new_world_generation_only_review_required"
+  },
+  "licensing": {
+    "status": "source_license_recorded_distribution_review_required",
+    "source": "CurseForge project listing",
+    "project_license": "MIT License",
+    "checked_on": "2026-12-16",
+    "distribution_note": "Third-party license remains authoritative. Review actual terms and CurseForge manifest distribution rules before public release."
+  },
+  "installation": {
+    "status": "not_installed"
+  },
+  "testing": {
+    "status": "not_tested",
+    "combined_runtime": false,
+    "public_multiplayer": false
+  },
+  "evidence": [
+    {
+      "type": "official_project_page",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/better-world-generation",
+      "checked_on": "2026-12-16",
+      "claim": "Official project page reviewed for identity, features, environment and license."
+    },
+    {
+      "type": "official_file_page",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/better-world-generation/files/10296425",
+      "checked_on": "2026-12-16",
+      "claim": "Exact Fabric 26.4 Release 1.5.2, file ID 10296425.",
+      "file_id": "10296425",
+      "minecraft_version": "26.4",
+      "loader": "Fabric",
+      "version": "1.5.2",
+      "release_maturity": "release"
+    }
+  ],
+  "research_status": "current",
+  "last_updated": "2026-12-16",
+  "owner_selection": "research_candidate",
+  "proposed_role": "research_only"
+}

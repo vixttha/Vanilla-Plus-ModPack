@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "id": "MOD-000031",
+  "name": "ReTerraForged: From the Ashes",
+  "aliases": [],
+  "author": "Vladeezy",
+  "project_url": "https://www.curseforge.com/minecraft/mc-mods/reterraforged-from-the-ashes",
+  "curseforge_project_id": 1749029,
+  "categories": [
+    "CAT-023"
+  ],
+  "desired_features": [
+    "FEAT-019"
+  ],
+  "purpose": "Major Overworld terrain preset with erosion-shaped continents, mountains, rivers and climate-driven biomes.",
+  "benefits": [
+    "Exact Fabric 26.4 release; author documents dedicated-server tests and vanilla-client joining."
+  ],
+  "risks": [
+    "New-world-only. Author documents 26.3 preset worlds do not open on 26.4 because minecraft:interpolated was removed; requires Java 25, Fabric Loader 0.20.1+ and API 0.169+."
+  ],
+  "vanilla_plus_fit": "conditional_candidate_fit",
+  "decision": "possible",
+  "priority": "Low",
+  "inclusion_type": "candidate",
+  "dependencies": [],
+  "conflicts": [],
+  "overlaps": [],
+  "alternatives": [],
+  "configuration": {
+    "status": "not_selected",
+    "notes": "Research only; no configuration or installation approved."
+  },
+  "compatibility": {
+    "minecraft_target": "26.4",
+    "current_status": "verified_release_file",
+    "selected_loader": "Fabric",
+    "verified_file": {
+      "minecraft_version": "26.4",
+      "loader": "Fabric",
+      "version": "0.0.38",
+      "file_name": "reterraforged-0.0.38-fabric-26.4.jar",
+      "file_id": "10324739",
+      "release_maturity": "release",
+      "uploaded": "2026-12-15",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/reterraforged-from-the-ashes/files/10324739",
+      "checked_on": "2026-12-16"
+    },
+    "notes": "Exact Fabric 26.4 Release file recorded."
+  },
+  "environment": "client & server",
+  "multiplayer": "Follow project client/server instructions; verify dependencies before installation.",
+  "performance": {
+    "status": "not_measured"
+  },
+  "world_safety": {
+    "status": "new_world_generation_only_review_required"
+  },
+  "licensing": {
+    "status": "source_license_recorded_distribution_review_required",
+    "source": "CurseForge project listing",
+    "project_license": "GNU Lesser General Public License version 3 (LGPLv3)",
+    "checked_on": "2026-12-16",
+    "distribution_note": "Third-party license remains authoritative. Review actual terms and CurseForge manifest distribution rules before public release."
+  },
+  "installation": {
+    "status": "not_installed"
+  },
+  "testing": {
+    "status": "not_tested",
+    "combined_runtime": false,
+    "public_multiplayer": false
+  },
+  "evidence": [
+    {
+      "type": "official_project_page",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/reterraforged-from-the-ashes",
+      "checked_on": "2026-12-16",
+      "claim": "Official project page reviewed for identity, features, environment and license."
+    },
+    {
+      "type": "official_file_page",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/reterraforged-from-the-ashes/files/10324739",
+      "checked_on": "2026-12-16",
+      "claim": "Exact Fabric 26.4 Release 0.0.38, file ID 10324739.",
+      "file_id": "10324739",
+      "minecraft_version": "26.4",
+      "loader": "Fabric",
+      "version": "0.0.38",
+      "release_maturity": "release"
+    }
+  ],
+  "research_status": "current",
+  "last_updated": "2026-12-16",
+  "owner_selection": "research_candidate",
+  "proposed_role": "research_only"
+}

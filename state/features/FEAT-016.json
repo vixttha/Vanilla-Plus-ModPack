@@ -1,0 +1,27 @@
+{
+  "id": "FEAT-016",
+  "slug": "building-and-decoration",
+  "title": "Building tools and decoration",
+  "owner_status": "requested",
+  "description": "Research practical building tools and decorative options that preserve the vanilla look and survival resource costs.",
+  "categories": [
+    "CAT-030",
+    "CAT-012"
+  ],
+  "candidate_mods": [
+    "MOD-000020",
+    "MOD-000021",
+    "MOD-000022",
+    "MOD-000023",
+    "MOD-000024",
+    "MOD-000033"
+  ],
+  "acceptance": [
+    "Verify resource/tool consumption and claim permissions for batch-building.",
+    "Compare visual style, recipes, block counts and server requirements."
+  ],
+  "open_questions": [
+    "Should survival batch-building be allowed?",
+    "Which single decoration style best fits Vanilla+?"
+  ]
+}

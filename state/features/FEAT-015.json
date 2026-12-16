@@ -1,0 +1,26 @@
+{
+  "id": "FEAT-015",
+  "slug": "inventory-and-portable-storage",
+  "title": "Inventory management and portable storage",
+  "owner_status": "requested",
+  "description": "Research inventory organization, portable storage and wearable backpacks without automatically changing the proposed core.",
+  "categories": [
+    "CAT-009",
+    "CAT-010",
+    "CAT-012"
+  ],
+  "candidate_mods": [
+    "MOD-000016",
+    "MOD-000017",
+    "MOD-000018",
+    "MOD-000019"
+  ],
+  "acceptance": [
+    "Research exact 26.4 Fabric files, capacity, recipes, persistence and multiplayer placement.",
+    "Compare alternatives; do not stack multiple backpack mods by default."
+  ],
+  "open_questions": [
+    "What storage capacity and recipe balance preserve vanilla survival?",
+    "How should backpacks behave on death, in multiplayer and during world upgrades?"
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "schema_version": 1,
+  "id": "MOD-000038",
+  "name": "Sounds",
+  "aliases": [],
+  "author": "IMB11",
+  "project_url": "https://www.curseforge.com/minecraft/mc-mods/sound",
+  "curseforge_project_id": 925889,
+  "categories": [
+    "CAT-029"
+  ],
+  "desired_features": [
+    "FEAT-020"
+  ],
+  "purpose": "Configurable sound effects for block interactions, UI events and common actions.",
+  "benefits": [
+    "170+ sound effects advertised; supports customization."
+  ],
+  "risks": [
+    "Project metadata says Client & Server while description says client-only; verify placement. All Rights Reserved; overlaps ambient suites."
+  ],
+  "vanilla_plus_fit": "moderate_candidate_fit",
+  "decision": "possible",
+  "priority": "Medium",
+  "inclusion_type": "candidate",
+  "dependencies": [],
+  "conflicts": [],
+  "overlaps": [
+    "MOD-000036",
+    "MOD-000039",
+    "MOD-000040"
+  ],
+  "alternatives": [
+    "MOD-000036",
+    "MOD-000039",
+    "MOD-000040"
+  ],
+  "configuration": {
+    "status": "not_selected",
+    "notes": "Research only; no configuration or installation approved."
+  },
+  "compatibility": {
+    "minecraft_target": "26.4",
+    "current_status": "verified_release_file",
+    "selected_loader": "Fabric",
+    "verified_file": {
+      "minecraft_version": "26.4",
+      "loader": "Fabric",
+      "version": "2.7.0",
+      "file_name": "sounds-2.7.0-26.4-fabric.jar",
+      "file_id": "10175901",
+      "release_maturity": "release",
+      "uploaded": "2026-12-09",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/sound/files/10175901",
+      "checked_on": "2026-12-16"
+    },
+    "notes": "Exact Fabric 26.4 Release file recorded."
+  },
+  "environment": "client",
+  "multiplayer": "Client-side only; server installation is not required.",
+  "performance": {
+    "status": "not_measured"
+  },
+  "world_safety": {
+    "status": "not_tested"
+  },
+  "licensing": {
+    "status": "source_license_recorded_distribution_review_required",
+    "source": "CurseForge project listing",
+    "project_license": "All Rights Reserved",
+    "checked_on": "2026-12-16",
+    "distribution_note": "Third-party license remains authoritative. Review actual terms and CurseForge manifest distribution rules before public release."
+  },
+  "installation": {
+    "status": "not_installed"
+  },
+  "testing": {
+    "status": "not_tested",
+    "combined_runtime": false,
+    "public_multiplayer": false
+  },
+  "evidence": [
+    {
+      "type": "official_project_page",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/sound",
+      "checked_on": "2026-12-16",
+      "claim": "Official project page reviewed for identity, features, environment and license."
+    },
+    {
+      "type": "official_file_page",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/sound/files/10175901",
+      "checked_on": "2026-12-16",
+      "claim": "Exact Fabric 26.4 Release 2.7.0, file ID 10175901.",
+      "file_id": "10175901",
+      "minecraft_version": "26.4",
+      "loader": "Fabric",
+      "version": "2.7.0",
+      "release_maturity": "release"
+    }
+  ],
+  "research_status": "current",
+  "last_updated": "2026-12-16",
+  "owner_selection": "research_candidate",
+  "proposed_role": "research_only"
+}

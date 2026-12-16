@@ -78,3 +78,52 @@
 - Owner status: **approved**
 - Proposed core: MOD-000015 (Jade), Fabric 26.4 Release 26.4.1, file 10139971.
 - Open questions: Which information fields should be enabled by default?
+
+
+## FEAT-015 — Inventory management and portable storage
+- Owner status: **requested for research**
+- Candidate records: MOD-000016–MOD-000019.
+- Compare inventory sorting and one backpack option; do not stack backpack mods.
+- Open questions: storage balance, recipes, persistence, death behavior and multiplayer.
+
+## FEAT-016 — Building tools and decoration
+- Owner status: **requested for research**
+- Candidate records: MOD-000020–MOD-000024 and MOD-000033.
+- Compare survival build tools and one coherent decorative style.
+- Open questions: batch-building permissions, resource consumption, recipes and block counts.
+
+## FEAT-017 — Farming, crops and food production
+- Owner status: **requested for research**
+- Candidate records: MOD-000025–MOD-000027.
+- Farming for Blockheads requires MOD-000042 Balm.
+- Open questions: light farming utilities versus broad crop expansion; automation and food balance.
+
+## FEAT-018 — Pets, animal care and husbandry
+- Owner status: **requested for research**
+- Candidate records: MOD-000028–MOD-000029.
+- Prioritize pet safety; keep Beta animal automation separate.
+- Open questions: whether animal breeding should be automated.
+
+## FEAT-019 — Exploration, structures and world improvements
+- Owner status: **requested for research**
+- Candidate records: MOD-000030–MOD-000034.
+- Prefer additive structures before terrain-generation overhauls.
+- Open questions: new-world-only changes and existing-save preservation.
+
+## FEAT-020 — Ambient sound and atmosphere
+- Owner status: **requested for research**
+- Candidate records: MOD-000036 and MOD-000038–MOD-000040.
+- Avoid overlapping sound suites by default.
+- Open questions: environmental ambience versus improved interaction/UI sounds.
+
+## FEAT-021 — Player and world animations
+- Owner status: **requested for research**
+- Candidate records: MOD-000036–MOD-000037.
+- Compare third-person player actions with broader environmental animations.
+- Open questions: visual style, performance and animation conflicts.
+
+## FEAT-022 — Accessibility, magnification and input controls
+- Owner status: **requested for research**
+- Candidate records: MOD-000034, MOD-000035 and MOD-000041.
+- Preserve vanilla accessibility settings and subtitles; Accessibility Alerts has no 26.4 file.
+- Open questions: a verified 26.4 caption/visual-alert enhancement and improved control/readability support.

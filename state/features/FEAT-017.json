@@ -1,0 +1,24 @@
+{
+  "id": "FEAT-017",
+  "slug": "farming-and-food-production",
+  "title": "Farming, crops and food production",
+  "owner_status": "requested",
+  "description": "Explore farming quality-of-life, crop variety and food production while preserving a recognizable vanilla survival economy.",
+  "categories": [
+    "CAT-013",
+    "CAT-014"
+  ],
+  "candidate_mods": [
+    "MOD-000025",
+    "MOD-000026",
+    "MOD-000027"
+  ],
+  "acceptance": [
+    "Record dependencies and exact Fabric 26.4 files.",
+    "Review automation, market trades, crop growth and food balance."
+  ],
+  "open_questions": [
+    "Prefer light farming tools or a larger crop/food expansion?",
+    "Should automated feeding, watering and harvesting be included?"
+  ]
+}

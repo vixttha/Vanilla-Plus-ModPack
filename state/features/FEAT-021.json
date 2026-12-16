@@ -1,0 +1,21 @@
+{
+  "id": "FEAT-021",
+  "slug": "player-and-world-animations",
+  "title": "Player and world animations",
+  "owner_status": "requested",
+  "description": "Explore restrained player, item-use, wildlife and environmental animations that improve feedback without changing gameplay.",
+  "categories": [
+    "CAT-028"
+  ],
+  "candidate_mods": [
+    "MOD-000036",
+    "MOD-000037"
+  ],
+  "acceptance": [
+    "Compare animation coverage and conflicts.",
+    "Keep optional cinematic effects disabled by default."
+  ],
+  "open_questions": [
+    "Prioritize third-person player actions or broader environmental animation?"
+  ]
+}

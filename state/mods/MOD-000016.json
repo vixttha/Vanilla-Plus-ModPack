@@ -1,0 +1,99 @@
+{
+  "schema_version": 1,
+  "id": "MOD-000016",
+  "name": "Inventory Management",
+  "aliases": [],
+  "author": "Roundaround",
+  "project_url": "https://www.curseforge.com/minecraft/mc-mods/inventory-management",
+  "curseforge_project_id": 1293402,
+  "categories": [
+    "CAT-009",
+    "CAT-010",
+    "CAT-012"
+  ],
+  "desired_features": [
+    "FEAT-015"
+  ],
+  "purpose": "Sort, transfer and auto-stack inventories; locked slots, hotbar row swapping and durability alerts.",
+  "benefits": [
+    "Configurable tools reduce repetitive inventory work."
+  ],
+  "risks": [
+    "Multiplayer requires client and server; test modded container behavior."
+  ],
+  "vanilla_plus_fit": "high_candidate_fit",
+  "decision": "possible",
+  "priority": "High",
+  "inclusion_type": "candidate",
+  "dependencies": [],
+  "conflicts": [],
+  "overlaps": [],
+  "alternatives": [],
+  "configuration": {
+    "status": "not_selected",
+    "notes": "Research only; no configuration or installation approved."
+  },
+  "compatibility": {
+    "minecraft_target": "26.4",
+    "current_status": "verified_release_file",
+    "selected_loader": "Fabric",
+    "verified_file": {
+      "minecraft_version": "26.4",
+      "loader": "Fabric",
+      "version": "2.0.3",
+      "file_name": "inventorymanagement-fabric-2.0.3-26.4.jar",
+      "file_id": "10223421",
+      "release_maturity": "release",
+      "uploaded": "2026-12-11",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/inventory-management/files/10223421",
+      "checked_on": "2026-12-16"
+    },
+    "notes": "Exact Fabric 26.4 Release file recorded."
+  },
+  "environment": "client & server",
+  "multiplayer": "Follow project client/server instructions; verify dependencies before installation.",
+  "performance": {
+    "status": "not_measured"
+  },
+  "world_safety": {
+    "status": "not_tested"
+  },
+  "licensing": {
+    "status": "source_license_recorded_distribution_review_required",
+    "source": "CurseForge project listing",
+    "project_license": "All Rights Reserved",
+    "checked_on": "2026-12-16",
+    "distribution_note": "Third-party license remains authoritative. Review actual terms and CurseForge manifest distribution rules before public release."
+  },
+  "installation": {
+    "status": "not_installed"
+  },
+  "testing": {
+    "status": "not_tested",
+    "combined_runtime": false,
+    "public_multiplayer": false
+  },
+  "evidence": [
+    {
+      "type": "official_project_page",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/inventory-management",
+      "checked_on": "2026-12-16",
+      "claim": "Official project page reviewed for identity, features, environment and license."
+    },
+    {
+      "type": "official_file_page",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/inventory-management/files/10223421",
+      "checked_on": "2026-12-16",
+      "claim": "Exact Fabric 26.4 Release 2.0.3, file ID 10223421.",
+      "file_id": "10223421",
+      "minecraft_version": "26.4",
+      "loader": "Fabric",
+      "version": "2.0.3",
+      "release_maturity": "release"
+    }
+  ],
+  "research_status": "current",
+  "last_updated": "2026-12-16",
+  "owner_selection": "research_candidate",
+  "proposed_role": "research_only"
+}
