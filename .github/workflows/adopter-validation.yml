@@ -1,0 +1,28 @@
+name: Veraphify adopter branch checks
+on:
+  push:
+    branches: [Veraphify]
+  pull_request:
+    branches: [Veraphify]
+permissions:
+  contents: read
+jobs:
+  product:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - uses: actions/setup-node@48b55a011bda9f5d6aeb4c2d9c7362e8dae4041e
+        with:
+          node-version: "24.22.3"
+          package-manager-cache: false
+      - uses: actions/setup-python@a309ff8b426b58ec0e2a45f0f869d46889d02405
+        with:
+          python-version: "3.12"
+      - name: Verify product identity and CLI
+        run: |
+          test "$(node veraphifiy.mjs --version)" = "v0.0.9.6"
+          node veraphifiy.mjs --help
+      - name: Run archive, snapshot, discovery and navigation regressions
+        run: node --test tests/archive-integrity.test.mjs tests/snapshots.test.mjs tests/discoveries.test.mjs tests/navigation.test.mjs
+      - name: Check Python helper syntax
+        run: python3 -m py_compile tests/*.py
