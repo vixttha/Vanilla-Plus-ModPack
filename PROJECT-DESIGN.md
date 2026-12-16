@@ -80,6 +80,6 @@ Each third-party mod retains its own license. The Vanilla Plus ModPack repositor
 
 ## Expanded research scope — not selected
 
-The owner requested additional research across inventory management, backpacks, building, exploration, farming, animals, sound, animations, accessibility and world improvements. These are research categories only; they do not change the seven-mod proposed core. Alternatives remain separate and must be compared for compatibility, licensing, balance and vanilla-plus fit. Only one backpack mod and one primary sound suite should normally be considered. Full world-generation overhauls are new-world decisions and must not be layered together casually.
+The owner requested additional research across inventory management, backpacks, building, exploration, farming, animals, sound, animations, accessibility, controller input and world improvements. These are research categories only; they do not change the seven-mod proposed core. Alternatives remain separate and must be compared for compatibility, licensing, balance and vanilla-plus fit. Only one backpack mod and one primary sound suite should normally be considered. Full world-generation overhauls are new-world decisions and must not be layered together casually.
 
 No new candidate is Confirmed, installed or combined-tested.

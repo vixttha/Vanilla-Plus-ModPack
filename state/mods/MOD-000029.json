@@ -35,7 +35,7 @@
   },
   "compatibility": {
     "minecraft_target": "26.4",
-    "current_status": "verified_release_file",
+    "current_status": "verified_beta_file",
     "selected_loader": "Fabric",
     "verified_file": {
       "minecraft_version": "26.4",
@@ -43,7 +43,7 @@
       "version": "0.9.5",
       "file_name": "mob-breeder-0.9.5-26.4.jar",
       "file_id": "10239933",
-      "release_maturity": "release",
+      "release_maturity": "beta",
       "uploaded": "2026-12-12",
       "source_url": "https://www.curseforge.com/minecraft/mc-mods/mob-breeder/files/10239933",
       "checked_on": "2026-12-16"
@@ -89,11 +89,12 @@
       "minecraft_version": "26.4",
       "loader": "Fabric",
       "version": "0.9.5",
-      "release_maturity": "release"
+      "release_maturity": "beta"
     }
   ],
   "research_status": "current",
   "last_updated": "2026-12-16",
   "owner_selection": "research_candidate",
-  "proposed_role": "research_only"
+  "proposed_role": "research_only",
+  "notes": "26.4 file is Beta, very new and low adoption; requires server and every client; test breeding rates, mob caps and pathfinding."
 }

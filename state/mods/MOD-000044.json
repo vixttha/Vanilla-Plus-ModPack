@@ -1,0 +1,99 @@
+{
+  "schema_version": 1,
+  "id": "MOD-000044",
+  "name": "OG Core",
+  "aliases": [],
+  "author": "Miami_mods",
+  "project_url": "https://www.curseforge.com/minecraft/mc-mods/og-core",
+  "curseforge_project_id": 1786936,
+  "categories": [
+    "CAT-004"
+  ],
+  "desired_features": [],
+  "purpose": "Shared library required by the author's OG mods, including Backpacks OG and Chiseleded OG; adds no gameplay content on its own.",
+  "benefits": [
+    "Required shared code/configuration library for the OG mod family.",
+    "MIT license; exact Fabric 26.4 release available.",
+    "One library serves multiple OG mods if any are selected."
+  ],
+  "risks": [
+    "Dependency-only; do not include without a selected dependent mod.",
+    "The current OG Core 1.5.0 file is newer than the selected 1.4.0/1.3.4 OG mod candidates; confirm minimum and compatible versions in CurseForge App.",
+    "No independent gameplay value."
+  ],
+  "vanilla_plus_fit": "conditional_candidate_fit",
+  "decision": "possible",
+  "priority": "Dependency",
+  "inclusion_type": "dependency_candidate",
+  "dependencies": [],
+  "conflicts": [],
+  "overlaps": [],
+  "alternatives": [],
+  "configuration": {
+    "status": "not_selected",
+    "notes": "Dependency only; no standalone selection."
+  },
+  "compatibility": {
+    "minecraft_target": "26.4",
+    "current_status": "verified_release_file",
+    "selected_loader": "Fabric",
+    "verified_file": {
+      "minecraft_version": "26.4",
+      "loader": "Fabric",
+      "version": "1.5.0",
+      "file_name": "OG Core 1.5.0 (Fabric 26.4)",
+      "file_id": "10340479",
+      "release_maturity": "release",
+      "uploaded": "2026-12-15",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/og-core/files/10340479",
+      "checked_on": "2026-12-16"
+    },
+    "notes": "Exact Fabric 26.4 Release 1.5.0, file ID 10340479."
+  },
+  "environment": "client & server",
+  "multiplayer": "Install wherever the dependent OG mod requires it; project says client or server may use it as needed.",
+  "performance": {
+    "status": "not_measured"
+  },
+  "world_safety": {
+    "status": "not_tested"
+  },
+  "licensing": {
+    "status": "source_license_recorded_distribution_review_required",
+    "source": "CurseForge project listing",
+    "project_license": "MIT License",
+    "checked_on": "2026-12-16",
+    "distribution_note": "Review MIT notices and CurseForge manifest distribution requirements before public release."
+  },
+  "installation": {
+    "status": "not_installed"
+  },
+  "testing": {
+    "status": "not_tested",
+    "combined_runtime": false,
+    "public_multiplayer": false
+  },
+  "evidence": [
+    {
+      "type": "official_project_page",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/og-core",
+      "checked_on": "2026-12-16",
+      "claim": "Official project page identifies OG Core as the shared library for OG mods including Chiseleded; adds no gameplay content."
+    },
+    {
+      "type": "official_file_page",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/og-core/files/10340479",
+      "checked_on": "2026-12-16",
+      "claim": "Exact Fabric 26.4 Release 1.5.0, file ID 10340479.",
+      "file_id": "10340479",
+      "minecraft_version": "26.4",
+      "loader": "Fabric",
+      "version": "1.5.0",
+      "release_maturity": "release"
+    }
+  ],
+  "research_status": "current",
+  "last_updated": "2026-12-16",
+  "owner_selection": "dependency_candidate",
+  "proposed_role": "research_only"
+}

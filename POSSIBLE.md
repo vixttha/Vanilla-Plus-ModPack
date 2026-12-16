@@ -1,6 +1,6 @@
 # Possible Mods
 
-All 42 catalog records remain in the Possible decision state. New research roles are tracked separately and do not change the proposed core. Seven are selected for the proposed core, two are optional candidates and one is under investigation. Proposed selection is not Confirmed, installed or combined-tested.
+All 44 catalog records remain in the Possible decision state. New research roles are tracked separately and do not change the proposed core. Seven are selected for the proposed core, two are optional candidates and one is under investigation. Proposed selection is not Confirmed, installed or combined-tested.
 
 - **MOD-000001 — Xaero's Minimap** — Proposed core; Fabric 26.4 Release 26.6.4. [Official project page](https://www.curseforge.com/minecraft/mc-mods/xaeros-minimap)
 - **MOD-000002 — Xaero's World Map** — Proposed core; Fabric 26.4 Release 1.47.5. [Official project page](https://www.curseforge.com/minecraft/mc-mods/xaeros-world-map)
@@ -45,3 +45,6 @@ All 42 catalog records remain in the Possible decision state. New research roles
 - **MOD-000040 — Atmosfera** — Research candidate; Fabric 26.4 Release 2.7.6; file 10200726. [Official project page](https://www.curseforge.com/minecraft/mc-mods/atmosfera)
 - **MOD-000041 — Accessibility Alerts** — Blocked for 26.4; No Fabric 26.4 file found; latest listed support is 26.3. [Official project page](https://www.curseforge.com/minecraft/mc-mods/accessibility-alerts)
 - **MOD-000042 — Balm** — Dependency candidate; Fabric 26.4 Release 26.4.0.3; file 10227847. [Official project page](https://www.curseforge.com/minecraft/mc-mods/balm)
+
+- **MOD-000043 — PadCraft** — Research candidate; Fabric 26.4 Release 1.1.1; file 10348830. [Official project page](https://www.curseforge.com/minecraft/mc-mods/padcraft)
+- **MOD-000044 — OG Core** — Dependency candidate; Fabric 26.4 Release 1.5.0; file 10340479. [Official project page](https://www.curseforge.com/minecraft/mc-mods/og-core)

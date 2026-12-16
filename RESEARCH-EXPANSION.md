@@ -1,7 +1,7 @@
 # Expanded Vanilla+ Research — 2026-12-16
 
 ## Guardrails
-Research expansion only. Minecraft 26.4, Fabric, the seven-mod proposed core, optional X-ray/skills and Player Profiles investigation remain unchanged. All 27 new records remain Possible. No installations, CurseForge profile changes, combined tests or main merge.
+Research expansion only. Minecraft 26.4, Fabric, the seven-mod proposed core, optional X-ray/skills and Player Profiles investigation remain unchanged. All 29 new records remain Possible. No installations, CurseForge profile changes, combined tests or main merge.
 
 ## Inventory management
 - **MOD-000016 Inventory Management** is the strongest first candidate: sorting, transfer, auto-stack, locked slots, hotbar row swapping and durability alerts. Multiplayer requires client and server.
@@ -52,10 +52,12 @@ Research expansion only. Minecraft 26.4, Fabric, the seven-mod proposed core, op
 - **MOD-000034 Simple Zoom**: lightweight client magnification.
 - **MOD-000035 Control Freak**: categories, profiles, visual key map and conflict assistance; an input-organization tool, not a full accessibility suite.
 - **MOD-000041 Accessibility Alerts**: useful directional sound/hostile-mob visual alerts, but no 26.4 Fabric release was found; blocked for this target.
+- **MOD-000043 PadCraft**: controller support, menu navigation, inventory controls and stick settings. Exact 26.4 Fabric release exists, but the project is new and file adoption is low; it is controller/input support, not a complete accessibility suite.
 - Preserve Minecraft Java's built-in accessibility menu and subtitles. A supported 26.4 caption/visual-alert enhancement remains an open research gap.
 
-## Dependency-only record
-- **MOD-000042 Balm** is included only because Farming for Blockheads requires it. Do not add libraries without a selected dependent mod.
+## Dependency-only records
+- **MOD-000042 Balm** is included only because Farming for Blockheads requires it.
+- **MOD-000044 OG Core** is required by the OG mod family, including Backpacks OG and Chiseleded OG. Do not add either dependency library unless a dependent mod is selected.
 
 ## Suggested evaluation order — not a selection
 1. Inventory Management.

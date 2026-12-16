@@ -191,7 +191,9 @@
       "MOD-000039",
       "MOD-000040",
       "MOD-000041",
-      "MOD-000042"
+      "MOD-000042",
+      "MOD-000043",
+      "MOD-000044"
     ],
     "categories": [
       "inventory management",
@@ -203,7 +205,8 @@
       "world improvements",
       "sound and atmosphere",
       "animations",
-      "accessibility and input controls"
+      "accessibility and input controls",
+      "controller navigation and input"
     ],
     "notes": "All new records remain Possible. Existing seven-mod proposed core, two optional candidates and one investigation candidate are unchanged. No installation or profile changes authorized."
   }

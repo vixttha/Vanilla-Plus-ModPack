@@ -124,6 +124,6 @@
 
 ## FEAT-022 — Accessibility, magnification and input controls
 - Owner status: **requested for research**
-- Candidate records: MOD-000034, MOD-000035 and MOD-000041.
+- Candidate records: MOD-000034, MOD-000035, MOD-000041 and MOD-000043.
 - Preserve vanilla accessibility settings and subtitles; Accessibility Alerts has no 26.4 file.
 - Open questions: a verified 26.4 caption/visual-alert enhancement and improved control/readability support.

@@ -23,7 +23,9 @@
   "decision": "possible",
   "priority": "Low",
   "inclusion_type": "candidate",
-  "dependencies": [],
+  "dependencies": [
+    "MOD-000044"
+  ],
   "conflicts": [],
   "overlaps": [],
   "alternatives": [],
@@ -80,7 +82,7 @@
     },
     {
       "type": "official_file_page",
-      "url": "https://www.curseforge.com/minecraft/mc-mods/chiseleded-og",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/chiseleded-og/files/10161241",
       "checked_on": "2026-12-16",
       "claim": "Exact Fabric 26.4 Release 1.3.4, file ID 10161241.",
       "file_id": "10161241",

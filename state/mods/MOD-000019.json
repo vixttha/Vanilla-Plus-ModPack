@@ -25,7 +25,9 @@
   "decision": "possible",
   "priority": "Medium",
   "inclusion_type": "candidate",
-  "dependencies": [],
+  "dependencies": [
+    "MOD-000044"
+  ],
   "conflicts": [],
   "overlaps": [
     "MOD-000017",

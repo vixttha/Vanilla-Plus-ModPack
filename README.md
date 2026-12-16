@@ -11,7 +11,7 @@
 - Multiplayer: public servers only where their rules and technical requirements permit the selected mods.
 - Seven mods are selected for a **proposed core**; they remain Possible until separately promoted to Confirmed.
 - Two optional candidates and one profile mod remain outside the default core.
-- Research catalog expanded to 42 Possible records, including 27 new inventory, backpack, building, farming, animal, exploration, world, sound, animation and accessibility candidates.
+- Research catalog expanded to 44 Possible records, including 29 new inventory, backpack, building, farming, animal, exploration, world, sound, animation and accessibility and controller-input candidates.
 
 ## Decision lists
 

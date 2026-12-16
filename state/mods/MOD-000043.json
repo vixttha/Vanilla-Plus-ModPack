@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "id": "MOD-000043",
+  "name": "PadCraft",
+  "aliases": [],
+  "author": "Plap99",
+  "project_url": "https://www.curseforge.com/minecraft/mc-mods/padcraft",
+  "curseforge_project_id": 1819918,
+  "categories": [
+    "CAT-032",
+    "CAT-031",
+    "CAT-036"
+  ],
+  "desired_features": [
+    "FEAT-022"
+  ],
+  "purpose": "Add customizable controller support, menu navigation, inventory controls and stick settings to Minecraft Java.",
+  "benefits": [
+    "Controller-focused input and menu navigation support.",
+    "Customizable stick settings and inventory controls.",
+    "Configurable duplicate-key alerts; exact Fabric 26.4 release published Dec 16."
+  ],
+  "risks": [
+    "Very new project with low adoption; exact 26.4 file showed only five downloads at research time.",
+    "Test controller detection, button mappings, inventory navigation and menu focus across the complete mod set.",
+    "This is controller/input support, not a complete accessibility suite."
+  ],
+  "vanilla_plus_fit": "moderate_candidate_fit",
+  "decision": "possible",
+  "priority": "Medium",
+  "inclusion_type": "candidate",
+  "dependencies": [],
+  "conflicts": [],
+  "overlaps": [
+    "MOD-000035"
+  ],
+  "alternatives": [
+    "MOD-000035"
+  ],
+  "configuration": {
+    "status": "not_selected",
+    "notes": "Research only; no controller mappings or configuration approved."
+  },
+  "compatibility": {
+    "minecraft_target": "26.4",
+    "current_status": "verified_release_file",
+    "selected_loader": "Fabric",
+    "verified_file": {
+      "minecraft_version": "26.4",
+      "loader": "Fabric",
+      "version": "1.1.1",
+      "file_name": "PadCraft-26.4-Fabric-1.1.1.jar",
+      "file_id": "10348830",
+      "release_maturity": "release",
+      "uploaded": "2026-12-16",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/padcraft/files/10348830",
+      "checked_on": "2026-12-16"
+    },
+    "notes": "Exact Fabric 26.4 Release 1.1.1; file 10348830."
+  },
+  "environment": "client",
+  "multiplayer": "Client-side input support; server installation is not required for controller/menu input features.",
+  "performance": {
+    "status": "not_measured"
+  },
+  "world_safety": {
+    "status": "not_tested"
+  },
+  "licensing": {
+    "status": "source_license_recorded_distribution_review_required",
+    "source": "CurseForge project listing",
+    "project_license": "MIT License",
+    "checked_on": "2026-12-16",
+    "distribution_note": "Review third-party license and CurseForge manifest distribution requirements before public release."
+  },
+  "installation": {
+    "status": "not_installed"
+  },
+  "testing": {
+    "status": "not_tested",
+    "combined_runtime": false,
+    "public_multiplayer": false
+  },
+  "evidence": [
+    {
+      "type": "official_project_page",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/padcraft",
+      "checked_on": "2026-12-16",
+      "claim": "Official project page reviewed for controller, menu navigation, inventory controls, project environment and license."
+    },
+    {
+      "type": "official_file_page",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/padcraft/files/10348830",
+      "checked_on": "2026-12-16",
+      "claim": "Exact Fabric 26.4 Release 1.1.1, file ID 10348830.",
+      "file_id": "10348830",
+      "minecraft_version": "26.4",
+      "loader": "Fabric",
+      "version": "1.1.1",
+      "release_maturity": "release"
+    }
+  ],
+  "research_status": "current",
+  "last_updated": "2026-12-16",
+  "owner_selection": "research_candidate",
+  "proposed_role": "research_only"
+}

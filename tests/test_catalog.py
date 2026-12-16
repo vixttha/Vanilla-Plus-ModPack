@@ -108,7 +108,7 @@ class CatalogTests(unittest.TestCase):
 
     def test_research_expansion_stays_outside_the_proposed_core(self):
         selection = read_json(STATE / "pack-selection.json")
-        research_ids = {f"MOD-{i:06d}" for i in range(16, 43)}
+        research_ids = {f"MOD-{i:06d}" for i in range(16, 45)}
         self.assertEqual(set(selection["research_scope"]["candidate_ids"]), research_ids)
         core = {x["mod_id"] for x in selection["proposed_core_mods"]}
         self.assertTrue(research_ids.isdisjoint(core))
@@ -117,9 +117,11 @@ class CatalogTests(unittest.TestCase):
                 self.assertEqual(mod["decision"], "possible")
                 self.assertIn(mod["research_status"], {"current", "blocked"})
                 self.assertEqual(mod["installation"]["status"], "not_installed")
-        self.assertEqual(len(self.mods), 42)
+        self.assertEqual(len(self.mods), 44)
         self.assertEqual(len(self.features), 22)
         self.assertEqual(next(m for m in self.mods if m["id"] == "MOD-000026")["dependencies"], ["MOD-000042"])
+        self.assertEqual(next(m for m in self.mods if m["id"] == "MOD-000019")["dependencies"], ["MOD-000044"])
+        self.assertEqual(next(m for m in self.mods if m["id"] == "MOD-000023")["dependencies"], ["MOD-000044"])
         self.assertEqual(next(m for m in self.mods if m["id"] == "MOD-000041")["research_status"], "blocked")
 
 if __name__ == "__main__":
