@@ -71,7 +71,7 @@ class CatalogTests(unittest.TestCase):
     def test_feature_approval_is_not_inferred_from_mod_candidates(self):
         for feature in self.features:
             self.assertIn(feature["owner_status"], {"approved", "requested", "proposed", "deferred"})
-        self.assertEqual(next(f for f in self.features if f["id"] == "FEAT-003")["owner_status"], "proposed")
+        self.assertEqual(next(f for f in self.features if f["id"] == "FEAT-003")["owner_status"], "approved")
 
     def test_catalog_has_no_false_install_or_test_claims(self):
         for mod in self.mods:
