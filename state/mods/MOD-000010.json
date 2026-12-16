@@ -10,7 +10,9 @@
     "CAT-001",
     "CAT-027"
   ],
-  "desired_features": [],
+  "desired_features": [
+    "FEAT-013"
+  ],
   "purpose": "Candidate implementation for a potential Vanilla+ quality-of-life improvement.",
   "benefits": [
     "Potential client rendering performance improvement."

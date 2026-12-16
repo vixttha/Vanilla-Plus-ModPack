@@ -1,0 +1,23 @@
+{
+  "id": "FEAT-013",
+  "slug": "performance-optimization",
+  "title": "Client and game logic performance optimization",
+  "owner_status": "approved",
+  "description": "Improve rendering and game logic performance while preserving vanilla gameplay.",
+  "categories": [
+    "CAT-001",
+    "CAT-003"
+  ],
+  "candidate_mods": [
+    "MOD-000010",
+    "MOD-000014"
+  ],
+  "acceptance": [
+    "Keep rendering and game-logic optimization roles distinct.",
+    "Measure startup, frame rate and server tick behavior before and after adding the mods.",
+    "Verify the full mod set remains stable."
+  ],
+  "open_questions": [
+    "Which baseline hardware and test world should be used for repeatable performance comparisons?"
+  ]
+}

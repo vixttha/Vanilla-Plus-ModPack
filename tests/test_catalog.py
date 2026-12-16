@@ -28,7 +28,7 @@ class CatalogTests(unittest.TestCase):
         for mod in self.mods:
             self.assertIn(mod["decision"], {"confirmed", "possible", "denied"})
             self.assertEqual(mod["decision"], "possible")
-            self.assertEqual(mod["research_status"], "refresh_required")
+            self.assertIn(mod["research_status"], {"refresh_required", "current", "blocked"})
             self.assertEqual(mod["installation"]["status"], "not_installed")
             self.assertEqual(mod["testing"]["status"], "not_tested")
 
@@ -77,7 +77,33 @@ class CatalogTests(unittest.TestCase):
         for mod in self.mods:
             self.assertFalse(mod["testing"]["combined_runtime"])
             self.assertFalse(mod["testing"]["public_multiplayer"])
-            self.assertEqual(mod["compatibility"]["current_status"], "not_revalidated")
+            if mod["research_status"] == "current":
+                self.assertIn(mod["compatibility"]["current_status"], {
+                    "verified_release_file", "verified_beta_file", "release_listing_file_id_pending"
+                })
+                self.assertEqual(mod["compatibility"]["verified_file"]["minecraft_version"], "26.4")
+
+
+    def test_owner_selected_proposal_is_separate_from_confirmation(self):
+        selection = read_json(STATE / "pack-selection.json")
+        self.assertEqual(selection["selection_status"], "owner_selected_proposal")
+        core = {x["mod_id"] for x in selection["proposed_core_mods"]}
+        self.assertEqual(core, {
+            "MOD-000001", "MOD-000002", "MOD-000006", "MOD-000010",
+            "MOD-000013", "MOD-000014", "MOD-000015"
+        })
+        for mod in self.mods:
+            if mod["id"] in core:
+                self.assertEqual(mod["decision"], "possible")
+                self.assertEqual(mod["owner_selection"], "proposed_core")
+        self.assertEqual({x["mod_id"] for x in selection["optional_candidates"]},
+                         {"MOD-000005", "MOD-000008"})
+        self.assertEqual({x["mod_id"] for x in selection["investigation_candidates"]},
+                         {"MOD-000007"})
+        proposed_text = (ROOT / "PROPOSED.md").read_text(encoding="utf-8")
+        for mod_id in core:
+            self.assertIn(mod_id, proposed_text)
+        self.assertFalse(any(m["decision"] == "confirmed" for m in self.mods))
 
 if __name__ == "__main__":
     unittest.main()

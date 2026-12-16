@@ -3,15 +3,17 @@
   "slug": "loader-research",
   "title": "Research all three mod loaders",
   "owner_status": "approved",
-  "description": "Compare Forge, NeoForge and Fabric before selecting the mod loader.",
+  "description": "Compare Forge, NeoForge and Fabric before selecting the mod loader; the owner has now selected Fabric for the Minecraft 26.4 proposed pack.",
   "categories": [
     "CAT-004",
     "CAT-036"
   ],
   "candidate_mods": [],
   "acceptance": [
-    "Compare exact 26.4 files, dependencies, maturity and multiplayer requirements.",
-    "Do not choose a loader solely from a small shortlist."
+    "The initial candidate set has exact Fabric 26.4 release evidence recorded.",
+    "Preserve the comparison and reopen loader selection only if a required mod or compatibility issue justifies it."
   ],
-  "open_questions": []
+  "open_questions": [
+    "Revisit the loader only if the final mod set or compatibility tests reveal a blocker."
+  ]
 }

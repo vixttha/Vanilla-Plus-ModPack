@@ -1,85 +1,80 @@
 # Feature Coverage — Derived View
 
 ## FEAT-001 — Vanilla+ scope boundary
-
 - Owner status: **approved**
-- Improve quality of life and add small gameplay expansions while preserving the recognizable vanilla Minecraft experience.
-- Candidate mods: None identified
-- Open questions: None recorded
+- Quality-of-life improvements and small gameplay expansions while preserving recognizable vanilla Minecraft.
+- Candidate mods: None.
+- Open questions: Keep every addition proportionate to the Vanilla+ goal.
 
 ## FEAT-002 — Minimap and waypoints
-
-- Owner status: **requested**
-- Provide a convenient minimap and navigation markers.
-- Candidate mods: MOD-000001 (Xaero's Minimap)
-- Open questions: Which map and waypoint features should be enabled by default?
+- Owner status: **approved**
+- Proposed core: MOD-000001 (Xaero's Minimap).
+- Verified file: Fabric 26.4, 26.6.4, CurseForge file 10213660.
+- Open questions: Default waypoint categories and entity indicators; public-server restrictions.
 
 ## FEAT-003 — Full-screen world map
-
-- Owner status: **proposed**
-- Optional complement to the minimap for viewing explored terrain.
-- Candidate mods: MOD-000002 (Xaero's World Map)
-- Open questions: Is a separate world map wanted, or is the minimap sufficient?
+- Owner status: **approved**
+- Proposed core: MOD-000002 (Xaero's World Map), paired with Xaero's Minimap.
+- Verified file: Fabric 26.4, 1.47.5, CurseForge file 10213644.
+- Open questions: Whether to investigate a server-shared map later.
 
 ## FEAT-004 — Instant whole-tree harvesting
-
 - Owner status: **approved**
-- Breaking one appropriate tree block should harvest the connected tree immediately.
-- Candidate mods: MOD-000003 (Tree Harvester), MOD-000013 (All-in-One VeinMiner & TreeFeller)
-- Open questions: Should harvesting require an axe?; How should tool durability be consumed?; How should player-built wooden structures be protected?
+- Proposed combined candidate: MOD-000013 (All-in-One VeinMiner & TreeFeller).
+- MOD-000003 (Tree Harvester) remains an unselected alternative.
+- Open questions: Activation mode, axe requirements, durability, tree/building protection.
 
 ## FEAT-005 — Instant vein mining
-
 - Owner status: **approved**
-- Breaking one ore block should harvest its connected vein immediately.
-- Candidate mods: MOD-000004 (Ore Harvester), MOD-000013 (All-in-One VeinMiner & TreeFeller)
-- Open questions: Should vein size be limited?; How should tool durability be consumed?
+- Proposed combined candidate: MOD-000013 (All-in-One VeinMiner & TreeFeller).
+- MOD-000004 (Ore Harvester) remains an unselected alternative.
+- Open questions: Vein size, pickaxe requirements, durability, enchantment behavior.
 
 ## FEAT-006 — Optional X-ray utility
-
 - Owner status: **approved**
-- Make X-ray available as an optional utility, not a default gameplay requirement.
-- Candidate mods: MOD-000005 (Better X-Ray)
-- Open questions: Should X-ray be distributed in a separate optional profile or kept as a documented add-on?
+- Optional candidate: MOD-000005 (Better X-ray), Fabric 26.4 Release 2.0.0, file 10201801.
+- Never part of the default core; author says intended for singleplayer and server use only with explicit permission.
+- Open questions: Separate optional profile versus documented add-on.
 
 ## FEAT-007 — Individual player statistics
-
 - Owner status: **approved**
-- Make each player's gameplay statistics and personal records easy to inspect.
-- Candidate mods: MOD-000006 (Better Statistics Screen), MOD-000009 (Tab Info)
-- Open questions: Which statistics should be visible in multiplayer?
+- Proposed core: MOD-000006 (Better Statistics Screen), which improves access to vanilla statistics.
+- MOD-000009 (Tab Info) remains an unselected alternative.
+- Open questions: Which stats should be visible in multiplayer and whether server-side display is needed.
 
 ## FEAT-008 — Individual player profiles
-
-- Owner status: **approved**
-- Give each player an individual profile and persistent identity/history where supported.
-- Candidate mods: MOD-000007 (Player Profiles)
-- Open questions: Which profile fields are wanted?
+- Owner status: **approved capability; mod decision pending**
+- Investigation candidate: MOD-000007 (Player Profiles), Fabric 26.4 Release 1.0.0, file 10180220.
+- Open questions: Persistence, privacy, profile fields, low early adoption and server/unmodded-client behavior.
 
 ## FEAT-009 — Individual player skills
-
-- Owner status: **approved**
-- Allow each player to develop skills through their own gameplay activities.
-- Candidate mods: MOD-000008 (Experience Skills)
-- Open questions: Which skills and progression effects fit Vanilla+?
+- Owner status: **approved capability; optional implementation**
+- Optional experimental candidate: MOD-000008 (Experience Skills), Fabric 26.4 Beta 26.4.0.0, file 10293234.
+- Open questions: Skill list, progression balance, configuration and server authority.
 
 ## FEAT-010 — Public multiplayer where permitted
-
 - Owner status: **approved**
-- Support use on public multiplayer servers where the server's rules and required server-side installation permit it.
-- Candidate mods: MOD-000001 (Xaero's Minimap), MOD-000002 (Xaero's World Map), MOD-000003 (Tree Harvester), MOD-000004 (Ore Harvester), MOD-000009 (Tab Info)
-- Open questions: Which features should remain available when joining an unmodified server?
+- Candidate set includes MOD-000001, MOD-000002 and MOD-000013; server requirements and rules must be checked for each feature.
+- Client-only QoL does not guarantee compatibility with every public server.
+- X-ray requires explicit server permission.
 
-## FEAT-011 — Research all three mod loaders
-
-- Owner status: **approved**
-- Compare Forge, NeoForge and Fabric before selecting the mod loader.
-- Candidate mods: None identified
-- Open questions: None recorded
+## FEAT-011 — Mod loader selection
+- Owner status: **approved; decision completed**
+- Forge, NeoForge and Fabric were compared; owner selected Fabric for the proposed 26.4 pack.
+- Open questions: Reopen only if a required mod or test demonstrates a blocker.
 
 ## FEAT-012 — Latest compatible stable Minecraft
-
 - Owner status: **approved**
-- Prefer the latest stable Minecraft version when the required Vanilla+ mods and loader support it.
-- Candidate mods: None identified
-- Open questions: None recorded
+- Target: Minecraft 26.4, with Fabric 0.20.1 and Fabric API 0.169.4+26.4.
+- Open questions: Upgrade only after exact files and full-pack tests support the newer version.
+
+## FEAT-013 — Client and game logic performance optimization
+- Owner status: **approved**
+- Proposed core: MOD-000010 (Sodium) and MOD-000014 (Lithium).
+- Sodium targets client rendering; Lithium targets game logic and client/server performance.
+- Open questions: Which hardware and test world should be used for repeatable performance comparisons?
+
+## FEAT-014 — Block and entity information HUD
+- Owner status: **approved**
+- Proposed core: MOD-000015 (Jade), Fabric 26.4 Release 26.4.1, file 10139971.
+- Open questions: Which information fields should be enabled by default?

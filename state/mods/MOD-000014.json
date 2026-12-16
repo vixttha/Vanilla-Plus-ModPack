@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "aliases": [],
+  "curseforge_project_id": 360438,
+  "benefits": [
+    "Improves game logic performance on Fabric.",
+    "Suitable for client and dedicated-server use according to the project listing.",
+    "A natural complement to Sodium: Lithium targets game logic while Sodium targets rendering."
+  ],
+  "risks": [
+    "The 26.4 port is a newly published release; test with the complete mod set.",
+    "Back up worlds before first use and report compatibility issues to the author.",
+    "Performance gains depend on workload and hardware; measure rather than assume."
+  ],
+  "vanilla_plus_fit": "candidate_review_required",
+  "decision": "possible",
+  "priority": "Medium",
+  "inclusion_type": "candidate",
+  "dependencies": [],
+  "conflicts": [],
+  "overlaps": [],
+  "alternatives": [],
+  "configuration": {
+    "status": "not_selected",
+    "notes": "No configuration has been approved or tested."
+  },
+  "performance": {
+    "status": "not_measured"
+  },
+  "world_safety": {
+    "status": "not_tested"
+  },
+  "installation": {
+    "status": "not_installed"
+  },
+  "testing": {
+    "status": "not_tested",
+    "combined_runtime": false,
+    "public_multiplayer": false
+  },
+  "last_updated": "2026-12-16",
+  "id": "MOD-000014",
+  "name": "Lithium",
+  "author": "JellySquid",
+  "project_url": "https://www.curseforge.com/minecraft/mc-mods/lithium",
+  "categories": [
+    "CAT-001",
+    "CAT-003"
+  ],
+  "desired_features": [
+    "FEAT-013"
+  ],
+  "purpose": "Optimize Minecraft game logic and reduce client/server processing overhead without intentionally changing vanilla gameplay.",
+  "owner_selection": "proposed_core",
+  "proposed_role": "core",
+  "compatibility": {
+    "minecraft_target": "26.4",
+    "current_status": "verified_release_file",
+    "selected_loader": "Fabric",
+    "verified_file": {
+      "minecraft_version": "26.4",
+      "loader": "Fabric",
+      "version": "0.27.0",
+      "file_name": "lithium-fabric-0.27.0-mc26.4.jar",
+      "file_id": "10145335",
+      "release_maturity": "release",
+      "uploaded": "2026-12-08",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/lithium/files/10145335",
+      "checked_on": "2026-12-16"
+    },
+    "notes": "Exact Fabric 26.4 release file, version 0.27.0, file ID 10145335. This is the first 26.4.x release; backup and combined testing are required."
+  },
+  "environment": "client & server",
+  "multiplayer": "Can be installed client-side and server-side; server installation is relevant to server logic optimization. Verify server compatibility with the complete mod set.",
+  "licensing": {
+    "status": "source_license_recorded_distribution_review_required",
+    "source": "CurseForge project listing",
+    "project_license": "GNU Lesser General Public License version 3 (LGPLv3)",
+    "checked_on": "2026-12-16",
+    "distribution_note": "Preserve LGPLv3 notices and comply with the actual license if distributing modified or bundled files."
+  },
+  "evidence": [
+    {
+      "type": "official_project_page",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/lithium",
+      "checked_on": "2026-12-16",
+      "claim": "Official CurseForge project page reviewed for purpose, environment and LGPLv3 license."
+    },
+    {
+      "type": "official_file_page",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/lithium/files/10145335",
+      "checked_on": "2026-12-16",
+      "claim": "Exact Fabric 26.4 Release 0.27.0, file ID 10145335.",
+      "file_id": "10145335",
+      "minecraft_version": "26.4",
+      "loader": "Fabric",
+      "version": "0.27.0",
+      "release_maturity": "release"
+    }
+  ],
+  "research_status": "current"
+}

@@ -2,8 +2,8 @@
   "id": "FEAT-002",
   "slug": "minimap-and-waypoints",
   "title": "Minimap and waypoints",
-  "owner_status": "requested",
-  "description": "Provide a convenient minimap and navigation markers.",
+  "owner_status": "approved",
+  "description": "Provide Xaero's Minimap and waypoint navigation as part of the proposed core, alongside the full-screen world map.",
   "categories": [
     "CAT-020",
     "CAT-021"
@@ -12,9 +12,10 @@
     "MOD-000001"
   ],
   "acceptance": [
-    "The exact mod and its public-server behavior must be verified."
+    "Exact Fabric 26.4 release file is recorded.",
+    "Public-server map and entity-display behavior must follow each server's rules."
   ],
   "open_questions": [
-    "Which map and waypoint features should be enabled by default?"
+    "Which waypoint categories and entity indicators should be enabled by default?"
   ]
 }

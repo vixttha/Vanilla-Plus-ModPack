@@ -1,0 +1,21 @@
+{
+  "id": "FEAT-014",
+  "slug": "block-and-entity-information-hud",
+  "title": "Block and entity information HUD",
+  "owner_status": "approved",
+  "description": "Show concise, useful information about the block or entity the player is looking at.",
+  "categories": [
+    "CAT-031"
+  ],
+  "candidate_mods": [
+    "MOD-000015"
+  ],
+  "acceptance": [
+    "Information must be readable and configurable.",
+    "The HUD must not obscure ordinary gameplay.",
+    "Verify modded content support and server behavior."
+  ],
+  "open_questions": [
+    "Which fields should be enabled by default?"
+  ]
+}

@@ -78,6 +78,42 @@
       "status": "approved",
       "decision": "External catalogs may be consulted on a task-scoped basis; no embedded dependency or peer-specific binding.",
       "date": "2026-12-16"
+    },
+    {
+      "id": "OD-014",
+      "status": "approved",
+      "decision": "Select Fabric as the mod loader for the Minecraft 26.4 proposed pack after comparing Forge, NeoForge and Fabric.",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "OD-015",
+      "status": "approved",
+      "decision": "Include Xaero's Minimap and Xaero's World Map together in the proposed core.",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "OD-016",
+      "status": "approved",
+      "decision": "Use All-in-One VeinMiner & TreeFeller as the proposed combined tree-harvesting and vein-mining candidate instead of selecting the separate Tree Harvester and Ore Harvester candidates.",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "OD-017",
+      "status": "approved",
+      "decision": "Keep Experience Skills optional and experimental; do not include it in the default core.",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "OD-018",
+      "status": "approved",
+      "decision": "Investigate Player Profiles further; do not yet select it for the proposed core.",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "OD-019",
+      "status": "approved",
+      "decision": "Select Sodium, Lithium, Jade and Better Statistics Screen for the proposed core quality-of-life set.",
+      "date": "2026-12-16"
     }
   ]
 }

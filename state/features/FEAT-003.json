@@ -2,8 +2,8 @@
   "id": "FEAT-003",
   "slug": "full-screen-world-map",
   "title": "Full-screen world map",
-  "owner_status": "proposed",
-  "description": "Optional complement to the minimap for viewing explored terrain.",
+  "owner_status": "approved",
+  "description": "Include Xaero's World Map as the full-screen companion to Xaero's Minimap.",
   "categories": [
     "CAT-020",
     "CAT-021"
@@ -12,9 +12,10 @@
     "MOD-000002"
   ],
   "acceptance": [
-    "Must not duplicate or conflict with the selected minimap."
+    "Use the exact Fabric 26.4 release file recorded in the catalog.",
+    "Verify map persistence, synchronization expectations and server rules before multiplayer use."
   ],
   "open_questions": [
-    "Is a separate world map wanted, or is the minimap sufficient?"
+    "Should the pack use only each player's local explored map, or investigate a server-shared map add-on later?"
   ]
 }

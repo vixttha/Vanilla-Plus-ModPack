@@ -13,13 +13,16 @@
     "MOD-000002",
     "MOD-000003",
     "MOD-000004",
-    "MOD-000009"
+    "MOD-000009",
+    "MOD-000013"
   ],
   "acceptance": [
     "Client-only and server-required mods must be distinguished.",
-    "No feature may be described as public-server compatible without checking server requirements and rules."
+    "No feature may be described as public-server compatible without checking server requirements and rules.",
+    "All-in-One VeinMiner & TreeFeller requires server-side compatibility and server permission for shared harvesting behavior."
   ],
   "open_questions": [
-    "Which features should remain available when joining an unmodified server?"
+    "Which features should remain available when joining an unmodified server?",
+    "Which core mods require server installation rather than client-only installation?"
   ]
 }

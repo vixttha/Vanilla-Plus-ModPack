@@ -2,20 +2,61 @@
 
 ## Product identity
 
-Vanilla Plus ModPack is intended to remain recognizably vanilla Minecraft while adding useful quality-of-life features and small gameplay expansions.
+Vanilla Plus ModPack remains recognizably vanilla Minecraft while adding useful quality-of-life improvements and small gameplay expansions. It is not a kitchen-sink, expert-progression or replacement-for-vanilla pack.
 
-## Approved decisions
+## Approved product decisions
 
 1. Quality of life plus small gameplay expansions.
-2. Research Forge, NeoForge and Fabric before selecting a loader.
-3. Include individual player statistics, player profiles and player skills as desired capabilities.
-4. Whole-tree harvesting and vein mining should be immediate rather than slow multi-block animations.
-5. X-ray is optional, not part of the default experience.
-6. Support public multiplayer only where the specific server permits the relevant features and installation model.
+2. Research Forge, NeoForge and Fabric before selecting a loader; the owner has now selected Fabric for the proposed Minecraft 26.4 pack.
+3. Include individual player statistics, profiles and skills as desired capabilities.
+4. Whole-tree harvesting and vein mining should happen immediately.
+5. X-ray is optional and never part of the default experience.
+6. Public multiplayer is supported only where the specific server permits the relevant features and installation model.
+7. Maintain the permanent Mod List Discussion branch and canonical mod/feature records.
+8. Use verified author/project sources and exact version-specific files.
 
-## Version direction
+## Proposed foundation
 
-Minecraft 26.4 is the current research target recorded for this workspace. Prefer the latest stable Minecraft version only when the loader and selected mods have compatible files and the pack has been tested.
+### Runtime
+
+- Minecraft: 26.4.
+- Loader: Fabric.
+- Fabric Loader: 0.20.1 stable.
+- Fabric API: 0.169.4+26.4 stable.
+
+### Proposed core
+
+- Xaero's Minimap.
+- Xaero's World Map.
+- All-in-One VeinMiner & TreeFeller.
+- Sodium.
+- Lithium.
+- Jade.
+- Better Statistics Screen.
+
+These are selected for the proposed core, not yet moved to the Confirmed list. The combined runtime and dedicated-server behavior remain untested.
+
+### Optional / investigation
+
+- Better X-ray: optional client-side utility, separate from the default core; use on servers only with explicit permission.
+- Experience Skills: optional experimental feature; its current Fabric 26.4 file is Beta.
+- Player Profiles: investigate server behavior, data persistence, privacy and maturity before deciding whether it belongs in the pack.
+
+## Harvesting scope
+
+Use the combined All-in-One candidate instead of installing Tree Harvester and Ore Harvester together. Proposed scope is whole-tree harvesting and connected-ore harvesting. Its additional shovel-based area excavation is outside the approved scope unless separately approved. Activation mode, tool durability, vein limits and structure protection remain test/configuration gates.
+
+## Multiplayer architecture
+
+Classify every mod as client-only, server-required or client-and-server. A client-side convenience mod does not make a feature universally permitted on public servers. Server-side gameplay features require server compatibility and administrator approval. X-ray is not for public servers without explicit permission.
+
+## Version policy
+
+Prefer the latest stable Minecraft version only when the loader and required mods have compatible files and the complete pack has been tested. Preserve a verified playable baseline before upgrades.
+
+## Licensing and distribution
+
+Each third-party mod retains its own license. The Vanilla Plus ModPack repository license does not relicense third-party mods. Review redistribution terms and CurseForge manifest distribution rules before public release; do not bundle mod JARs merely because a project page is available.
 
 ## Explicit non-goals
 
@@ -24,8 +65,15 @@ Minecraft 26.4 is the current research target recorded for this workspace. Prefe
 - Automatically adding every interesting mod.
 - Treating every client-side mod as compatible with every public server.
 - Treating X-ray as universally permitted.
-- Selecting a loader based on one mod alone.
+- Treating file availability as proof of combined runtime compatibility.
 
-## Unresolved design details
+## Open design and verification gates
 
-Tool durability, axe/pickaxe requirements, tree/building protection, vein size limits, player-skill balance, profile fields and optional X-ray packaging remain open questions. Do not convert proposed settings into owner requirements without approval.
+- Confirm the exact individual CurseForge file ID for All-in-One 1.1.9 Fabric 26.4; current indexed listing shows the release, but the exact file ID was not captured.
+- Verify dependencies and required client/server placement in the CurseForge App.
+- Test harvesting activation, durability, structure protection, vein limits and disabling shovel excavation.
+- Test the seven-mod core together in a clean client and dedicated server.
+- Review third-party distribution terms.
+- Decide default map and waypoint settings.
+- Investigate Player Profiles persistence/privacy and Experience Skills progression balance.
+- Decide whether X-ray is a separate optional profile or a documented add-on.

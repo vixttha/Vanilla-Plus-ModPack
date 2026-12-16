@@ -5,7 +5,7 @@
   "aliases": [],
   "author": "Unknown — verify on project listing",
   "project_url": "https://www.curseforge.com/minecraft/mc-mods/better-xray",
-  "curseforge_project_id": null,
+  "curseforge_project_id": 1713176,
   "categories": [
     "CAT-008",
     "CAT-027"
@@ -29,16 +29,28 @@
   "inclusion_type": "optional",
   "compatibility": {
     "minecraft_target": "26.4",
-    "current_status": "not_revalidated",
+    "current_status": "verified_release_file",
     "historical_research_date": "2026-12-14",
     "historical_file_version": "2.0.0",
     "previously_observed_loaders": [
       "Forge"
     ],
-    "notes": "Historical research note only. Refresh exact file, file ID, loader, release maturity and dependencies before approval."
+    "notes": "Exact Fabric 26.4 release file, version 2.0.0, file ID 10201801. Project author says intended for singleplayer; use on servers only with explicit permission.",
+    "selected_loader": "Fabric",
+    "verified_file": {
+      "minecraft_version": "26.4",
+      "loader": "Fabric",
+      "version": "2.0.0",
+      "file_name": "betterxray-26.4-2.0.0.jar",
+      "file_id": "10201801",
+      "release_maturity": "release",
+      "uploaded": "2026-12-10",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/better-xray/files/10201801",
+      "checked_on": "2026-12-16"
+    }
   },
   "environment": "client",
-  "multiplayer": "Use only when the specific server explicitly permits it.",
+  "multiplayer": "Client-side utility. The author states it is intended for singleplayer; use on a server only with explicit permission from that server.",
   "dependencies": [],
   "conflicts": [],
   "overlaps": [],
@@ -54,8 +66,11 @@
     "status": "not_tested"
   },
   "licensing": {
-    "status": "not_assessed_for_distribution",
-    "source": "official project listing must be checked"
+    "status": "source_license_recorded_distribution_review_required",
+    "source": "CurseForge project listing",
+    "project_license": "MIT License",
+    "checked_on": "2026-12-16",
+    "distribution_note": "Third-party license remains authoritative. Review pack redistribution and CurseForge manifest distribution rules before public release; this repository's license does not relicense the mod."
   },
   "installation": {
     "status": "not_installed"
@@ -69,10 +84,23 @@
     {
       "type": "official_project_page",
       "url": "https://www.curseforge.com/minecraft/mc-mods/better-xray",
-      "checked_on": "2026-12-14",
-      "claim": "Project listing used in prior research; exact current file must be refreshed."
+      "checked_on": "2026-12-16",
+      "claim": "Official CurseForge project page reviewed for project identity, environment and license."
+    },
+    {
+      "type": "official_file_page",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/better-xray/files/10201801",
+      "checked_on": "2026-12-16",
+      "claim": "Exact Fabric 26.4 release file, version 2.0.0, file ID 10201801. Project author says intended for singleplayer; use on servers only with explicit permission.",
+      "file_id": "10201801",
+      "minecraft_version": "26.4",
+      "loader": "Fabric",
+      "version": "2.0.0",
+      "release_maturity": "release"
     }
   ],
-  "research_status": "refresh_required",
-  "last_updated": "2026-12-16"
+  "research_status": "current",
+  "last_updated": "2026-12-16",
+  "owner_selection": "optional_candidate",
+  "proposed_role": "optional_candidate"
 }

@@ -1,0 +1,165 @@
+{
+  "schema_version": 1,
+  "selection_status": "owner_selected_proposal",
+  "target": {
+    "minecraft_version": "26.4",
+    "loader": "Fabric"
+  },
+  "runtime_foundation": [
+    {
+      "component": "Fabric Loader",
+      "version": "0.20.1",
+      "maturity": "stable",
+      "source": "https://www.fabricmc.net/2026/12/08/264.html"
+    },
+    {
+      "component": "Fabric API",
+      "version": "0.169.4+26.4",
+      "maturity": "stable",
+      "file_id": "10273003",
+      "license": "Apache-2.0",
+      "source": "https://www.curseforge.com/minecraft/mc-mods/fabric-api/files/10273003"
+    }
+  ],
+  "proposed_core_mods": [
+    {
+      "mod_id": "MOD-000001",
+      "name": "Xaero's Minimap",
+      "version": "26.6.4",
+      "file_id": "10213660",
+      "role": "minimap and waypoints"
+    },
+    {
+      "mod_id": "MOD-000002",
+      "name": "Xaero's World Map",
+      "version": "1.47.5",
+      "file_id": "10213644",
+      "role": "full-screen explored-world map"
+    },
+    {
+      "mod_id": "MOD-000013",
+      "name": "All-in-One VeinMiner & TreeFeller",
+      "version": "1.1.9",
+      "file_id": null,
+      "role": "whole-tree harvesting and vein mining",
+      "verification_note": "Current indexed CurseForge listing reports a Fabric 26.4 Release; individual file ID still needs confirmation in CurseForge App."
+    },
+    {
+      "mod_id": "MOD-000010",
+      "name": "Sodium",
+      "version": "0.9.4",
+      "file_id": "10150741",
+      "role": "client rendering performance"
+    },
+    {
+      "mod_id": "MOD-000014",
+      "name": "Lithium",
+      "version": "0.27.0",
+      "file_id": "10145335",
+      "role": "game logic and server/client performance"
+    },
+    {
+      "mod_id": "MOD-000015",
+      "name": "Jade",
+      "version": "26.4.1",
+      "file_id": "10139971",
+      "role": "block and entity information HUD"
+    },
+    {
+      "mod_id": "MOD-000006",
+      "name": "Better Statistics Screen",
+      "version": "5.11.0+fn-26.4",
+      "file_id": "10160664",
+      "role": "improved access to individual vanilla statistics"
+    }
+  ],
+  "optional_candidates": [
+    {
+      "mod_id": "MOD-000005",
+      "name": "Better X-ray",
+      "version": "2.0.0",
+      "file_id": "10201801",
+      "maturity": "release",
+      "scope": "separate optional client utility; not default; servers require explicit permission"
+    },
+    {
+      "mod_id": "MOD-000008",
+      "name": "Experience Skills",
+      "version": "26.4.0.0",
+      "file_id": "10293234",
+      "maturity": "beta",
+      "scope": "optional experimental progression; not default"
+    }
+  ],
+  "investigation_candidates": [
+    {
+      "mod_id": "MOD-000007",
+      "name": "Player Profiles",
+      "version": "1.0.0",
+      "file_id": "10180220",
+      "maturity": "release",
+      "scope": "investigate server persistence, privacy, low adoption and unmodded-client behavior"
+    }
+  ],
+  "alternatives_not_selected": [
+    {
+      "mod_id": "MOD-000003",
+      "reason": "Separate Tree Harvester; combined candidate selected instead."
+    },
+    {
+      "mod_id": "MOD-000004",
+      "reason": "Separate Ore Harvester; combined candidate selected instead."
+    },
+    {
+      "mod_id": "MOD-000009",
+      "reason": "Tab Info overlaps the initial statistics interface candidate; retain as Possible."
+    },
+    {
+      "mod_id": "MOD-000011",
+      "reason": "JEI not selected for the minimal initial core; retain as Possible."
+    },
+    {
+      "mod_id": "MOD-000012",
+      "reason": "Collective is tied to separate Serilum alternatives; not selected unless a chosen mod requires it."
+    }
+  ],
+  "harvesting_scope": {
+    "include": [
+      "whole-tree harvesting",
+      "connected ore vein mining"
+    ],
+    "exclude_pending_separate_approval": [
+      "shovel-based 3x3 area excavation"
+    ],
+    "open_configuration": [
+      "activation mode",
+      "tool durability",
+      "axe/pickaxe requirements",
+      "vein limits",
+      "structure protection"
+    ]
+  },
+  "multiplayer_policy": {
+    "public_servers": "Only where server rules and technical requirements permit each feature.",
+    "xray": "Never use without explicit server permission.",
+    "server_required_features": "Install/configure on a compatible server where the selected mod requires it."
+  },
+  "release_and_verification_gates": [
+    "Confirm All-in-One 1.1.9 Fabric 26.4 individual CurseForge file ID and dependencies in the app.",
+    "Verify all exact dependencies and client/server placement.",
+    "Review each third-party license and CurseForge manifest distribution requirements.",
+    "Test all proposed core mods together in a clean client.",
+    "Test server-required behavior on a clean dedicated Fabric 26.4 server.",
+    "Validate harvesting durability, activation, structure protection and disabled shovel excavation.",
+    "Verify map behavior and server rules.",
+    "Do not add Player Profiles or Experience Skills to the default core without further owner decision."
+  ],
+  "claims": {
+    "installed": false,
+    "combined_runtime_tested": false,
+    "dedicated_server_tested": false,
+    "public_multiplayer_tested": false,
+    "confirmed_mods": 0,
+    "denied_mods": 0
+  }
+}

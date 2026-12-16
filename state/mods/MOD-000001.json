@@ -5,7 +5,7 @@
   "aliases": [],
   "author": "Xaero",
   "project_url": "https://www.curseforge.com/minecraft/mc-mods/xaeros-minimap",
-  "curseforge_project_id": null,
+  "curseforge_project_id": 263420,
   "categories": [
     "CAT-020",
     "CAT-021"
@@ -28,7 +28,7 @@
   "inclusion_type": "candidate",
   "compatibility": {
     "minecraft_target": "26.4",
-    "current_status": "not_revalidated",
+    "current_status": "verified_release_file",
     "historical_research_date": "2026-12-14",
     "historical_file_version": "26.6.5",
     "previously_observed_loaders": [
@@ -36,9 +36,21 @@
       "NeoForge",
       "Fabric"
     ],
-    "notes": "Historical research note only. Refresh exact file, file ID, loader, release maturity and dependencies before approval."
+    "notes": "Exact Fabric 26.4 release file, version 26.6.4, file ID 10213660.",
+    "selected_loader": "Fabric",
+    "verified_file": {
+      "minecraft_version": "26.4",
+      "loader": "Fabric",
+      "version": "26.6.4",
+      "file_name": "xaerominimap-fabric-26.4-26.6.4.jar",
+      "file_id": "10213660",
+      "release_maturity": "release",
+      "uploaded": "2026-12-11",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/xaeros-minimap/files/10213660",
+      "checked_on": "2026-12-16"
+    }
   },
-  "environment": "client",
+  "environment": "client & server",
   "multiplayer": "Client-side map; server rules may restrict particular display features.",
   "dependencies": [],
   "conflicts": [],
@@ -55,8 +67,11 @@
     "status": "not_tested"
   },
   "licensing": {
-    "status": "not_assessed_for_distribution",
-    "source": "official project listing must be checked"
+    "status": "source_license_recorded_distribution_review_required",
+    "source": "CurseForge project listing",
+    "project_license": "All Rights Reserved",
+    "checked_on": "2026-12-16",
+    "distribution_note": "Third-party license remains authoritative. Review pack redistribution and CurseForge manifest distribution rules before public release; this repository's license does not relicense the mod."
   },
   "installation": {
     "status": "not_installed"
@@ -70,10 +85,23 @@
     {
       "type": "official_project_page",
       "url": "https://www.curseforge.com/minecraft/mc-mods/xaeros-minimap",
-      "checked_on": "2026-12-14",
-      "claim": "Project listing used in prior research; exact current file must be refreshed."
+      "checked_on": "2026-12-16",
+      "claim": "Official CurseForge project page reviewed for project identity, environment and license."
+    },
+    {
+      "type": "official_file_page",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/xaeros-minimap/files/10213660",
+      "checked_on": "2026-12-16",
+      "claim": "Exact Fabric 26.4 release file, version 26.6.4, file ID 10213660.",
+      "file_id": "10213660",
+      "minecraft_version": "26.4",
+      "loader": "Fabric",
+      "version": "26.6.4",
+      "release_maturity": "release"
     }
   ],
-  "research_status": "refresh_required",
-  "last_updated": "2026-12-16"
+  "research_status": "current",
+  "last_updated": "2026-12-16",
+  "owner_selection": "proposed_core",
+  "proposed_role": "core"
 }

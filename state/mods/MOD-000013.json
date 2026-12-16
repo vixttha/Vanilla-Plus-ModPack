@@ -5,7 +5,7 @@
   "aliases": [],
   "author": "in2bubble",
   "project_url": "https://www.curseforge.com/minecraft/mc-mods/all-in-one-veinminer",
-  "curseforge_project_id": null,
+  "curseforge_project_id": 1455090,
   "categories": [
     "CAT-006",
     "CAT-007",
@@ -18,12 +18,14 @@
   "purpose": "Candidate implementation for Instant whole-tree harvesting, Instant vein mining.",
   "benefits": [
     "Combines tree harvesting and vein mining in one configurable mod.",
-    "May reduce the number of separate mods and dependencies."
+    "Supports custom blocks and modded ores/tools according to the project description.",
+    "One selected mod can cover both owner-approved harvesting features."
   ],
   "risks": [
-    "Overlaps with Tree Harvester and Ore Harvester.",
-    "Additional area-digging features may exceed the desired Vanilla+ scope.",
-    "Must be compared for exact loader and server support."
+    "The project also advertises shovel-based area excavation; keep that feature disabled unless separately approved.",
+    "Tool durability, activation mode, tree protection and vein limits need configuration review and testing.",
+    "Exact 26.4 Fabric file ID was not captured from the indexed listing; recheck in CurseForge App before installation.",
+    "Project listing reports All Rights Reserved; public-pack distribution terms need review."
   ],
   "vanilla_plus_fit": "candidate_review_required",
   "decision": "possible",
@@ -31,16 +33,28 @@
   "inclusion_type": "candidate",
   "compatibility": {
     "minecraft_target": "26.4",
-    "current_status": "not_revalidated",
+    "current_status": "release_listing_file_id_pending",
     "historical_research_date": "2026-12-14",
     "historical_file_version": "1.1.9",
     "previously_observed_loaders": [
       "Forge"
     ],
-    "notes": "Historical research note only. Refresh exact file, file ID, loader, release maturity and dependencies before approval."
+    "notes": "Current CurseForge indexed files listing reports 1.1.9 as a Release for Fabric 26.4, uploaded Dec 8, 2026. The individual file ID was not captured and a stale page snapshot showed older results; reconfirm the exact Fabric 26.4 row in the CurseForge App before installation.",
+    "selected_loader": "Fabric",
+    "verified_file": {
+      "minecraft_version": "26.4",
+      "loader": "Fabric",
+      "version": "1.1.9",
+      "file_name": "1.1.9 Fabric 26.4 release entry; exact filename and file ID not captured",
+      "file_id": null,
+      "release_maturity": "release",
+      "uploaded": "2026-12-08",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/all-in-one-veinminer/files/all",
+      "checked_on": "2026-12-16"
+    }
   },
-  "environment": "server",
-  "multiplayer": "Requires compatible server installation.",
+  "environment": "client & server",
+  "multiplayer": "Project metadata lists Client & Server. Install server-side where required; public-server use depends on server installation and rules.",
   "dependencies": [],
   "conflicts": [],
   "overlaps": [
@@ -62,8 +76,11 @@
     "status": "not_tested"
   },
   "licensing": {
-    "status": "not_assessed_for_distribution",
-    "source": "official project listing must be checked"
+    "status": "source_license_recorded_distribution_review_required",
+    "source": "CurseForge project listing",
+    "project_license": "All Rights Reserved",
+    "checked_on": "2026-12-16",
+    "distribution_note": "Third-party license remains authoritative. Review pack redistribution and CurseForge manifest distribution rules before public release; this repository's license does not relicense the mod."
   },
   "installation": {
     "status": "not_installed"
@@ -77,10 +94,30 @@
     {
       "type": "official_project_page",
       "url": "https://www.curseforge.com/minecraft/mc-mods/all-in-one-veinminer",
-      "checked_on": "2026-12-14",
-      "claim": "Project listing used in prior research; exact current file must be refreshed."
+      "checked_on": "2026-12-16",
+      "claim": "Official CurseForge project page reviewed for project identity, environment and license."
+    },
+    {
+      "type": "official_files_listing",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/all-in-one-veinminer/files/all",
+      "checked_on": "2026-12-16",
+      "claim": "Current CurseForge indexed files listing reports 1.1.9 as a Release for Fabric 26.4, uploaded Dec 8, 2026. The individual file ID was not captured and a stale page snapshot showed older results; reconfirm the exact Fabric 26.4 row in the CurseForge App before installation.",
+      "file_id": null,
+      "minecraft_version": "26.4",
+      "loader": "Fabric",
+      "version": "1.1.9",
+      "release_maturity": "release"
     }
   ],
-  "research_status": "refresh_required",
-  "last_updated": "2026-12-16"
+  "research_status": "current",
+  "last_updated": "2026-12-16",
+  "owner_selection": "proposed_core",
+  "proposed_role": "core",
+  "proposed_configuration": {
+    "tree_felling": "include",
+    "vein_mining": "include",
+    "shovel_area_excavation": "exclude_pending_separate_approval",
+    "activation_mode": "owner_configuration_pending",
+    "tool_durability": "test_required"
+  }
 }

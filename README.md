@@ -4,22 +4,24 @@
 
 ## Current project direction
 
-- Minecraft target under research: **26.4**.
-- Mod loader: **not selected**; compare Forge, NeoForge and Fabric.
+- Minecraft target: **26.4**.
+- Mod loader: **Fabric selected** after the initial Forge / NeoForge / Fabric comparison.
 - Gameplay: quality-of-life improvements and small gameplay expansions that preserve vanilla Minecraft.
 - Requested features: minimap/navigation, instant whole-tree harvesting, instant vein mining, optional X-ray, individual player statistics, profiles and skills.
 - Multiplayer: public servers only where their rules and technical requirements permit the selected mods.
-- No individual mod is confirmed yet.
+- Seven mods are selected for a **proposed core**; they remain Possible until separately promoted to Confirmed.
+- Two optional candidates and one profile mod remain outside the default core.
 
 ## Decision lists
 
+- [Proposed pack selection](PROPOSED.md)
 - [Confirmed mods](CONFIRMED.md)
 - [Possible mods](POSSIBLE.md)
 - [100% denied mods](DENIED.md)
 - [Complete mod catalog](MOD-CATALOG.md)
 - [Feature coverage](FEATURE-COVERAGE.md)
 
-The lists are derived from the canonical JSON records in `state/mods/`. Each mod has one permanent ID and exactly one decision status.
+The decision lists are derived from canonical JSON records in `state/mods/`. The separate proposed selection is canonical in `state/pack-selection.json`; proposed does not mean Confirmed, installed or tested.
 
 ## How to add a mod
 
@@ -48,4 +50,4 @@ External catalogs may be consulted by an agent for a specific task, but this bra
 - [Operating workflow](WORKFLOW.md)
 - [Current handoff](HANDOFF.md)
 
-**Status:** v0.0.1 foundation installed. Research candidates are not final selections. No mods have been installed or tested together.
+**Status:** v0.0.1 foundation updated with the owner-selected Fabric 26.4 proposal. No mods have been installed, the combined pack has not been tested, and `main` is unchanged.
