@@ -41,3 +41,17 @@
 - All-in-One VeinMiner & TreeFeller 1.1.9 Fabric 26.4 Release is now verified at file 10147818; shovel excavation remains excluded.
 - Better Statistics Screen requires TCDCommons API MOD-000059 (file 10160658); its custom license limits binary inclusion to CurseForge/Modrinth-hosted modpacks.
 - The proposed seven-mod core is unchanged; no candidate is Confirmed, installed or combined-tested.
+
+
+## Complete interaction matrix — 2026-12-16
+
+- Added INTERACTION-MATRIX.md covering 30 candidates: seven proposed core mods, first-round shortlist, second-round candidates, Ambient Creatures fallback, and RRV/Ecologics/Pet Status research candidates.
+- Matrix records gameplay overlap, entity/block compatibility, required/optional dependencies, license/distribution caveats, world-generation effects, pairwise interaction clusters, and dependency closure.
+- No confirmed hard incompatibility was established from static official evidence. This is not a runtime compatibility claim.
+- Important findings: Clutter/Ambient/Ecologics penguin overlap; Clutter/Ambient capybara overlap; Friends&Foes Crab/Ecologics Coconut Crab coastal overlap; All-in-One/Pet Companions/Clutter/Ecologics resource-economy stacking; Repurposed Structures/Friends&Foes/Variants&Ventures structure and spawner interactions.
+- RRV 9.0.4 is a 26.4 Fabric Release with no required dependencies and optional Traveler's Backpack integration; JEI is a 26.4 Beta alternative.
+- Pet Status 1.0.2 is a 26.4 Fabric Release; it requires Zero Lib 1.0.6+, Architectury API and Fabric API. Compatibility with Pet Companions custom summons remains unverified.
+- Ecologics 2.8.1 is a 26.4 Fabric Release with no dependencies; its source license splits resources (All Rights Reserved) from other code (MIT), so binary/asset redistribution permission needs review.
+- Companion's official Modrinth metadata identifies it as server-side/singleplayer, correcting the repository's generic client/server label; no Pet Companions entity integration is documented.
+- No 26.4 Friends&Foes/Repurposed Structures compatibility add-on was found; the current compatibility mod file is 26.2.
+- This was documentation-only. No canonical mod selection, installation, CurseForge profile change, runtime test, test world, main merge, or release occurred.

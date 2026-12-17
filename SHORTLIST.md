@@ -4,6 +4,8 @@
 **Target:** Minecraft 26.4 · Fabric  
 **Status:** Advisory recommendation only. No mod is confirmed, installed, configured or combined-tested. The seven-mod owner-selected core remains unchanged.
 
+**Interaction audit:** [Complete 30-candidate interaction matrix](INTERACTION-MATRIX.md) covers gameplay overlap, entity support, dependencies, licensing, world generation, and cross-mod interaction clusters. Planning only; no selection or testing authorization.
+
 ## Pack identity
 
 Vanilla Plus should remain recognizably Minecraft, but it may include a deliberate RPG layer—especially for companion progression, exploration and creature discovery. Favor coherent systems with meaningful depth. Avoid progression that trivializes survival, unlimited pet armies, excessive storage/automation, unrelated fantasy rosters and uncontrolled combat power creep. The creature roster should balance believable wildlife with imaginative Minecraft-style creatures.

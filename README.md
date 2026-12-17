@@ -23,6 +23,7 @@
 - [Feature coverage](FEATURE-COVERAGE.md)
 - [Expanded research findings](RESEARCH-EXPANSION.md)
 - [Recommended Vanilla+ shortlist and every inclusion/exclusion rationale](SHORTLIST.md)
+- [Complete 30-candidate interaction matrix](INTERACTION-MATRIX.md)
 - [Next research and isolated testing plan](NEXT-RESEARCH-TEST-PLAN.md)
 - [Proposed item/recipe discovery feature](FEATURE-COVERAGE.md#feat-024--item-and-recipe-discovery)
 
