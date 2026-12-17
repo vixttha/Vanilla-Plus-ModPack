@@ -1,7 +1,7 @@
 # Expanded Vanilla+ Research — 2026-12-16
 
 ## Guardrails
-Research expansion only. Minecraft 26.4, Fabric, the seven-mod proposed core, optional X-ray/skills and Player Profiles investigation remain unchanged. All 52 research-scope records (MOD-000016–MOD-000067) remain Possible. No installations, CurseForge profile changes, combined tests or main merge.
+Research expansion only. Minecraft 26.4, Fabric, the seven-mod proposed core, optional X-ray/skills and Player Profiles investigation remain unchanged. All 54 research-scope records (MOD-000016–MOD-000069) remain Possible. No installations, CurseForge profile changes, combined tests or main merge.
 
 ## Inventory management
 - **MOD-000016 Inventory Management** is the strongest first candidate: sorting, transfer, auto-stack, locked slots, hotbar row swapping and durability alerts. Multiplayer requires client and server.
@@ -193,3 +193,17 @@ The pet requirement needs a deliberate choice between lightweight animal care an
 7. Verify every dependency and license/distribution condition in CurseForge App before owner selection.
 
 All new records remain Possible. No new mod is Confirmed, installed or combined-tested; the seven-mod proposed core remains unchanged.
+
+
+## Owner decision reconciliation — 2026-12-16
+
+The owner has now selected **full companion progression** and **a balanced mixture of realistic wildlife and Minecraft-style/fantasy creatures**. This supersedes earlier language that treated RPG progression as outside the desired pack boundary. RPG depth is acceptable; progression that trivializes core survival, exploration, combat, gathering, travel or economy is not.
+
+- **Pet Companions (MOD-000065)** becomes the primary full-system test candidate, not a merely optional RPG experiment. Its 26.4 Fabric Release is 1.3.0/file 10148691; the project page documents one active companion, a two-member retinue, unlock challenges, levels 1–100, ten-level seals, talents/training, expeditions, guild ranks/villages and sanctuaries. The requirements paragraph still lists 26.3/26.2 despite a 26.4 release listing. It supports dedicated servers and per-player persistence; exact runtime compatibility still requires testing.
+- **Companion (MOD-000028)** becomes a possible safety-support layer, not the primary pet system. Test it alone and then with Pet Companions because teleport/follow/recovery logic overlaps. Its All Rights Reserved status needs explicit distribution permission review.
+- **Mochi Pets (MOD-000068)** is newly cataloged as a possible single-species alternative. Exact Fabric 26.4 Release 0.34.2+26.4 is Modrinth version ID 6dqcgr9r. It has rich personality, home and progression systems, but also flight/morphs, combat, vein/tree mining and a 54-slot backpack. It requires GeckoLib; the exact Fabric 26.4 GeckoLib file found is Alpha 5.6-alpha-1 (MOD-000069), and modpack permission is unresolved. Both records remain blocked from normal testing.
+- **Tame Every Mob (MOD-000064)** remains a secondary alternative; its breadth, hostile-mob taming, ride upgrades and storage need a high power-budget review and distribution permission.
+- **[CMSJ] Pets (MOD-000066)** remains blocked for multiplayer because the author says Beta and singleplayer-only tested.
+- **Friends&Foes (MOD-000060)** is the first vanilla-like Mob Vote/creature layer. Compare **Clutter: Bestiary (MOD-000062)** as a broad realistic-plus-magical wildlife layer with **Ambient Creatures (MOD-000063)** as the smaller realistic option. Test separately before combining; add **Variants&Ventures (MOD-000061)** only after the base ecosystem passes.
+
+The complete staged plan is [NEXT-RESEARCH-TEST-PLAN.md](NEXT-RESEARCH-TEST-PLAN.md). It is planning only; no profile installation or runtime test is authorized.

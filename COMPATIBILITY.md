@@ -191,3 +191,21 @@ CurseForge's current support instructions state that CurseForge-hosted mods are 
 | MOD-000067 | Architectury API | 23.2.3 · 10305251 | Release | Client & Server | LGPLv3; required by Clutter: Bestiary |
 
 Fabric API 0.169.4+26.4 (file 10273003) is already in `runtime_foundation` and is not duplicated as a gameplay-mod record. The exact 26.4 file for [CMSJ] Pets is not yet captured by file ID; do not install it until the official file identity is pinned.
+
+
+## Owner-selected companion progression and balanced mob mix — 2026-12-16
+
+| ID | Candidate | Exact 26.4 Fabric evidence | Dependencies / gate |
+|---|---|---|---|
+| MOD-000065 | Pet Companions | Release 1.3.0, CurseForge file 10148691; client & server | Fabric API is in runtime_foundation. Project page lists a 26.4 release, but its requirements paragraph still names 26.3/26.2; verify in CurseForge App before runtime testing. |
+| MOD-000028 | Companion | Release 26.4.0, CurseForge file 10154238; client & server | Kiwi and Cloth Config are optional configuration helpers. All Rights Reserved; distribution permission unresolved. Test overlap with Pet Companions. |
+| MOD-000068 | Mochi Pets | Release 0.34.2+26.4, Modrinth version ID 6dqcgr9r; client & server | Fabric API plus GeckoLib. GeckoLib 26.4 Fabric is Alpha only (MOD-000069); All Rights Reserved distribution permission unresolved. Blocked from normal test path. |
+| MOD-000069 | GeckoLib | Alpha 5.6-alpha-1, CurseForge file 10186760 | No stable Fabric 26.4 file found. Dependency-only and not installable under a release-only dependency policy. |
+| MOD-000060 | Friends&Foes | Release 5.0.8, CurseForge file 10321930 | Fabric API required; Mod Menu and YACL optional. CC BY-NC-ND 4.0; author explicitly permits modpack use with credit/link back, subject to noncommercial/no-derivatives terms. |
+| MOD-000062 | Clutter: Bestiary | Release 1.2.3, CurseForge file 10341614 | Architectury API required (MOD-000067); Trinkets optional. MIT. 26.4 ecology fixes include capybara water behavior, stoat seasonal coats, turtle breeding and lower-cost AI searches. |
+| MOD-000063 | Ambient Creatures | Beta-labelled 0.3.0, CurseForge file 10146660 (CurseForge labels file type Release) | MIT; no dependencies listed. Capybara/penguin/raccoon; raccoon remains WIP and only penguins currently make sounds. |
+| MOD-000061 | Variants&Ventures | Release 1.0.31, CurseForge file 10323075 | YACL optional; no required library. CC BY-NC-ND 4.0; author permits modpack use with credit/link back, subject to license terms. |
+
+Pet Companions' project page describes one summoned companion at a time, a two-member retinue, level 1–100, unlock challenges, ten-level seals, training talents, expeditions, guild ranks/villages and sanctuaries. It documents dedicated-server use and per-player persistence. Its page's 26.4 release listing and requirements paragraph are inconsistent; treat this as a pre-test documentation gate, not proof of runtime success.
+
+Mochi Pets' 26.4 Release is 0.34.2+26.4 (version ID 6dqcgr9r). Its feature set includes flight/morph forms, combat abilities, a 54-slot bag, vein mining and whole-tree harvesting. These overlap existing proposed gameplay. The exact 26.4 GeckoLib dependency found is Alpha 5.6-alpha-1 (file 10186760), and the mod's All Rights Reserved page did not show explicit modpack distribution permission. Keep MOD-000068 blocked pending a stable 26.4 dependency and permission review.

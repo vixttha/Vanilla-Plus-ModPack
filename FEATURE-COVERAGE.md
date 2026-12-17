@@ -98,12 +98,16 @@
 - Farming for Blockheads requires MOD-000042 Balm.
 - Open questions: light farming utilities versus broad crop expansion; automation and food balance.
 
-## FEAT-018 — Pets, companion management and animal husbandry
-- Owner status: **requested for research**
-- Candidate records: MOD-000028–MOD-000029 and MOD-000062–MOD-000066.
-- Separate lightweight pet safety/species taming from full companion progression; prefer naming, Follow/Stay/Sit, feeding, healing and safe recovery over hostile-mob armies or high-power skills.
-- Pet Companions is the most complete full companion system worth an isolated test, but its guild, levels and bonuses may be too RPG-heavy. Tame Every Mob is too broad for default Vanilla+; CMSJ Pets is Beta and singleplayer-only tested.
-- Open questions: lightweight pet care versus full progression; custom-species compatibility; server persistence and recovery.
+## FEAT-018 — Full companion progression and pet management
+- Owner status: **approved design direction; individual mod selection pending**
+- Owner decision: **B — full companion progression**. RPG depth is welcome, but companion power must not push the overall pack too far from balanced survival, exploration, combat, gathering, travel or economy.
+- Primary test candidate: MOD-000065 Pet Companions (vanilla-mob unlock challenges, levels 1–100, training, species talents, two-member retinue with one active, expeditions, guild progression and sanctuaries).
+- Supporting safety candidate: MOD-000028 Companion; test separately and then with Pet Companions because both can affect follow/teleport/recovery behavior.
+- Alternative: MOD-000068 Mochi Pets; currently blocked because its required GeckoLib 26.4 Fabric dependency is Alpha (MOD-000069) and modpack distribution permission is unresolved. Its flight, mining, woodcutting and large storage overlap other pack features.
+- MOD-000064 Tame Every Mob remains a broader alternative, but hostile-mob taming, ride-anything upgrades and Mob Pockets create a high power budget; distribution permission also needs review.
+- MOD-000066 [CMSJ] Pets is not eligible for multiplayer testing while the author labels it Beta and singleplayer-only tested.
+- Acceptance: meaningful unlocks, progression, species roles, commands, care, recovery, persistence and multiplayer ownership; no unlimited pet army or abilities that trivialize survival systems.
+- Open questions: vanilla versus custom species support; active companion limit; acceptable ability power; permanent loss versus recovery; guild/expedition depth; Companion compatibility.
 
 ## FEAT-019 — Exploration, structures and world improvements
 - Owner status: **requested for research**
@@ -142,16 +146,12 @@
 - FEAT-004/005 harvesting: MOD-000013 exact file 10147818 is verified; keep shovel excavation disabled pending separate approval.
 
 
-## FEAT-023 — Additional vanilla-style mobs and wildlife
-- Owner status: **requested for research**
-- Candidate records: MOD-000060–MOD-000063.
-- Prefer Friends&Foes for recognizable Mob Vote concepts. Compare Ambient Creatures (small realistic wildlife) with Clutter: Bestiary (broader but partly magical/whimsical). Variants&Ventures is optional hostile-mob variety.
-- Open questions: real-world animals versus Mob Vote concepts; passive/hostile density; new-world and server requirements; combined spawn balance.
-
-## Pet and mob research links — 2026-12-16
-- MOD-000060 Friends&Foes: 26.4 Fabric Release 5.0.8, file 10321930; Fabric API required, Mod Menu/YACL optional.
-- MOD-000061 Variants&Ventures: 26.4 Fabric Release 1.0.31, file 10323075; YACL optional.
-- MOD-000062 Clutter: Bestiary: 26.4 Fabric Release 1.2.3, file 10341614; required MOD-000067 Architectury API.
-- MOD-000063 Ambient Creatures: 26.4 beta-labelled file 10146660; capybara/penguin overlap with Clutter and raccoon is WIP.
-- MOD-000064 Tame Every Mob and MOD-000065 Pet Companions are competing full pet systems; test at most one.
-- MOD-000066 CMSJ Pets is Beta and multiplayer-unverified; not eligible for public-server testing.
+## FEAT-023 — Balanced wildlife and Minecraft-style additional mobs
+- Owner status: **approved design direction; individual mod selection pending**
+- Owner decision: **a balanced mixture of realistic wildlife and imaginative Minecraft-style/fantasy creatures**.
+- MOD-000060 Friends&Foes is the first Mob Vote/vanilla-like creature test.
+- Compare MOD-000062 Clutter: Bestiary (broad real + magical wildlife) with MOD-000063 Ambient Creatures (smaller, more realistic wildlife; Beta-labelled build and WIP behaviors).
+- MOD-000061 Variants&Ventures is a later hostile-mob layer, not part of the first passive-wildlife comparison.
+- Acceptance: biome-appropriate ecology, distinct passive/neutral/hostile roles, restrained spawn density, coherent visuals/audio, meaningful but balanced drops, no duplicate species or overlapping spawn systems.
+- Test each mod alone in a disposable world, then Friends&Foes with the selected wildlife mod. Test custom-animal taming/companion integration separately; do not assume compatibility with FEAT-018.
+- Open questions: which real-world and fantasy species add the most value; passive/hostile ratio; which mobs should be tameable; spawn frequency and structure/loot balance.

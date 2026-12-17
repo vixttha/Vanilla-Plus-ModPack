@@ -26,3 +26,13 @@
 - Added SHORTLIST.md with a reason for retaining or excluding every cataloged mod project and dependency.
 - Recommended testing Friends&Foes and one wildlife mod; retained Pet Companions only for a separate full-system test.
 - Preserved the seven-mod proposed core and all existing owner decisions. No mod installed, no profile change, no main merge and no release.
+
+## v0.0.1 — companion progression and balanced mob direction — 2026-12-16
+
+- Recorded the owner's approved direction for full companion progression and a balanced mixture of realistic wildlife and Minecraft-style/fantasy creatures.
+- Reconciled FEAT-018 and FEAT-023; removed the prior assumption that substantial RPG progression was outside the pack's scope.
+- Promoted Pet Companions (MOD-000065) to the primary full-system test candidate without selecting or confirming it.
+- Reframed Companion (MOD-000028) as a possible pet-safety support layer requiring interaction and license review.
+- Added Mochi Pets (MOD-000068) and dependency GeckoLib (MOD-000069); blocked normal testing because GeckoLib's exact Fabric 26.4 file is Alpha and Mochi Pets distribution permission is unresolved.
+- Added NEXT-RESEARCH-TEST-PLAN.md with isolated pet, wildlife, server, multiplayer, balance and acceptance stages.
+- Kept the seven-mod proposed core, two optional candidates and one investigation candidate unchanged. No mod installation, profile change, runtime test, main merge or release.

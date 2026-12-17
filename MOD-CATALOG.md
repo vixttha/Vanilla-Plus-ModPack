@@ -79,3 +79,6 @@ Canonical records are in `state/mods/`. This view is regenerated from those reco
 - **MOD-000065 — Pet Companions** — Possible / optional full pet-progression test; Fabric 26.4 Release 1.3.0; file 10148691. [Official project page](https://www.curseforge.com/minecraft/mc-mods/pet-companions)
 - **MOD-000066 — [CMSJ] Pets** — Possible / blocked from multiplayer consideration; Fabric 26.4 Beta 1.0.0; exact file ID pending. [Official project page](https://www.curseforge.com/minecraft/mc-mods/cmsj-pets)
 - **MOD-000067 — Architectury API** — Possible / dependency-only; Fabric 26.4 Release 23.2.3; file 10305251. [Official project page](https://www.curseforge.com/minecraft/mc-mods/architectury-api)
+
+- **MOD-000068 — Mochi Pets** — Possible / blocked single-species companion alternative; Fabric 26.4 Release 0.34.2+26.4, Modrinth version ID `6dqcgr9r`; requires MOD-000069 GeckoLib 5.6-alpha-1 (26.4 Alpha). All Rights Reserved; distribution permission unresolved. [Official project page](https://modrinth.com/mod/adorable-mochi-pets)
+- **MOD-000069 — GeckoLib** — Possible / dependency-only; Fabric 26.4 Alpha 5.6-alpha-1, CurseForge file 10186760; no stable 26.4 Fabric file found. [Official project page](https://www.curseforge.com/minecraft/mc-mods/geckolib)

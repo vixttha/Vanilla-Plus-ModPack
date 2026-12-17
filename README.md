@@ -6,12 +6,12 @@
 
 - Minecraft target: **26.4**.
 - Mod loader: **Fabric selected** after the initial Forge / NeoForge / Fabric comparison.
-- Gameplay: quality-of-life improvements and small gameplay expansions that preserve vanilla Minecraft.
+- Gameplay: recognizable Minecraft survival with deliberate RPG depth in companion progression and exploration; avoid power that trivializes core survival loops.
 - Requested features: minimap/navigation, instant whole-tree harvesting, instant vein mining, optional X-ray, individual player statistics, profiles and skills.
 - Multiplayer: public servers only where their rules and technical requirements permit the selected mods.
 - Seven mods are selected for a **proposed core**; they remain Possible until separately promoted to Confirmed.
 - Two optional candidates and one profile mod remain outside the default core.
-- Research catalog contains 67 canonical records (55 mod projects and 12 dependency/library records), covering inventory, backpacks, building, farming, animals, exploration, world improvements, sound, animations, accessibility and controller input.
+- Research catalog contains 69 canonical records (56 mod projects and 13 dependency/library records), covering inventory, backpacks, building, farming, animals, exploration, world improvements, sound, animations, accessibility and controller input.
 
 ## Decision lists
 
@@ -23,6 +23,7 @@
 - [Feature coverage](FEATURE-COVERAGE.md)
 - [Expanded research findings](RESEARCH-EXPANSION.md)
 - [Recommended Vanilla+ shortlist and every inclusion/exclusion rationale](SHORTLIST.md)
+- [Next research and isolated testing plan](NEXT-RESEARCH-TEST-PLAN.md)
 
 The decision lists are derived from canonical JSON records in `state/mods/`. The separate proposed selection is canonical in `state/pack-selection.json`; proposed does not mean Confirmed, installed or tested.
 
@@ -53,4 +54,4 @@ External catalogs may be consulted by an agent for a specific task, but this bra
 - [Operating workflow](WORKFLOW.md)
 - [Current handoff](HANDOFF.md)
 
-**Status:** v0.0.1 foundation and research catalog updated with the owner-selected Fabric 26.4 proposal and 59 canonical records. No mods have been installed, the combined pack has not been tested, and `main` is unchanged.
+**Status:** v0.0.1 foundation and research catalog updated with the owner-selected Fabric 26.4 proposal and 69 canonical records. No mods have been installed, the combined pack has not been tested, and `main` is unchanged.
