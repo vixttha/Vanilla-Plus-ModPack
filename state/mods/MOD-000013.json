@@ -33,28 +33,27 @@
   "inclusion_type": "candidate",
   "compatibility": {
     "minecraft_target": "26.4",
-    "current_status": "release_listing_file_id_pending",
+    "current_status": "verified_release_file",
     "historical_research_date": "2026-12-14",
     "historical_file_version": "1.1.9",
     "previously_observed_loaders": [
       "Forge"
     ],
-    "notes": "Current CurseForge indexed files listing reports 1.1.9 as a Release for Fabric 26.4, uploaded Dec 8, 2026. The individual file ID was not captured and a stale page snapshot showed older results; reconfirm the exact Fabric 26.4 row in the CurseForge App before installation.",
+    "notes": "Exact Fabric 26.4 Release file verified: 1.1.9, file 10147818. Fabric API is in runtime_foundation. Project environment is Client & Server; server installation is required for server gameplay.",
     "selected_loader": "Fabric",
     "verified_file": {
       "minecraft_version": "26.4",
       "loader": "Fabric",
       "version": "1.1.9",
-      "file_name": "1.1.9 Fabric 26.4 release entry; exact filename and file ID not captured",
-      "file_id": null,
+      "file_id": "10147818",
       "release_maturity": "release",
       "uploaded": "2026-12-08",
-      "source_url": "https://www.curseforge.com/minecraft/mc-mods/all-in-one-veinminer/files/all",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/all-in-one-veinminer/files/10147818",
       "checked_on": "2026-12-16"
     }
   },
   "environment": "client & server",
-  "multiplayer": "Project metadata lists Client & Server. Install server-side where required; public-server use depends on server installation and rules.",
+  "multiplayer": "Client & Server project. Server installation and server-owner permission are required for server gameplay; public servers may reject the feature. Do not use outside server rules.",
   "dependencies": [],
   "conflicts": [],
   "overlaps": [
@@ -67,7 +66,7 @@
   ],
   "configuration": {
     "status": "not_selected",
-    "notes": "No configuration has been approved or tested."
+    "notes": "Research only. Proposed behavior for later testing: enable Instant Break for axe/pickaxe harvesting; set the shovel module to Off unless separately approved. Durability, structure protection and activation mode remain untested."
   },
   "performance": {
     "status": "not_measured"
@@ -80,7 +79,7 @@
     "source": "CurseForge project listing",
     "project_license": "All Rights Reserved",
     "checked_on": "2026-12-16",
-    "distribution_note": "Third-party license remains authoritative. Review pack redistribution and CurseForge manifest distribution rules before public release; this repository's license does not relicense the mod."
+    "distribution_note": "All Rights Reserved. CurseForge's official modpack policy uses the generated manifest.json to reference CurseForge-hosted mods; do not place the JAR in overrides or rehost it, and re-review if distributing outside CurseForge. Author/license concerns can still be reported to CurseForge."
   },
   "installation": {
     "status": "not_installed"
@@ -107,6 +106,18 @@
       "loader": "Fabric",
       "version": "1.1.9",
       "release_maturity": "release"
+    },
+    {
+      "type": "official_file_page",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/all-in-one-veinminer/files/10147818",
+      "checked_on": "2026-12-16",
+      "claim": "Exact Fabric 26.4 Release 1.1.9, file ID 10147818."
+    },
+    {
+      "type": "official_distribution_policy",
+      "url": "https://support.curseforge.com/support/solutions/articles/9000197908-exporting-a-modpack-for-curseforge-project-submission",
+      "checked_on": "2026-12-16",
+      "claim": "CurseForge-hosted mods are referenced through manifest.json rather than directly bundled in overrides."
     }
   ],
   "research_status": "current",

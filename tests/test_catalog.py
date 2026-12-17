@@ -108,7 +108,7 @@ class CatalogTests(unittest.TestCase):
 
     def test_research_expansion_stays_outside_the_proposed_core(self):
         selection = read_json(STATE / "pack-selection.json")
-        research_ids = {f"MOD-{i:06d}" for i in range(16, 45)}
+        research_ids = {f"MOD-{i:06d}" for i in range(16, 60)}
         self.assertEqual(set(selection["research_scope"]["candidate_ids"]), research_ids)
         core = {x["mod_id"] for x in selection["proposed_core_mods"]}
         self.assertTrue(research_ids.isdisjoint(core))
@@ -117,11 +117,21 @@ class CatalogTests(unittest.TestCase):
                 self.assertEqual(mod["decision"], "possible")
                 self.assertIn(mod["research_status"], {"current", "blocked"})
                 self.assertEqual(mod["installation"]["status"], "not_installed")
-        self.assertEqual(len(self.mods), 44)
+        self.assertEqual(len(self.mods), 59)
         self.assertEqual(len(self.features), 22)
         self.assertEqual(next(m for m in self.mods if m["id"] == "MOD-000026")["dependencies"], ["MOD-000042"])
         self.assertEqual(next(m for m in self.mods if m["id"] == "MOD-000019")["dependencies"], ["MOD-000044"])
         self.assertEqual(next(m for m in self.mods if m["id"] == "MOD-000023")["dependencies"], ["MOD-000044"])
+        self.assertEqual(next(m for m in self.mods if m["id"] == "MOD-000006")["dependencies"], ["MOD-000059"])
+        self.assertEqual(next(m for m in self.mods if m["id"] == "MOD-000017")["dependencies"], ["MOD-000056", "MOD-000057"])
+        self.assertEqual(next(m for m in self.mods if m["id"] == "MOD-000018")["dependencies"], ["MOD-000058"])
+        self.assertEqual(next(m for m in self.mods if m["id"] == "MOD-000046")["dependencies"], ["MOD-000055"])
+        self.assertEqual(next(m for m in self.mods if m["id"] == "MOD-000047")["dependencies"], ["MOD-000052"])
+        self.assertEqual(next(m for m in self.mods if m["id"] == "MOD-000048")["dependencies"], ["MOD-000053"])
+        self.assertEqual(next(m for m in self.mods if m["id"] == "MOD-000049")["dependencies"], ["MOD-000053"])
+        self.assertEqual(next(m for m in self.mods if m["id"] == "MOD-000050")["dependencies"], ["MOD-000054"])
+        self.assertEqual(next(m for m in self.mods if m["id"] == "MOD-000013")["compatibility"]["verified_file"]["file_id"], "10147818")
+        self.assertEqual(next(m for m in self.mods if m["id"] == "MOD-000059")["compatibility"]["verified_file"]["file_id"], "10160658")
         self.assertEqual(next(m for m in self.mods if m["id"] == "MOD-000041")["research_status"], "blocked")
 
 if __name__ == "__main__":

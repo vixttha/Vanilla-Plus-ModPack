@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "id": "MOD-000054",
+  "name": "YetAnotherConfigLib (YACL)",
+  "aliases": [],
+  "author": "isXander",
+  "project_url": "https://www.curseforge.com/minecraft/mc-mods/yacl",
+  "curseforge_project_id": 667299,
+  "categories": [
+    "CAT-004"
+  ],
+  "desired_features": [],
+  "purpose": "Configuration library required by Controlify.",
+  "benefits": [
+    "Exact Fabric 26.4 Release 3.9.12 available.",
+    "LGPLv3 license."
+  ],
+  "risks": [
+    "No standalone gameplay value; include only when Controlify is selected."
+  ],
+  "vanilla_plus_fit": "conditional",
+  "decision": "possible",
+  "priority": "dependency",
+  "inclusion_type": "dependency",
+  "dependencies": [],
+  "conflicts": [],
+  "overlaps": [],
+  "alternatives": [],
+  "configuration": {
+    "status": "not_selected",
+    "notes": "Dependency only; no independent configuration."
+  },
+  "compatibility": {
+    "minecraft_target": "26.4",
+    "current_status": "verified_release_file",
+    "selected_loader": "Fabric",
+    "verified_file": {
+      "minecraft_version": "26.4",
+      "loader": "Fabric",
+      "version": "3.9.12",
+      "file_id": "10154149",
+      "release_maturity": "release",
+      "uploaded": "2026-12-09",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/yacl/files/10154149",
+      "checked_on": "2026-12-16"
+    },
+    "notes": "Required by MOD-000050 Controlify. Fabric 26.4 Release 3.9.12, file 10154149."
+  },
+  "environment": "client & server",
+  "multiplayer": "Install on the side(s) required by the dependent mod; not a standalone gameplay feature.",
+  "performance": {
+    "status": "not_measured"
+  },
+  "world_safety": {
+    "status": "not_tested"
+  },
+  "licensing": {
+    "status": "source_license_recorded_distribution_review_required",
+    "source": "CurseForge project page",
+    "project_license": "GNU Lesser General Public License version 3 (LGPLv3)",
+    "checked_on": "2026-12-16",
+    "distribution_note": "LGPLv3; retain license notices and comply with library/copyleft terms when redistributing or modifying."
+  },
+  "installation": {
+    "status": "not_installed"
+  },
+  "testing": {
+    "status": "not_tested",
+    "combined_runtime": false,
+    "public_multiplayer": false
+  },
+  "evidence": [
+    {
+      "type": "official_project_page",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/yacl",
+      "checked_on": "2026-12-16",
+      "claim": "Official project identity, description, environment and license."
+    },
+    {
+      "type": "official_file_page",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/yacl/files/10154149",
+      "checked_on": "2026-12-16",
+      "claim": "Exact Fabric 26.4 Release file 3.9.12, file ID 10154149."
+    }
+  ],
+  "research_status": "current",
+  "last_updated": "2026-12-16",
+  "owner_selection": "dependency_candidate",
+  "proposed_role": "dependency_only"
+}

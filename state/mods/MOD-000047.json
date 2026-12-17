@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "id": "MOD-000047",
+  "name": "RightClickHarvest",
+  "aliases": [],
+  "author": "jamalam360",
+  "project_url": "https://www.curseforge.com/minecraft/mc-mods/rightclickharvest",
+  "curseforge_project_id": 452834,
+  "categories": [
+    "CAT-013"
+  ],
+  "desired_features": [
+    "FEAT-017"
+  ],
+  "purpose": "Make crop harvesting more convenient through right-click interaction.",
+  "benefits": [
+    "Small, focused farming quality-of-life improvement.",
+    "Does not require adding a large crop or food catalog.",
+    "MIT-licensed project with an exact Fabric 26.4 Release."
+  ],
+  "risks": [
+    "Project environment is Client & Server; server installation is required for multiplayer gameplay.",
+    "Requires JamLib.",
+    "Replanting and tool behavior must be checked in configuration and gameplay rather than assumed."
+  ],
+  "vanilla_plus_fit": "high",
+  "decision": "possible",
+  "priority": "high",
+  "inclusion_type": "candidate",
+  "dependencies": [
+    "MOD-000052"
+  ],
+  "conflicts": [],
+  "overlaps": [],
+  "alternatives": [],
+  "configuration": {
+    "status": "not_selected",
+    "notes": "Research only. Verify crop support, tool requirements, replant behavior and interaction with vanilla farming before proposing settings."
+  },
+  "compatibility": {
+    "minecraft_target": "26.4",
+    "current_status": "verified_release_file",
+    "selected_loader": "Fabric",
+    "verified_file": {
+      "minecraft_version": "26.4",
+      "loader": "Fabric",
+      "version": "4.7.2+26.4.x",
+      "file_id": "10160600",
+      "release_maturity": "release",
+      "uploaded": "2026-12-09",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/rightclickharvest/files/10160600",
+      "checked_on": "2026-12-16"
+    },
+    "notes": "Exact Fabric 26.4 file verified from the official CurseForge file page. Combined runtime compatibility is untested."
+  },
+  "environment": "client & server",
+  "multiplayer": "Server installation required for server-authoritative crop interactions; usable only on compatible servers that install and permit it.",
+  "performance": {
+    "status": "not_measured"
+  },
+  "world_safety": {
+    "status": "not_tested"
+  },
+  "licensing": {
+    "status": "source_license_recorded_distribution_review_required",
+    "source": "CurseForge project page",
+    "project_license": "MIT License",
+    "checked_on": "2026-12-16",
+    "distribution_note": "MIT; retain copyright and license notices as required."
+  },
+  "installation": {
+    "status": "not_installed"
+  },
+  "testing": {
+    "status": "not_tested",
+    "combined_runtime": false,
+    "public_multiplayer": false
+  },
+  "evidence": [
+    {
+      "type": "official_project_page",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/rightclickharvest",
+      "checked_on": "2026-12-16",
+      "claim": "Official project identity, description, environment and license."
+    },
+    {
+      "type": "official_file_page",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/rightclickharvest/files/10160600",
+      "checked_on": "2026-12-16",
+      "claim": "Exact Fabric 26.4 Release file 4.7.2+26.4.x, file ID 10160600."
+    },
+    {
+      "type": "official_dependency_page",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/rightclickharvest/relations/dependencies",
+      "checked_on": "2026-12-16",
+      "claim": "JamLib is the required library; Fabric API is covered by runtime_foundation."
+    }
+  ],
+  "research_status": "current",
+  "last_updated": "2026-12-16",
+  "owner_selection": "research_candidate",
+  "proposed_role": "research_only"
+}

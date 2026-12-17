@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "id": "MOD-000056",
+  "name": "SuperMartijn642's Config Lib",
+  "aliases": [],
+  "author": "SuperMartijn642",
+  "project_url": "https://www.curseforge.com/minecraft/mc-mods/supermartijn642s-config-lib",
+  "curseforge_project_id": 438332,
+  "categories": [
+    "CAT-004"
+  ],
+  "desired_features": [],
+  "purpose": "Configuration library required by Packed Up.",
+  "benefits": [
+    "Exact Fabric 26.4 Release 1.1.8 available.",
+    "Required dependency relationship is listed by Packed Up."
+  ],
+  "risks": [
+    "All Rights Reserved; no independent gameplay value.",
+    "No separate modpack permission statement for this library was located during this check."
+  ],
+  "vanilla_plus_fit": "conditional",
+  "decision": "possible",
+  "priority": "dependency",
+  "inclusion_type": "dependency",
+  "dependencies": [],
+  "conflicts": [],
+  "overlaps": [],
+  "alternatives": [],
+  "configuration": {
+    "status": "not_selected",
+    "notes": "Dependency only; no independent configuration."
+  },
+  "compatibility": {
+    "minecraft_target": "26.4",
+    "current_status": "verified_release_file",
+    "selected_loader": "Fabric",
+    "verified_file": {
+      "minecraft_version": "26.4",
+      "loader": "Fabric",
+      "version": "1.1.8",
+      "file_id": "10143225",
+      "release_maturity": "release",
+      "uploaded": "2026-12-08",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/supermartijn642s-config-lib/files/10143225",
+      "checked_on": "2026-12-16"
+    },
+    "notes": "Required by MOD-000017 Packed Up. Exact Fabric 26.4 Release 1.1.8, file 10143225."
+  },
+  "environment": "client & server",
+  "multiplayer": "Install on the side(s) required by Packed Up; not a standalone gameplay feature.",
+  "performance": {
+    "status": "not_measured"
+  },
+  "world_safety": {
+    "status": "not_tested"
+  },
+  "licensing": {
+    "status": "source_license_recorded_distribution_review_required",
+    "source": "CurseForge project page",
+    "project_license": "All Rights Reserved",
+    "checked_on": "2026-12-16",
+    "distribution_note": "All Rights Reserved. Use only through the official CurseForge manifest workflow for a CurseForge-hosted pack; do not rehost the JAR. Review author/platform terms before public distribution."
+  },
+  "installation": {
+    "status": "not_installed"
+  },
+  "testing": {
+    "status": "not_tested",
+    "combined_runtime": false,
+    "public_multiplayer": false
+  },
+  "evidence": [
+    {
+      "type": "official_project_page",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/supermartijn642s-config-lib",
+      "checked_on": "2026-12-16",
+      "claim": "Official project identity, description, environment and license."
+    },
+    {
+      "type": "official_file_page",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/supermartijn642s-config-lib/files/10143225",
+      "checked_on": "2026-12-16",
+      "claim": "Exact Fabric 26.4 Release file 1.1.8, file ID 10143225."
+    }
+  ],
+  "research_status": "current",
+  "last_updated": "2026-12-16",
+  "owner_selection": "dependency_candidate",
+  "proposed_role": "dependency_only"
+}

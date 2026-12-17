@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "id": "MOD-000050",
+  "name": "Controlify",
+  "aliases": [],
+  "author": "isXander",
+  "project_url": "https://www.curseforge.com/minecraft/mc-mods/controlify",
+  "curseforge_project_id": 835847,
+  "categories": [
+    "CAT-031",
+    "CAT-032",
+    "CAT-036"
+  ],
+  "desired_features": [
+    "FEAT-022"
+  ],
+  "purpose": "Provide controller support and controller-oriented input/navigation options.",
+  "benefits": [
+    "Established controller-support project with a Fabric 26.4 Release.",
+    "Potentially improves gamepad navigation and input customization.",
+    "More established alternative to the newer PadCraft candidate."
+  ],
+  "risks": [
+    "Project environment is Client & Server; exact server-side requirements for intended features must be verified.",
+    "Requires YetAnotherConfigLib and Fabric API.",
+    "Controller layouts and menu navigation need real-device testing."
+  ],
+  "vanilla_plus_fit": "high",
+  "decision": "possible",
+  "priority": "medium",
+  "inclusion_type": "candidate",
+  "dependencies": [
+    "MOD-000054"
+  ],
+  "conflicts": [],
+  "overlaps": [
+    "MOD-000043"
+  ],
+  "alternatives": [
+    "MOD-000043"
+  ],
+  "configuration": {
+    "status": "not_selected",
+    "notes": "Research only. Test controller detection, menu navigation, keybind conflicts and accessibility settings with a real controller before considering selection."
+  },
+  "compatibility": {
+    "minecraft_target": "26.4",
+    "current_status": "verified_release_file",
+    "selected_loader": "Fabric",
+    "verified_file": {
+      "minecraft_version": "26.4",
+      "loader": "Fabric",
+      "version": "4.1.0+mc26.4",
+      "file_id": "10208808",
+      "release_maturity": "release",
+      "uploaded": "2026-12-11",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/controlify/files/10208808",
+      "checked_on": "2026-12-16"
+    },
+    "notes": "Exact Fabric 26.4 file verified from the official CurseForge file page. Combined runtime compatibility is untested."
+  },
+  "environment": "client & server",
+  "multiplayer": "Project labels Client & Server. Controller input is local, but server placement and feature-specific requirements must be verified before installation; do not assume universal public-server compatibility.",
+  "performance": {
+    "status": "not_measured"
+  },
+  "world_safety": {
+    "status": "not_tested"
+  },
+  "licensing": {
+    "status": "source_license_recorded_distribution_review_required",
+    "source": "CurseForge project page",
+    "project_license": "GNU Lesser General Public License version 3 (LGPLv3)",
+    "checked_on": "2026-12-16",
+    "distribution_note": "LGPLv3; retain license notices and comply with library/copyleft terms when redistributing or modifying."
+  },
+  "installation": {
+    "status": "not_installed"
+  },
+  "testing": {
+    "status": "not_tested",
+    "combined_runtime": false,
+    "public_multiplayer": false
+  },
+  "evidence": [
+    {
+      "type": "official_project_page",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/controlify",
+      "checked_on": "2026-12-16",
+      "claim": "Official project identity, description, environment and license."
+    },
+    {
+      "type": "official_file_page",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/controlify/files/10208808",
+      "checked_on": "2026-12-16",
+      "claim": "Exact Fabric 26.4 Release file 4.1.0+mc26.4, file ID 10208808."
+    },
+    {
+      "type": "official_dependency_page",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/controlify/relations/dependencies",
+      "checked_on": "2026-12-16",
+      "claim": "YetAnotherConfigLib and Fabric API are required; YACL is MOD-000054 and Fabric API is in runtime_foundation."
+    }
+  ],
+  "research_status": "current",
+  "last_updated": "2026-12-16",
+  "owner_selection": "research_candidate",
+  "proposed_role": "research_only"
+}

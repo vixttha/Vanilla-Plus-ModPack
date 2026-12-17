@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "id": "MOD-000051",
+  "name": "Sound Physics Remastered",
+  "aliases": [],
+  "author": "henkelmax",
+  "project_url": "https://www.curseforge.com/minecraft/mc-mods/sound-physics-remastered",
+  "curseforge_project_id": 535489,
+  "categories": [
+    "CAT-029"
+  ],
+  "desired_features": [
+    "FEAT-020"
+  ],
+  "purpose": "Add acoustic sound attenuation, reverberation and absorption through blocks.",
+  "benefits": [
+    "Distinct acoustic simulation layer rather than another ambient soundtrack.",
+    "Established project with a 26.4 Fabric file.",
+    "No required dependencies are listed; optional integrations include Cloth Config, Mod Menu and Simple Voice Chat."
+  ],
+  "risks": [
+    "The exact 26.4 Fabric file is Beta, not Release.",
+    "Project environment is Client & Server; multiplayer placement and voice-chat interactions need testing.",
+    "GPLv3 distribution and modification obligations must be respected."
+  ],
+  "vanilla_plus_fit": "conditional",
+  "decision": "possible",
+  "priority": "conditional",
+  "inclusion_type": "candidate",
+  "dependencies": [],
+  "conflicts": [],
+  "overlaps": [],
+  "alternatives": [],
+  "configuration": {
+    "status": "not_selected",
+    "notes": "Research only. Keep out of the default pack while the 26.4 file is Beta; evaluate after a Release file is published."
+  },
+  "compatibility": {
+    "minecraft_target": "26.4",
+    "current_status": "verified_beta_file",
+    "selected_loader": "Fabric",
+    "verified_file": {
+      "minecraft_version": "26.4",
+      "loader": "Fabric",
+      "version": "1.5.4+26.4",
+      "file_id": "10184225",
+      "release_maturity": "beta",
+      "uploaded": "2026-12-10",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/sound-physics-remastered/files/10184225",
+      "checked_on": "2026-12-16"
+    },
+    "notes": "Exact Fabric 26.4 file verified from the official CurseForge file page. Combined runtime compatibility is untested."
+  },
+  "environment": "client & server",
+  "multiplayer": "Project labels Client & Server. Verify exact client/server placement and server configuration; optional Simple Voice Chat integration requires separate testing.",
+  "performance": {
+    "status": "not_measured"
+  },
+  "world_safety": {
+    "status": "not_tested"
+  },
+  "licensing": {
+    "status": "source_license_recorded_distribution_review_required",
+    "source": "CurseForge project page",
+    "project_license": "GNU General Public License version 3 (GPLv3)",
+    "checked_on": "2026-12-16",
+    "distribution_note": "GPLv3; comply with source and license obligations for any redistribution or modification."
+  },
+  "installation": {
+    "status": "not_installed"
+  },
+  "testing": {
+    "status": "not_tested",
+    "combined_runtime": false,
+    "public_multiplayer": false
+  },
+  "evidence": [
+    {
+      "type": "official_project_page",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/sound-physics-remastered",
+      "checked_on": "2026-12-16",
+      "claim": "Official project identity, description, environment and license."
+    },
+    {
+      "type": "official_file_page",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/sound-physics-remastered/files/10184225",
+      "checked_on": "2026-12-16",
+      "claim": "Exact Fabric 26.4 Beta file 1.5.4+26.4, file ID 10184225."
+    },
+    {
+      "type": "official_dependency_page",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/sound-physics-remastered/relations/dependencies",
+      "checked_on": "2026-12-16",
+      "claim": "No required dependencies are listed; Cloth Config API, Mod Menu and Simple Voice Chat are optional."
+    }
+  ],
+  "research_status": "current",
+  "last_updated": "2026-12-16",
+  "owner_selection": "research_candidate",
+  "proposed_role": "research_only"
+}

@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "id": "MOD-000045",
+  "name": "Mouse Wheelie",
+  "aliases": [],
+  "author": "Siphalor",
+  "project_url": "https://www.curseforge.com/minecraft/mc-mods/mouse-wheelie",
+  "curseforge_project_id": 317514,
+  "categories": [
+    "CAT-009",
+    "CAT-010",
+    "CAT-012"
+  ],
+  "desired_features": [
+    "FEAT-015"
+  ],
+  "purpose": "Provide lightweight client-side inventory interaction improvements.",
+  "benefits": [
+    "Scroll-based item movement and inventory interactions.",
+    "Sorting and refill conveniences without changing item progression.",
+    "Client-only behavior is useful on public servers that permit client QoL mods."
+  ],
+  "risks": [
+    "Less comprehensive than Inventory Profiles Next.",
+    "Requires the Fabric API runtime foundation.",
+    "Test keybind overlap with other inventory/UI mods."
+  ],
+  "vanilla_plus_fit": "high",
+  "decision": "possible",
+  "priority": "high",
+  "inclusion_type": "candidate",
+  "dependencies": [],
+  "conflicts": [],
+  "overlaps": [
+    "MOD-000016",
+    "MOD-000046"
+  ],
+  "alternatives": [
+    "MOD-000016",
+    "MOD-000046"
+  ],
+  "configuration": {
+    "status": "not_selected",
+    "notes": "Research only. No configuration or installation approved."
+  },
+  "compatibility": {
+    "minecraft_target": "26.4",
+    "current_status": "verified_release_file",
+    "selected_loader": "Fabric",
+    "verified_file": {
+      "minecraft_version": "26.4",
+      "loader": "Fabric",
+      "version": "1.16.7",
+      "file_id": "10252853",
+      "release_maturity": "release",
+      "uploaded": "2026-12-12",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/mouse-wheelie/files/10252853",
+      "checked_on": "2026-12-16"
+    },
+    "notes": "Fabric API 0.169.4+26.4 is already recorded in runtime_foundation; it is not duplicated as a mod record."
+  },
+  "environment": "client",
+  "multiplayer": "Client-only; no server installation is listed as required. Public-server rules still apply.",
+  "performance": {
+    "status": "not_measured"
+  },
+  "world_safety": {
+    "status": "not_tested"
+  },
+  "licensing": {
+    "status": "source_license_recorded_distribution_review_required",
+    "source": "CurseForge project page",
+    "project_license": "Apache License 2.0",
+    "checked_on": "2026-12-16",
+    "distribution_note": "Apache-2.0; retain required notices when redistributing covered material."
+  },
+  "installation": {
+    "status": "not_installed"
+  },
+  "testing": {
+    "status": "not_tested",
+    "combined_runtime": false,
+    "public_multiplayer": false
+  },
+  "evidence": [
+    {
+      "type": "official_project_page",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/mouse-wheelie",
+      "checked_on": "2026-12-16",
+      "claim": "Official project identity, description, environment and license."
+    },
+    {
+      "type": "official_file_page",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/mouse-wheelie/files/10252853",
+      "checked_on": "2026-12-16",
+      "claim": "Exact Fabric 26.4 Release file 1.16.7, file ID 10252853."
+    },
+    {
+      "type": "official_dependency_page",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/mouse-wheelie/relations/dependencies",
+      "checked_on": "2026-12-16",
+      "claim": "Fabric API is required and is already in runtime_foundation."
+    }
+  ],
+  "research_status": "current",
+  "last_updated": "2026-12-16",
+  "owner_selection": "research_candidate",
+  "proposed_role": "research_only"
+}

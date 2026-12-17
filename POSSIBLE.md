@@ -1,6 +1,6 @@
 # Possible Mods
 
-All 44 catalog records remain in the Possible decision state. New research roles are tracked separately and do not change the proposed core. Seven are selected for the proposed core, two are optional candidates and one is under investigation. Proposed selection is not Confirmed, installed or combined-tested.
+All 59 catalog records remain in the Possible decision state (48 mod projects and 11 dependency/library records). New research roles are tracked separately and do not change the proposed core. Seven are selected for the proposed core, two are optional candidates and one is under investigation. Proposed selection is not Confirmed, installed or combined-tested.
 
 - **MOD-000001 — Xaero's Minimap** — Proposed core; Fabric 26.4 Release 26.6.4. [Official project page](https://www.curseforge.com/minecraft/mc-mods/xaeros-minimap)
 - **MOD-000002 — Xaero's World Map** — Proposed core; Fabric 26.4 Release 1.47.5. [Official project page](https://www.curseforge.com/minecraft/mc-mods/xaeros-world-map)
@@ -14,7 +14,7 @@ All 44 catalog records remain in the Possible decision state. New research roles
 - **MOD-000010 — Sodium** — Proposed core; Fabric 26.4 Release 0.9.4. [Official project page](https://www.curseforge.com/minecraft/mc-mods/sodium)
 - **MOD-000011 — Just Enough Items (JEI)** — Medium research priority. [Official project page](https://www.curseforge.com/minecraft/mc-mods/jei)
 - **MOD-000012 — Collective** — Conditional research priority. [Official project page](https://www.curseforge.com/minecraft/mc-mods/collective)
-- **MOD-000013 — All-in-One VeinMiner & TreeFeller** — Proposed core combined harvesting option; Fabric 26.4 Release 1.1.9 listed; exact file ID pending recheck. [Official project page](https://www.curseforge.com/minecraft/mc-mods/all-in-one-veinminer)
+- **MOD-000013 — All-in-One VeinMiner & TreeFeller** — Proposed core combined harvesting option; Fabric 26.4 Release 1.1.9, file 10147818; shovel excavation remains excluded pending separate approval. [Official project page](https://www.curseforge.com/minecraft/mc-mods/all-in-one-veinminer)
 - **MOD-000014 — Lithium** — Proposed core; Fabric 26.4 Release 0.27.0; file 10145335. [Official project page](https://www.curseforge.com/minecraft/mc-mods/lithium)
 - **MOD-000015 — Jade** — Proposed core; Fabric 26.4 Release 26.4.1; file 10139971. [Official project page](https://www.curseforge.com/minecraft/mc-mods/jade)
 
@@ -48,3 +48,22 @@ All 44 catalog records remain in the Possible decision state. New research roles
 
 - **MOD-000043 — PadCraft** — Research candidate; Fabric 26.4 Release 1.1.1; file 10348830. [Official project page](https://www.curseforge.com/minecraft/mc-mods/padcraft)
 - **MOD-000044 — OG Core** — Dependency candidate; Fabric 26.4 Release 1.4.0; file 10161130. [Official project page](https://www.curseforge.com/minecraft/mc-mods/og-core)
+
+
+## Additional research and dependency records — 2026-12-16
+
+- **MOD-000045 — Mouse Wheelie** — Inventory QoL; Fabric 26.4 Release 1.16.7, file 10252853; client-only. [Official project page](https://www.curseforge.com/minecraft/mc-mods/mouse-wheelie)
+- **MOD-000046 — Inventory Profiles Next** — Advanced inventory tools; Fabric 26.4 Release 2.3.9, file 10313338; client-only; requires MOD-000055 libIPN. [Official project page](https://www.curseforge.com/minecraft/mc-mods/inventory-profiles-next)
+- **MOD-000047 — RightClickHarvest** — Farming QoL; Fabric 26.4 Release 4.7.2+26.4.x, file 10160600; client/server; requires MOD-000052 JamLib. [Official project page](https://www.curseforge.com/minecraft/mc-mods/rightclickharvest)
+- **MOD-000048 — Visuality** — Cosmetic particles; Fabric 26.4 Release 0.8.0, file 10175122; client-only; requires MOD-000053 Cloth Config API. [Official project page](https://www.curseforge.com/minecraft/mc-mods/visuality)
+- **MOD-000049 — Falling Leaves (Fabric)** — Foliage particles; Fabric 26.4 Release 2.0.9, file 10187798; client-only; requires MOD-000053 Cloth Config API. [Official project page](https://www.curseforge.com/minecraft/mc-mods/falling-leaves-fabric)
+- **MOD-000050 — Controlify** — Controller support; Fabric 26.4 Release 4.1.0+mc26.4, file 10208808; requires MOD-000054 YACL. [Official project page](https://www.curseforge.com/minecraft/mc-mods/controlify)
+- **MOD-000051 — Sound Physics Remastered** — Acoustic simulation; Fabric 26.4 Beta 1.5.4+26.4, file 10184225; conditional only, not default core. [Official project page](https://www.curseforge.com/minecraft/mc-mods/sound-physics-remastered)
+- **MOD-000052 — JamLib** — Dependency-only library for RightClickHarvest; Fabric 26.4 Release 2.3.3+26.4.x, file 10160456. [Official project page](https://www.curseforge.com/minecraft/mc-mods/jamlib)
+- **MOD-000053 — Cloth Config API** — Dependency-only library for Visuality and Falling Leaves; Fabric 26.4 Release 26.4.173, file 10271452. [Official project page](https://www.curseforge.com/minecraft/mc-mods/cloth-config)
+- **MOD-000054 — YetAnotherConfigLib (YACL)** — Dependency-only library for Controlify; Fabric 26.4 Release 3.9.12, file 10154149. [Official project page](https://www.curseforge.com/minecraft/mc-mods/yacl)
+- **MOD-000055 — libIPN** — Dependency-only library for Inventory Profiles Next; Fabric 26.4 Release 6.10.0, file 10313140. [Official project page](https://www.curseforge.com/minecraft/mc-mods/libipn)
+- **MOD-000056 — SuperMartijn642's Config Lib** — Dependency-only library for Packed Up; Fabric 26.4 Release 1.1.8, file 10143225. All Rights Reserved. [Official project page](https://www.curseforge.com/minecraft/mc-mods/supermartijn642s-config-lib)
+- **MOD-000057 — SuperMartijn642's Core Lib** — Dependency-only library for Packed Up; Fabric 26.4 Release 1.1.28, file 10289012. All Rights Reserved. [Official project page](https://www.curseforge.com/minecraft/mc-mods/supermartijn642s-core-lib)
+- **MOD-000058 — Forge Config API Port** — Dependency-only library for Traveler's Backpack; Fabric 26.4 Release 26.4.2, file 10245114. [Official project page](https://www.curseforge.com/minecraft/mc-mods/forge-config-api-port)
+- **MOD-000059 — TCDCommons API** — Dependency-only library for Better Statistics Screen; Fabric 26.4 Release 5.11.0+fn-26.4, file 10160658; custom license permits binary inclusion only in CurseForge/Modrinth modpacks. [Official project page](https://www.curseforge.com/minecraft/mc-mods/tcdcommons)

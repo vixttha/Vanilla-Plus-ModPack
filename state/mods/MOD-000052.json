@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "id": "MOD-000052",
+  "name": "JamLib",
+  "aliases": [],
+  "author": "jamalam360",
+  "project_url": "https://www.curseforge.com/minecraft/mc-mods/jamlib",
+  "curseforge_project_id": 623764,
+  "categories": [
+    "CAT-004"
+  ],
+  "desired_features": [],
+  "purpose": "Required shared library for RightClickHarvest and other JamCoreModding projects.",
+  "benefits": [
+    "Exact Fabric 26.4 Release file available.",
+    "MIT-licensed shared library."
+  ],
+  "risks": [
+    "No standalone gameplay value; include only when a selected mod requires it."
+  ],
+  "vanilla_plus_fit": "conditional",
+  "decision": "possible",
+  "priority": "dependency",
+  "inclusion_type": "dependency",
+  "dependencies": [],
+  "conflicts": [],
+  "overlaps": [],
+  "alternatives": [],
+  "configuration": {
+    "status": "not_selected",
+    "notes": "Dependency only; no independent configuration."
+  },
+  "compatibility": {
+    "minecraft_target": "26.4",
+    "current_status": "verified_release_file",
+    "selected_loader": "Fabric",
+    "verified_file": {
+      "minecraft_version": "26.4",
+      "loader": "Fabric",
+      "version": "2.3.3+26.4.x",
+      "file_id": "10160456",
+      "release_maturity": "release",
+      "uploaded": "2026-12-09",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/jamlib/files/10160456",
+      "checked_on": "2026-12-16"
+    },
+    "notes": "Required by MOD-000047 RightClickHarvest. Fabric 26.4 Release 2.3.3+26.4.x, file 10160456."
+  },
+  "environment": "client & server",
+  "multiplayer": "Install on the side(s) required by the dependent mod; not a standalone gameplay feature.",
+  "performance": {
+    "status": "not_measured"
+  },
+  "world_safety": {
+    "status": "not_tested"
+  },
+  "licensing": {
+    "status": "source_license_recorded_distribution_review_required",
+    "source": "CurseForge project page",
+    "project_license": "MIT License",
+    "checked_on": "2026-12-16",
+    "distribution_note": "MIT; retain copyright and license notices as required."
+  },
+  "installation": {
+    "status": "not_installed"
+  },
+  "testing": {
+    "status": "not_tested",
+    "combined_runtime": false,
+    "public_multiplayer": false
+  },
+  "evidence": [
+    {
+      "type": "official_project_page",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/jamlib",
+      "checked_on": "2026-12-16",
+      "claim": "Official project identity, description, environment and license."
+    },
+    {
+      "type": "official_file_page",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/jamlib/files/10160456",
+      "checked_on": "2026-12-16",
+      "claim": "Exact Fabric 26.4 Release file 2.3.3+26.4.x, file ID 10160456."
+    }
+  ],
+  "research_status": "current",
+  "last_updated": "2026-12-16",
+  "owner_selection": "dependency_candidate",
+  "proposed_role": "dependency_only"
+}

@@ -25,7 +25,10 @@
   "decision": "possible",
   "priority": "High",
   "inclusion_type": "candidate",
-  "dependencies": [],
+  "dependencies": [
+    "MOD-000056",
+    "MOD-000057"
+  ],
   "conflicts": [],
   "overlaps": [
     "MOD-000018",
@@ -54,7 +57,7 @@
       "source_url": "https://www.curseforge.com/minecraft/mc-mods/packed-up-backpacks/files/10144614",
       "checked_on": "2026-12-16"
     },
-    "notes": "Exact Fabric 26.4 Release file recorded."
+    "notes": "Exact Fabric 26.4 Release file recorded. Required dependencies: MOD-000056 SuperMartijn642's Config Lib 1.1.8 (file 10143225) and MOD-000057 SuperMartijn642's Core Lib 1.1.28 (file 10289012)."
   },
   "environment": "client & server",
   "multiplayer": "Follow project client/server instructions; verify dependencies before installation.",
@@ -69,7 +72,7 @@
     "source": "CurseForge project listing",
     "project_license": "All Rights Reserved",
     "checked_on": "2026-12-16",
-    "distribution_note": "Third-party license remains authoritative. Review actual terms and CurseForge manifest distribution rules before public release."
+    "distribution_note": "The author FAQ explicitly permits modpack use for Packed Up. The two required libraries carry their own All Rights Reserved labels; include them only through the CurseForge-generated manifest, do not rehost their JARs, and review their terms before public distribution."
   },
   "installation": {
     "status": "not_installed"
@@ -96,10 +99,23 @@
       "loader": "Fabric",
       "version": "1.1.2",
       "release_maturity": "release"
+    },
+    {
+      "type": "official_dependency_page",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/packed-up-backpacks/relations/dependencies",
+      "checked_on": "2026-12-16",
+      "claim": "SuperMartijn642's Config Lib and Core Lib are required dependencies."
+    },
+    {
+      "type": "official_project_page",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/packed-up-backpacks",
+      "checked_on": "2026-12-16",
+      "claim": "Author FAQ permits modpack use."
     }
   ],
   "research_status": "current",
   "last_updated": "2026-12-16",
   "owner_selection": "research_candidate",
-  "proposed_role": "research_only"
+  "proposed_role": "research_only",
+  "notes": "undefined Dependency closure added: MOD-000056 and MOD-000057. This remains the simpler storage-only backpack candidate, but its required libraries have separate All Rights Reserved licenses."
 }

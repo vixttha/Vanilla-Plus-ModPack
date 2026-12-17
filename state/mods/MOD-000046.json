@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "id": "MOD-000046",
+  "name": "Inventory Profiles Next",
+  "aliases": [],
+  "author": "mirinimi",
+  "project_url": "https://www.curseforge.com/minecraft/mc-mods/inventory-profiles-next",
+  "curseforge_project_id": 495267,
+  "categories": [
+    "CAT-009",
+    "CAT-010"
+  ],
+  "desired_features": [
+    "FEAT-015"
+  ],
+  "purpose": "Provide advanced client-side inventory sorting, item movement and equipment-profile tools.",
+  "benefits": [
+    "Sorts inventories and containers.",
+    "Moves matching items, supports locked slots and gear sets.",
+    "Client-only project environment and a stable Fabric 26.4 release."
+  ],
+  "risks": [
+    "More feature-rich than the minimum Vanilla+ requirement.",
+    "AGPLv3 license requires careful compliance review.",
+    "Requires libIPN; avoid installing it alongside overlapping inventory managers without a reason."
+  ],
+  "vanilla_plus_fit": "medium",
+  "decision": "possible",
+  "priority": "medium",
+  "inclusion_type": "candidate",
+  "dependencies": [
+    "MOD-000055"
+  ],
+  "conflicts": [],
+  "overlaps": [
+    "MOD-000016",
+    "MOD-000045"
+  ],
+  "alternatives": [
+    "MOD-000016",
+    "MOD-000045"
+  ],
+  "configuration": {
+    "status": "not_selected",
+    "notes": "Research only. Assess whether advanced gear-set and locked-slot features are wanted or whether Mouse Wheelie is sufficient."
+  },
+  "compatibility": {
+    "minecraft_target": "26.4",
+    "current_status": "verified_release_file",
+    "selected_loader": "Fabric",
+    "verified_file": {
+      "minecraft_version": "26.4",
+      "loader": "Fabric",
+      "version": "2.3.9",
+      "file_id": "10313338",
+      "release_maturity": "release",
+      "uploaded": "2026-12-14",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/inventory-profiles-next/files/10313338",
+      "checked_on": "2026-12-16"
+    },
+    "notes": "Exact Fabric 26.4 file verified from the official CurseForge file page. Combined runtime compatibility is untested."
+  },
+  "environment": "client",
+  "multiplayer": "Client-only; no server installation is listed as required. Check server rules and avoid prohibited automation.",
+  "performance": {
+    "status": "not_measured"
+  },
+  "world_safety": {
+    "status": "not_tested"
+  },
+  "licensing": {
+    "status": "source_license_recorded_distribution_review_required",
+    "source": "CurseForge project page",
+    "project_license": "GNU Affero General Public License version 3 (AGPLv3)",
+    "checked_on": "2026-12-16",
+    "distribution_note": "AGPLv3; preserve license/source obligations for any redistribution or modification. Use the official CurseForge manifest route for a CurseForge-hosted pack."
+  },
+  "installation": {
+    "status": "not_installed"
+  },
+  "testing": {
+    "status": "not_tested",
+    "combined_runtime": false,
+    "public_multiplayer": false
+  },
+  "evidence": [
+    {
+      "type": "official_project_page",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/inventory-profiles-next",
+      "checked_on": "2026-12-16",
+      "claim": "Official project identity, description, environment and license."
+    },
+    {
+      "type": "official_file_page",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/inventory-profiles-next/files/10313338",
+      "checked_on": "2026-12-16",
+      "claim": "Exact Fabric 26.4 Release file 2.3.9, file ID 10313338."
+    },
+    {
+      "type": "official_dependency_page",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/inventory-profiles-next/relations/dependencies",
+      "checked_on": "2026-12-16",
+      "claim": "libIPN is the required dependency; Fabric API is part of the existing runtime foundation."
+    }
+  ],
+  "research_status": "current",
+  "last_updated": "2026-12-16",
+  "owner_selection": "research_candidate",
+  "proposed_role": "research_only"
+}

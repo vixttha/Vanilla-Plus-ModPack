@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "id": "MOD-000048",
+  "name": "Visuality",
+  "aliases": [],
+  "author": "PinkGoosik",
+  "project_url": "https://www.curseforge.com/minecraft/mc-mods/visuality",
+  "curseforge_project_id": 521126,
+  "categories": [
+    "CAT-027",
+    "CAT-028"
+  ],
+  "desired_features": [
+    "FEAT-019",
+    "FEAT-021"
+  ],
+  "purpose": "Add restrained visual particles to everyday Minecraft interactions.",
+  "benefits": [
+    "Cosmetic particles improve feedback without adding progression systems.",
+    "Client-side project environment.",
+    "MIT license and exact Fabric 26.4 Release."
+  ],
+  "risks": [
+    "Cosmetic-only value; personal preference matters.",
+    "Requires Cloth Config API and Fabric API.",
+    "Some particle effects overlap with Tactile."
+  ],
+  "vanilla_plus_fit": "high",
+  "decision": "possible",
+  "priority": "medium",
+  "inclusion_type": "candidate",
+  "dependencies": [
+    "MOD-000053"
+  ],
+  "conflicts": [],
+  "overlaps": [
+    "MOD-000036",
+    "MOD-000049"
+  ],
+  "alternatives": [
+    "MOD-000036"
+  ],
+  "configuration": {
+    "status": "not_selected",
+    "notes": "Research only. Review particle intensity and toggle options; compare against Tactile before selecting."
+  },
+  "compatibility": {
+    "minecraft_target": "26.4",
+    "current_status": "verified_release_file",
+    "selected_loader": "Fabric",
+    "verified_file": {
+      "minecraft_version": "26.4",
+      "loader": "Fabric",
+      "version": "0.8.0",
+      "file_id": "10175122",
+      "release_maturity": "release",
+      "uploaded": "2026-12-09",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/visuality/files/10175122",
+      "checked_on": "2026-12-16"
+    },
+    "notes": "Exact Fabric 26.4 file verified from the official CurseForge file page. Combined runtime compatibility is untested."
+  },
+  "environment": "client",
+  "multiplayer": "Client-side cosmetic effects; no server installation is listed as required. Public-server rules still apply.",
+  "performance": {
+    "status": "not_measured"
+  },
+  "world_safety": {
+    "status": "not_tested"
+  },
+  "licensing": {
+    "status": "source_license_recorded_distribution_review_required",
+    "source": "CurseForge project page",
+    "project_license": "MIT License",
+    "checked_on": "2026-12-16",
+    "distribution_note": "MIT; retain copyright and license notices as required."
+  },
+  "installation": {
+    "status": "not_installed"
+  },
+  "testing": {
+    "status": "not_tested",
+    "combined_runtime": false,
+    "public_multiplayer": false
+  },
+  "evidence": [
+    {
+      "type": "official_project_page",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/visuality",
+      "checked_on": "2026-12-16",
+      "claim": "Official project identity, description, environment and license."
+    },
+    {
+      "type": "official_file_page",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/visuality/files/10175122",
+      "checked_on": "2026-12-16",
+      "claim": "Exact Fabric 26.4 Release file 0.8.0, file ID 10175122."
+    },
+    {
+      "type": "official_dependency_page",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/visuality/relations/dependencies",
+      "checked_on": "2026-12-16",
+      "claim": "Cloth Config API and Fabric API are required; Fabric API is in runtime_foundation, and Cloth Config is MOD-000053."
+    }
+  ],
+  "research_status": "current",
+  "last_updated": "2026-12-16",
+  "owner_selection": "research_candidate",
+  "proposed_role": "research_only"
+}

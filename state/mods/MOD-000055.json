@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "id": "MOD-000055",
+  "name": "libIPN",
+  "aliases": [],
+  "author": "mirinimi",
+  "project_url": "https://www.curseforge.com/minecraft/mc-mods/libipn",
+  "curseforge_project_id": 679177,
+  "categories": [
+    "CAT-004"
+  ],
+  "desired_features": [],
+  "purpose": "GUI/configuration library required by Inventory Profiles Next.",
+  "benefits": [
+    "Exact Fabric 26.4 Release 6.10.0 available.",
+    "AGPLv3 license recorded."
+  ],
+  "risks": [
+    "No standalone gameplay value; include only when Inventory Profiles Next is selected.",
+    "AGPLv3 compliance must be reviewed for distribution and modification."
+  ],
+  "vanilla_plus_fit": "conditional",
+  "decision": "possible",
+  "priority": "dependency",
+  "inclusion_type": "dependency",
+  "dependencies": [],
+  "conflicts": [],
+  "overlaps": [],
+  "alternatives": [],
+  "configuration": {
+    "status": "not_selected",
+    "notes": "Dependency only; no independent configuration."
+  },
+  "compatibility": {
+    "minecraft_target": "26.4",
+    "current_status": "verified_release_file",
+    "selected_loader": "Fabric",
+    "verified_file": {
+      "minecraft_version": "26.4",
+      "loader": "Fabric",
+      "version": "6.10.0",
+      "file_id": "10313140",
+      "release_maturity": "release",
+      "uploaded": "2026-12-14",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/libipn/files/10313140",
+      "checked_on": "2026-12-16"
+    },
+    "notes": "Required by MOD-000046 Inventory Profiles Next. Exact Fabric 26.4 Release 6.10.0, file 10313140."
+  },
+  "environment": "client",
+  "multiplayer": "Client-side library for its dependent client mod; not a standalone gameplay feature.",
+  "performance": {
+    "status": "not_measured"
+  },
+  "world_safety": {
+    "status": "not_tested"
+  },
+  "licensing": {
+    "status": "source_license_recorded_distribution_review_required",
+    "source": "CurseForge project page",
+    "project_license": "GNU Affero General Public License version 3 (AGPLv3)",
+    "checked_on": "2026-12-16",
+    "distribution_note": "AGPLv3; preserve license/source obligations for any redistribution or modification."
+  },
+  "installation": {
+    "status": "not_installed"
+  },
+  "testing": {
+    "status": "not_tested",
+    "combined_runtime": false,
+    "public_multiplayer": false
+  },
+  "evidence": [
+    {
+      "type": "official_project_page",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/libipn",
+      "checked_on": "2026-12-16",
+      "claim": "Official project identity, description, environment and license."
+    },
+    {
+      "type": "official_file_page",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/libipn/files/10313140",
+      "checked_on": "2026-12-16",
+      "claim": "Exact Fabric 26.4 Release file 6.10.0, file ID 10313140."
+    }
+  ],
+  "research_status": "current",
+  "last_updated": "2026-12-16",
+  "owner_selection": "dependency_candidate",
+  "proposed_role": "dependency_only"
+}

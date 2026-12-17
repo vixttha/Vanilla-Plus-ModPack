@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "id": "MOD-000058",
+  "name": "Forge Config API Port",
+  "aliases": [],
+  "author": "Fuzs",
+  "project_url": "https://www.curseforge.com/minecraft/mc-mods/forge-config-api-port",
+  "curseforge_project_id": 547434,
+  "categories": [
+    "CAT-004"
+  ],
+  "desired_features": [],
+  "purpose": "Configuration API compatibility library required by Traveler's Backpack on Fabric.",
+  "benefits": [
+    "Exact Fabric 26.4 Release 26.4.2 available.",
+    "MPL-2.0 license."
+  ],
+  "risks": [
+    "No standalone gameplay value; include only when Traveler's Backpack is selected."
+  ],
+  "vanilla_plus_fit": "conditional",
+  "decision": "possible",
+  "priority": "dependency",
+  "inclusion_type": "dependency",
+  "dependencies": [],
+  "conflicts": [],
+  "overlaps": [],
+  "alternatives": [],
+  "configuration": {
+    "status": "not_selected",
+    "notes": "Dependency only; no independent configuration."
+  },
+  "compatibility": {
+    "minecraft_target": "26.4",
+    "current_status": "verified_release_file",
+    "selected_loader": "Fabric",
+    "verified_file": {
+      "minecraft_version": "26.4",
+      "loader": "Fabric",
+      "version": "v26.4.2-mc26.4.x+fabric",
+      "file_id": "10245114",
+      "release_maturity": "release",
+      "uploaded": "2026-12-12",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/forge-config-api-port/files/10245114",
+      "checked_on": "2026-12-16"
+    },
+    "notes": "Required by MOD-000018 Traveler's Backpack. Fabric 26.4 Release v26.4.2-mc26.4.x+fabric, file 10245114."
+  },
+  "environment": "client & server",
+  "multiplayer": "Install on the side(s) required by Traveler's Backpack; not a standalone gameplay feature.",
+  "performance": {
+    "status": "not_measured"
+  },
+  "world_safety": {
+    "status": "not_tested"
+  },
+  "licensing": {
+    "status": "source_license_recorded_distribution_review_required",
+    "source": "CurseForge project page",
+    "project_license": "Mozilla Public License 2.0",
+    "checked_on": "2026-12-16",
+    "distribution_note": "MPL-2.0; retain notices and comply with file-level source obligations for covered modifications."
+  },
+  "installation": {
+    "status": "not_installed"
+  },
+  "testing": {
+    "status": "not_tested",
+    "combined_runtime": false,
+    "public_multiplayer": false
+  },
+  "evidence": [
+    {
+      "type": "official_project_page",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/forge-config-api-port",
+      "checked_on": "2026-12-16",
+      "claim": "Official project identity, description, environment and license."
+    },
+    {
+      "type": "official_file_page",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/forge-config-api-port/files/10245114",
+      "checked_on": "2026-12-16",
+      "claim": "Exact Fabric 26.4 Release file v26.4.2-mc26.4.x+fabric, file ID 10245114."
+    }
+  ],
+  "research_status": "current",
+  "last_updated": "2026-12-16",
+  "owner_selection": "dependency_candidate",
+  "proposed_role": "dependency_only"
+}

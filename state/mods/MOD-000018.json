@@ -26,7 +26,9 @@
   "decision": "possible",
   "priority": "High",
   "inclusion_type": "candidate",
-  "dependencies": [],
+  "dependencies": [
+    "MOD-000058"
+  ],
   "conflicts": [],
   "overlaps": [
     "MOD-000017",
@@ -38,7 +40,7 @@
   ],
   "configuration": {
     "status": "not_selected",
-    "notes": "Research only; no configuration or installation approved."
+    "notes": "Research only; no configuration or installation approved. Author documents configuration options to disable special abilities and functional upgrades; test a storage-focused configuration if selected."
   },
   "compatibility": {
     "minecraft_target": "26.4",
@@ -55,7 +57,7 @@
       "source_url": "https://www.curseforge.com/minecraft/mc-mods/travelers-backpack-fabric/files/10347005",
       "checked_on": "2026-12-16"
     },
-    "notes": "Exact Fabric 26.4 Release file recorded."
+    "notes": "Exact Fabric 26.4 Release file recorded. Required dependency: MOD-000058 Forge Config API Port 26.4.2, file 10245114; Fabric API is in runtime_foundation."
   },
   "environment": "client & server",
   "multiplayer": "Follow project client/server instructions; verify dependencies before installation.",
@@ -70,7 +72,7 @@
     "source": "CurseForge project listing",
     "project_license": "GNU Lesser General Public License version 3 (LGPLv3)",
     "checked_on": "2026-12-16",
-    "distribution_note": "Third-party license remains authoritative. Review actual terms and CurseForge manifest distribution rules before public release."
+    "distribution_note": "LGPLv3. The author explicitly permits private and public modpacks. Required library MOD-000058 is MPL-2.0. Preserve required notices and do not rehost unrelated binaries."
   },
   "installation": {
     "status": "not_installed"
@@ -97,10 +99,23 @@
       "loader": "Fabric",
       "version": "11.5.2",
       "release_maturity": "release"
+    },
+    {
+      "type": "official_dependency_page",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/travelers-backpack-fabric/relations/dependencies",
+      "checked_on": "2026-12-16",
+      "claim": "Forge Config API Port and Fabric API are required dependencies."
+    },
+    {
+      "type": "official_project_page",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/travelers-backpack-fabric",
+      "checked_on": "2026-12-16",
+      "claim": "Author FAQ permits private and public modpacks; configuration controls include disabling special abilities and upgrades."
     }
   ],
   "research_status": "current",
   "last_updated": "2026-12-16",
   "owner_selection": "research_candidate",
-  "proposed_role": "research_only"
+  "proposed_role": "research_only",
+  "notes": "undefined Dependency closure added: MOD-000058 Forge Config API Port. Author documents configuration controls for disabling special abilities and functional upgrades; a storage-focused setup may preserve Vanilla+ balance."
 }

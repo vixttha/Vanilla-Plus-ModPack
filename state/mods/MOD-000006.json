@@ -35,7 +35,7 @@
       "NeoForge",
       "Fabric"
     ],
-    "notes": "Exact Fabric 26.4 release file, version 5.11.0+fn-26.4, file ID 10160664.",
+    "notes": "Exact Fabric 26.4 release file, version 5.11.0+fn-26.4, file ID 10160664. Required dependency TCDCommons API is MOD-000059 (Fabric 26.4 Release 5.11.0+fn-26.4, file 10160658); Fabric API is already in runtime_foundation.",
     "selected_loader": "Fabric",
     "verified_file": {
       "minecraft_version": "26.4",
@@ -51,7 +51,9 @@
   },
   "environment": "client & server",
   "multiplayer": "Statistics-screen interface; does not itself create a separate profile or new server-side tracking system. Server statistic availability remains subject to Minecraft and server behavior.",
-  "dependencies": [],
+  "dependencies": [
+    "MOD-000059"
+  ],
   "conflicts": [],
   "overlaps": [
     "MOD-000009"
@@ -72,7 +74,7 @@
     "source": "CurseForge project listing",
     "project_license": "Custom License",
     "checked_on": "2026-12-16",
-    "distribution_note": "Third-party license remains authoritative. Review pack redistribution and CurseForge manifest distribution rules before public release; this repository's license does not relicense the mod."
+    "distribution_note": "Custom license permits compiled binary redistribution only within a modpack hosted on CurseForge or Modrinth; no standalone JAR distribution or other hosting. The target CurseForge pack fits this stated platform boundary."
   },
   "installation": {
     "status": "not_installed"
@@ -99,6 +101,18 @@
       "loader": "Fabric",
       "version": "5.11.0+fn-26.4",
       "release_maturity": "release"
+    },
+    {
+      "type": "official_dependency_page",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/betterstats/relations/dependencies",
+      "checked_on": "2026-12-16",
+      "claim": "TCDCommons API is a required dependency."
+    },
+    {
+      "type": "official_license",
+      "url": "https://github.com/TheCSDev/betterstats/blob/main/LICENSE.md",
+      "checked_on": "2026-12-16",
+      "claim": "Custom license restricts compiled binary redistribution to CurseForge or Modrinth hosted modpacks."
     }
   ],
   "research_status": "current",

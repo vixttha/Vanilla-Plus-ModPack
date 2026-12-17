@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "id": "MOD-000059",
+  "name": "TCDCommons API",
+  "aliases": [],
+  "author": "TheCSDev",
+  "project_url": "https://www.curseforge.com/minecraft/mc-mods/tcdcommons",
+  "curseforge_project_id": 711539,
+  "categories": [
+    "CAT-004"
+  ],
+  "desired_features": [],
+  "purpose": "Library required by Better Statistics Screen.",
+  "benefits": [
+    "Exact Fabric 26.4 Release 5.11.0+fn-26.4 available.",
+    "Custom license explicitly permits compiled binary inclusion only in modpacks hosted on CurseForge or Modrinth."
+  ],
+  "risks": [
+    "Custom license is platform-limited; no standalone JAR redistribution or hosting elsewhere.",
+    "No standalone gameplay value."
+  ],
+  "vanilla_plus_fit": "conditional",
+  "decision": "possible",
+  "priority": "dependency",
+  "inclusion_type": "dependency",
+  "dependencies": [],
+  "conflicts": [],
+  "overlaps": [],
+  "alternatives": [],
+  "configuration": {
+    "status": "not_selected",
+    "notes": "Dependency only; no independent configuration."
+  },
+  "compatibility": {
+    "minecraft_target": "26.4",
+    "current_status": "verified_release_file",
+    "selected_loader": "Fabric",
+    "verified_file": {
+      "minecraft_version": "26.4",
+      "loader": "Fabric",
+      "version": "5.11.0+fn-26.4",
+      "file_id": "10160658",
+      "release_maturity": "release",
+      "uploaded": "2026-12-09",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/tcdcommons/files/10160658",
+      "checked_on": "2026-12-16"
+    },
+    "notes": "Required by MOD-000006 Better Statistics Screen. Exact Fabric 26.4 Release 5.11.0+fn-26.4, file 10160658."
+  },
+  "environment": "client & server",
+  "multiplayer": "Install on the side(s) required by Better Statistics Screen; not a standalone gameplay feature.",
+  "performance": {
+    "status": "not_measured"
+  },
+  "world_safety": {
+    "status": "not_tested"
+  },
+  "licensing": {
+    "status": "source_license_recorded_distribution_review_required",
+    "source": "CurseForge project page",
+    "project_license": "Custom License",
+    "checked_on": "2026-12-16",
+    "distribution_note": "Custom license permits compiled binary redistribution only within a modpack hosted on CurseForge or Modrinth; do not distribute the JAR standalone or on other platforms. The target CurseForge pack fits this stated platform boundary."
+  },
+  "installation": {
+    "status": "not_installed"
+  },
+  "testing": {
+    "status": "not_tested",
+    "combined_runtime": false,
+    "public_multiplayer": false
+  },
+  "evidence": [
+    {
+      "type": "official_project_page",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/tcdcommons",
+      "checked_on": "2026-12-16",
+      "claim": "Official project identity, description, environment and license."
+    },
+    {
+      "type": "official_file_page",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/tcdcommons/files/10160658",
+      "checked_on": "2026-12-16",
+      "claim": "Exact Fabric 26.4 Release file 5.11.0+fn-26.4, file ID 10160658."
+    },
+    {
+      "type": "official_license",
+      "url": "https://github.com/TheCSDev/tcdcommons/blob/main/LICENSE.md",
+      "checked_on": "2026-12-16",
+      "claim": "Custom license limits compiled binary redistribution to CurseForge- or Modrinth-hosted modpacks."
+    }
+  ],
+  "research_status": "current",
+  "last_updated": "2026-12-16",
+  "owner_selection": "dependency_candidate",
+  "proposed_role": "dependency_only"
+}

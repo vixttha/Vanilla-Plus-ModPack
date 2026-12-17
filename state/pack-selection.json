@@ -40,9 +40,9 @@
       "mod_id": "MOD-000013",
       "name": "All-in-One VeinMiner & TreeFeller",
       "version": "1.1.9",
-      "file_id": null,
+      "file_id": "10147818",
       "role": "whole-tree harvesting and vein mining",
-      "verification_note": "Current indexed CurseForge listing reports a Fabric 26.4 Release; individual file ID still needs confirmation in CurseForge App."
+      "verification_note": "Exact Fabric 26.4 Release file verified on 2026-12-16; shovel excavation remains excluded pending separate approval."
     },
     {
       "mod_id": "MOD-000010",
@@ -70,7 +70,10 @@
       "name": "Better Statistics Screen",
       "version": "5.11.0+fn-26.4",
       "file_id": "10160664",
-      "role": "improved access to individual vanilla statistics"
+      "role": "improved access to individual vanilla statistics",
+      "required_dependencies": [
+        "MOD-000059"
+      ]
     }
   ],
   "optional_candidates": [
@@ -145,14 +148,15 @@
     "server_required_features": "Install/configure on a compatible server where the selected mod requires it."
   },
   "release_and_verification_gates": [
-    "Confirm All-in-One 1.1.9 Fabric 26.4 individual CurseForge file ID and dependencies in the app.",
+    "Verify the exact All-in-One file 10147818 in CurseForge App before installation and test the shovel module remains disabled.",
     "Verify all exact dependencies and client/server placement.",
     "Review each third-party license and CurseForge manifest distribution requirements.",
     "Test all proposed core mods together in a clean client.",
     "Test server-required behavior on a clean dedicated Fabric 26.4 server.",
     "Validate harvesting durability, activation, structure protection and disabled shovel excavation.",
     "Verify map behavior and server rules.",
-    "Do not add Player Profiles or Experience Skills to the default core without further owner decision."
+    "Do not add Player Profiles or Experience Skills to the default core without further owner decision.",
+    "Install TCDCommons API MOD-000059 only if Better Statistics Screen is retained; keep its custom license platform boundary."
   ],
   "claims": {
     "installed": false,
@@ -193,7 +197,22 @@
       "MOD-000041",
       "MOD-000042",
       "MOD-000043",
-      "MOD-000044"
+      "MOD-000044",
+      "MOD-000045",
+      "MOD-000046",
+      "MOD-000047",
+      "MOD-000048",
+      "MOD-000049",
+      "MOD-000050",
+      "MOD-000051",
+      "MOD-000052",
+      "MOD-000053",
+      "MOD-000054",
+      "MOD-000055",
+      "MOD-000056",
+      "MOD-000057",
+      "MOD-000058",
+      "MOD-000059"
     ],
     "categories": [
       "inventory management",
@@ -206,8 +225,14 @@
       "sound and atmosphere",
       "animations",
       "accessibility and input controls",
-      "controller navigation and input"
+      "controller navigation and input",
+      "inventory sorting and gear profiles",
+      "right-click crop harvesting",
+      "controller support and menu navigation",
+      "cosmetic particles and foliage",
+      "acoustic sound physics",
+      "dependency and library closure"
     ],
-    "notes": "All new records remain Possible. Existing seven-mod proposed core, two optional candidates and one investigation candidate are unchanged. No installation or profile changes authorized."
+    "notes": "All 44 research-scope records remain Possible (MOD-000016–MOD-000059), including 34 mod projects and 10 dependency/library records. Existing seven-mod proposed core, two optional candidates and one investigation candidate are unchanged. No installation or profile changes authorized."
   }
 }
