@@ -12,7 +12,7 @@ Canonical records are in `state/mods/`. This view is regenerated from those reco
 - **MOD-000008 — Experience Skills** — Possible / Optional experimental; Fabric 26.4 Beta 26.4.0.0; file 10293234. [Official project page](https://www.curseforge.com/minecraft/mc-mods/experience-skills)
 - **MOD-000009 — Tab Info** — Possible; Individual statistics, Multiplayer utilities. [Official project page](https://www.curseforge.com/minecraft/mc-mods/tab-info)
 - **MOD-000010 — Sodium** — Possible / Proposed core; Fabric 26.4 Release 0.9.4; file 10150741. [Official project page](https://www.curseforge.com/minecraft/mc-mods/sodium)
-- **MOD-000011 — Just Enough Items (JEI)** — Possible / Optional candidate; Fabric 26.4 Beta 32.5.0.10; file 10326706; MIT. [Official project page](https://www.curseforge.com/minecraft/mc-mods/jei)
+- **MOD-000011 — Just Enough Items (JEI)** — Possible / Optional recipe-viewer candidate; Fabric 26.4 Beta 32.5.0.10; file 10326706; MIT. [Official project page](https://www.curseforge.com/minecraft/mc-mods/jei)
 - **MOD-000012 — Collective** — Possible; Dependencies and libraries. [Official project page](https://www.curseforge.com/minecraft/mc-mods/collective)
 - **MOD-000013 — All-in-One VeinMiner & TreeFeller — Possible / Proposed core; Fabric 26.4 Release 1.1.9; file 10147818. [Official project page](https://www.curseforge.com/minecraft/mc-mods/all-in-one-veinminer)
 - **MOD-000014 — Lithium** — Possible / Proposed core; Fabric 26.4 Release 0.27.0; file 10145335. [Official project page](https://www.curseforge.com/minecraft/mc-mods/lithium)

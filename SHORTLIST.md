@@ -107,7 +107,7 @@ Test Clutter and Ambient Creatures separately. Clutter is preferred; Ambient is 
 | MOD-000008 | Experience Skills | Optional experiment | Owner-approved optional idea, but the 26.4 build is Beta and skills alter vanilla progression/balance. |
 | MOD-000009 | Tab Info | Not shortlisted | Statistics overlap with Better Statistics Screen and it is server-side; no distinct need for the first pack. |
 | MOD-000010 | Sodium | Keep in proposed core | Client rendering/performance foundation. |
-| MOD-000011 | Just Enough Items (JEI) | Not shortlisted yet | Recipe lookup is unnecessary for the small first pack; reconsider if recipe-heavy additions are chosen. |
+| MOD-000011 | Just Enough Items (JEI) | Optional recipe-viewer shortlist | Exact Fabric 26.4 Beta 32.5.0.10/file 10326706; BetterDeco, Traveler's Backpack, Pet Companions and Friends&Foes make recipe lookup worth testing. Actual combined recipe count remains unmeasured. |
 | MOD-000012 | Collective | Dependency only | No independent gameplay value; include only if a selected mod requires it. |
 | MOD-000013 | All-in-One VeinMiner & TreeFeller | Keep in proposed core | Matches the owner's combined instant tree/vein direction. Keep shovel excavation off and test durability, activation and protection. |
 | MOD-000014 | Lithium | Keep in proposed core | Game-logic optimization complements Sodium's rendering focus. |

@@ -97,13 +97,14 @@ class CatalogTests(unittest.TestCase):
                 self.assertEqual(mod["decision"], "possible")
                 self.assertEqual(mod["owner_selection"], "proposed_core")
         self.assertEqual({x["mod_id"] for x in selection["optional_candidates"]},
-                         {"MOD-000005", "MOD-000008"})
+                         {"MOD-000005", "MOD-000008", "MOD-000011"})
         self.assertEqual({x["mod_id"] for x in selection["investigation_candidates"]},
                          {"MOD-000007"})
         proposed_text = (ROOT / "PROPOSED.md").read_text(encoding="utf-8")
         for mod_id in core:
             self.assertIn(mod_id, proposed_text)
         self.assertFalse(any(m["decision"] == "confirmed" for m in self.mods))
+        self.assertNotIn("MOD-000011", core)
 
 
     def test_research_expansion_stays_outside_the_proposed_core(self):
@@ -120,7 +121,7 @@ class CatalogTests(unittest.TestCase):
                 self.assertIn(mod["research_status"], {"current", "blocked"})
                 self.assertEqual(mod["installation"]["status"], "not_installed")
         self.assertEqual(len(self.mods), 69)
-        self.assertEqual(len(self.features), 23)
+        self.assertEqual(len(self.features), 24)
         self.assertEqual(next(m for m in self.mods if m["id"] == "MOD-000026")["dependencies"], ["MOD-000042"])
         self.assertEqual(next(m for m in self.mods if m["id"] == "MOD-000019")["dependencies"], ["MOD-000044"])
         self.assertEqual(next(m for m in self.mods if m["id"] == "MOD-000023")["dependencies"], ["MOD-000044"])
@@ -140,6 +141,22 @@ class CatalogTests(unittest.TestCase):
         self.assertEqual(next(m for m in self.mods if m["id"] == "MOD-000062")["dependencies"], ["MOD-000067"])
         self.assertEqual(next(m for m in self.mods if m["id"] == "MOD-000064")["compatibility"]["verified_file"]["file_id"], "10157706")
         self.assertEqual(next(m for m in self.mods if m["id"] == "MOD-000065")["compatibility"]["verified_file"]["file_id"], "10148691")
+        pet = next(m for m in self.mods if m["id"] == "MOD-000065")
+        self.assertIn("Java 25", pet["multiplayer"])
+        self.assertIn("unlimited", " ".join(pet["risks"]).lower())
+        self.assertIn("stale", pet["compatibility"]["notes"].lower())
+        jei = next(m for m in self.mods if m["id"] == "MOD-000011")
+        self.assertEqual(jei["compatibility"]["verified_file"]["file_id"], "10326706")
+        self.assertEqual(jei["compatibility"]["current_status"], "verified_beta_file")
+        self.assertEqual(jei["desired_features"], ["FEAT-024"])
+        self.assertIn("not been measured", " ".join(jei["risks"]))
+        self.assertEqual(next(m for m in self.mods if m["id"] == "MOD-000028")["proposed_role"], "conditional_pet_safety_conflict_test_only")
+        self.assertEqual(next(m for m in self.mods if m["id"] == "MOD-000062")["priority"], "high")
+        ambient = next(m for m in self.mods if m["id"] == "MOD-000063")
+        self.assertEqual(ambient["compatibility"]["current_status"], "verified_beta_file")
+        self.assertIn("owl", " ".join(ambient["benefits"]).lower())
+        feature_index = read_json(STATE / "features" / "index.json")
+        self.assertEqual(set(feature_index["features"]), {f["id"] for f in self.features})
         self.assertEqual(next(m for m in self.mods if m["id"] == "MOD-000067")["compatibility"]["verified_file"]["file_id"], "10305251")
         self.assertEqual(next(m for m in self.mods if m["id"] == "MOD-000068")["dependencies"], ["MOD-000069"])
         self.assertEqual(next(m for m in self.mods if m["id"] == "MOD-000068")["compatibility"]["verified_file"]["version_id"], "6dqcgr9r")
@@ -147,6 +164,15 @@ class CatalogTests(unittest.TestCase):
         self.assertEqual(next(m for m in self.mods if m["id"] == "MOD-000069")["compatibility"]["verified_file"]["file_id"], "10186760")
         self.assertEqual(next(m for m in self.mods if m["id"] == "MOD-000069")["compatibility"]["verified_file"]["release_maturity"], "alpha")
         self.assertEqual(next(m for m in self.mods if m["id"] == "MOD-000041")["research_status"], "blocked")
+
+    def test_phased_test_plan_preserves_authorization_boundary(self):
+        plan = (ROOT / "NEXT-RESEARCH-TEST-PLAN.md").read_text(encoding="utf-8")
+        for stage in ("Stage A", "Stage B", "Stage C", "Stage D", "Stage E"):
+            self.assertIn(stage, plan)
+        self.assertIn("No mods installed", plan)
+        self.assertIn("no main merge", plan)
+        self.assertIn("recipe count has not been measured", plan)
+        self.assertIn("Grandmaster", plan)
 
 if __name__ == "__main__":
     unittest.main()

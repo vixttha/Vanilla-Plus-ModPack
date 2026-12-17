@@ -36,3 +36,15 @@
 - Added Mochi Pets (MOD-000068) and dependency GeckoLib (MOD-000069); blocked normal testing because GeckoLib's exact Fabric 26.4 file is Alpha and Mochi Pets distribution permission is unresolved.
 - Added NEXT-RESEARCH-TEST-PLAN.md with isolated pet, wildlife, server, multiplayer, balance and acceptance stages.
 - Kept the seven-mod proposed core, two optional candidates and one investigation candidate unchanged. No mod installation, profile change, runtime test, main merge or release.
+
+## v0.0.1 — triple-check reconciliation and phased validation plan — 2026-12-16
+
+- Verified Pet Companions 1.3.0/file 10148691 is explicitly tagged Minecraft 26.4 Fabric Release; corrected the stale 26.3/26.2 Requirements paragraph interpretation and recorded Java 25/both-side requirements.
+- Corrected Pet Companions roster semantics: two-slot retinue is not a two-pet total cap; guild rank caps progress to unlimited and guild mode off removes limits.
+- Re-scored companion abilities and added adversarial balance checks; moved Companion (MOD-000028) to conditional conflict-test only.
+- Clarified vanilla-only documented Pet Companions progression versus independent native taming for modded wildlife.
+- Promoted Clutter: Bestiary as preferred wildlife candidate and Ambient Creatures as fallback; corrected Ambient's detailed species list to four (capybara, penguin, raccoon, owl) and recorded WIP/sound/chest limitations.
+- Returned JEI (MOD-000011) to the optional shortlist with exact 26.4 Fabric Beta file 10326706; created proposed FEAT-024. The actual combined recipe count remains unmeasured.
+- Replaced the prior broad plan with five staged rounds: core+QoL baseline, pet isolation, individual wildlife, ecosystem pairing and full integration preview.
+- Expanded catalog tests for the new feature, JEI file, Pet Companions constraints, Ambient species and the no-install/no-main-merge boundary.
+- No mod installation, profile change, runtime test, Confirmed/Denied promotion, main merge or public release.

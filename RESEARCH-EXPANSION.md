@@ -184,8 +184,8 @@ The pet requirement needs a deliberate choice between lightweight animal care an
 - MOD-000062 Clutter: Bestiary 1.2.3, Fabric 26.4 Release file 10341614, MIT. Adds 20+ creatures across Overworld, Nether and End. Includes real-world animals but also magical/whimsical creatures, item/progression mechanics and some neutral/hostile species. Several are tameable. The 26.4 file has 43 downloads at check time. Required dependency: MOD-000067 Architectury API 23.2.3, file 10305251; optional Trinkets; Fabric API is in runtime_foundation. The public wiki does not document a complete per-species enable/disable matrix.
 
 ### Recommended test order
-1. Test Companion alone with vanilla pets and record its exact protection/recall behavior.
-2. Test Pet Companions separately only if a full pet UI/progression system is wanted; do not combine pet-management mods initially.
+1. Test Pet Companions alone as the primary progression system.
+2. Test Companion only if Pet Companions leaves a measured safety gap; it is conditional conflict-test only, not a default second pet system.
 3. Test Friends&Foes alone; inspect mob behavior, structures, server stability and spawn density.
 4. Compare Ambient Creatures with Clutter: Bestiary on separate fresh worlds; do not install both together initially.
 5. Test Friends&Foes with the selected wildlife mod only after each passes alone.
