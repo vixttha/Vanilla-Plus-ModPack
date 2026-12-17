@@ -36,7 +36,7 @@ Do not rehost third-party binaries in GitHub releases, repository folders, direc
 
 ## 2. Candidate permission register
 
-Each MOD- ID row is backed by the official project/file evidence in its canonical state/mods record. The three supplemental research candidates are linked in the source register below.
+Each MOD- ID row is backed by the official project/file evidence in its canonical state/mods record. RRV, Ecologics and Pet Status now have canonical Possible records; Zero Lib has a separate dependency-only record. Their exact source and license details are retained below.
 
 The following covers the 30 candidates in the interaction matrix. “CurseForge manifest route” means the project is hosted on CurseForge and should be referenced by manifest.json, not copied into overrides/mods. It is not blanket permission to mirror the JAR elsewhere.
 
@@ -69,9 +69,9 @@ The following covers the 30 candidates in the interaction matrix. “CurseForge 
 | Experience Skills (MOD-000008) | MIT; exact 26.4 file is Beta. | License is permissive; Beta maturity and progression balance remain gates. |
 | Player Profiles (MOD-000007) | All Rights Reserved; no explicit author modpack statement was found in the reviewed source. | Defer. Use only the CurseForge manifest route unless explicit permission or a qualifying Modrinth file is verified; do not mirror. |
 | Ambient Creatures (MOD-000063) | MIT; 26.4 artifact is Beta-named. | Permissive; retain notices. Beta/WIP status is a technical gate. |
-| Reliable Recipe Viewer / RRV | MIT; 26.4 Fabric Release 9.0.4, no required dependencies on its Relations page. | Permissive; retain notices. Traveler's Backpack lists it as an optional integration. |
-| Ecologics | Custom source license: common/Fabric/Forge resource directories are All Rights Reserved; other repository files are MIT. | Do not treat the entire JAR/assets as MIT. Use the CurseForge manifest route; do not extract/rehost assets or binaries. For Modrinth/off-platform use, verify the exact file and permission separately. |
-| Pet Status | All Rights Reserved; author explicitly permits personal play, multiplayer servers and free modpacks distributed through CurseForge or Modrinth; rehosting elsewhere requires prior written permission. | Suitable for a free CurseForge/Modrinth pack. Do not mirror. Zero Lib is a separate All Rights Reserved dependency and must be handled independently. |
+| Reliable Recipe Viewer / RRV (MOD-000070) | MIT; 26.4 Fabric Release 9.0.4, no required dependencies on its Relations page. | Permissive; retain notices. Traveler's Backpack lists it as an optional integration. |
+| Ecologics (MOD-000071) | Custom source license: common/Fabric/Forge resource directories are All Rights Reserved; other repository files are MIT. | Do not treat the entire JAR/assets as MIT. Use the CurseForge manifest route; do not extract/rehost assets or binaries. For Modrinth/off-platform use, verify the exact file and permission separately. |
+| Pet Status (MOD-000072) | All Rights Reserved; author explicitly permits personal play, multiplayer servers and free modpacks distributed through CurseForge or Modrinth; rehosting elsewhere requires prior written permission. | Suitable for a free CurseForge/Modrinth pack. Do not mirror. Zero Lib is a separate All Rights Reserved dependency and must be handled independently. |
 
 ## 3. Additional pet alternatives outside the 30-candidate interaction matrix
 
@@ -96,7 +96,7 @@ Only add a library when a selected mod requires it. Each library has its own ter
 | YetAnotherConfigLib / YACL (MOD-000054) | LGPLv3 | Required by Controlify; optional config relation for some content mods. |
 | Cloth Config API (MOD-000053) | LGPLv3 | Required by Falling Leaves; optional for some configuration interfaces. |
 | TCDCommons API (MOD-000059) | Custom License | Compiled binary inclusion only in CurseForge/Modrinth-hosted modpacks; no standalone or other-site hosting. |
-| Zero Lib | All Rights Reserved | Required by Pet Status. No separate author pack permission was located on its own project page; use only through an authorized platform route and do not rehost. |
+| Zero Lib (MOD-000073) | All Rights Reserved | Required by Pet Status. No separate author pack permission was located on its own project page; use only through an authorized platform route and do not rehost. |
 | GeckoLib (MOD-000069) | MIT | License is permissive, but the recorded 26.4 Fabric artifact is Alpha; it remains a technical blocker for Mochi Pets. |
 
 Optional integrations such as Trinkets and Mod Menu are not mandatory dependencies. Do not add them unless the selected feature actually needs them.

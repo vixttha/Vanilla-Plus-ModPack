@@ -230,7 +230,11 @@
       "MOD-000066",
       "MOD-000067",
       "MOD-000068",
-      "MOD-000069"
+      "MOD-000069",
+      "MOD-000070",
+      "MOD-000071",
+      "MOD-000072",
+      "MOD-000073"
     ],
     "categories": [
       "inventory management",
@@ -259,9 +263,13 @@
       "companion training and unlocks",
       "single-species companion progression",
       "realistic wildlife and fantasy mob balance",
-      "pet progression dependency closure"
+      "pet progression dependency closure",
+      "recipe and item discovery",
+      "biome-specific ecology and world generation",
+      "pet status tracking and location dashboard",
+      "Zero Lib dependency closure"
     ],
-    "notes": "All 54 research-scope records (MOD-000016–MOD-000069) remain Possible, including 42 mod projects and 12 dependency/library records. The owner selected full companion progression and a balanced mixture of realistic wildlife and Minecraft-style fantasy creatures; these are design directions, not individual mod selections. Pet Companions is the primary full-system test candidate. Companion is conditional conflict-test only. Clutter: Bestiary is the preferred first wildlife candidate; Ambient Creatures is the fallback. Mochi Pets remains blocked by GeckoLib 26.4 Alpha maturity and unresolved distribution permission. The seven-mod proposed core, three optional candidates and one investigation candidate remain unchanged. No installation, profile change or main merge authorized."
+    "notes": "All 58 research-scope records (MOD-000016–MOD-000073) remain Possible, including 45 mod projects and 13 dependency/library records. The owner-selected seven-mod core, three optional candidates and one investigation candidate remain unchanged. RRV is an advisory preferred recipe-viewer test candidate; JEI remains in the owner-listed optional set as an alternative. Ecologics is a deferred biome-content candidate; Pet Status is an optional tracking candidate with custom-entity integration unverified; Zero Lib is its separate required dependency. The owner-selected full companion-progression and balanced wildlife directions remain design directions, not individual mod selections. No installation, profile change, runtime test or main merge is authorized."
   },
   "owner_direction": {
     "pet_system": {

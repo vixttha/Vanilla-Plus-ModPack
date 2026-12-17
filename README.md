@@ -11,7 +11,7 @@
 - Multiplayer: public servers only where their rules and technical requirements permit the selected mods.
 - Seven mods are selected for a **proposed core**; they remain Possible until separately promoted to Confirmed.
 - Better X-Ray and Experience Skills remain optional owner-approved ideas; Player Profiles remains an investigation candidate. Other researched candidates remain advisory only.
-- Research catalog contains 69 canonical records (56 mod projects and 13 dependency/library records) and 24 feature records, covering inventory, backpacks, building, farming, animals, exploration, world improvements, sound, animations, accessibility and controller input.
+- Research catalog contains 73 canonical records (59 mod projects and 14 dependency/library records) and 24 feature records, covering inventory, backpacks, building, farming, animals, exploration, world improvements, sound, animations, accessibility and controller input.
 
 ## Decision lists
 
@@ -58,4 +58,9 @@ External catalogs may be consulted by an agent for a specific task, but this bra
 - [Operating workflow](WORKFLOW.md)
 - [Current handoff](HANDOFF.md)
 
-**Status:** v0.0.1 foundation and research catalog updated with the owner-selected Fabric 26.4 proposal, 69 canonical records and 24 feature records. No mods have been installed, the combined pack has not been tested, and `main` is unchanged.
+**Status:** v0.0.1 foundation and research catalog updated with the owner-selected Fabric 26.4 proposal, 73 canonical records (59 mod projects and 14 dependencies) and 24 feature records. No mods have been installed, the combined pack has not been tested, and `main` is unchanged.
+
+## Complete reference documents
+
+- [Complete mod inventory](MOD-INVENTORY.md) — all 59 gameplay/content mods and 14 dependency/library records, with purpose and 26.4 file status.
+- [Provenistem and A.R.C.H reconciliation](ECOSYSTEM-RECONCILIATION.md) — verified product pins, installed consumer-version gap and authority boundaries.

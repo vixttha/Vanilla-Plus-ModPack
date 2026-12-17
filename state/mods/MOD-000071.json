@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "id": "MOD-000071",
+  "name": "Ecologics",
+  "aliases": [],
+  "author": "SameDifferent",
+  "project_url": "https://www.curseforge.com/minecraft/mc-mods/ecologics",
+  "curseforge_project_id": 570463,
+  "categories": [
+    "CAT-023",
+    "CAT-024",
+    "CAT-026",
+    "CAT-013"
+  ],
+  "desired_features": [
+    "FEAT-019",
+    "FEAT-023"
+  ],
+  "purpose": "Adds vanilla-styled biome updates with wildlife, plants, trees, food, blocks and small structures without replacing the overall terrain generator.",
+  "benefits": [
+    "Exact Fabric 26.4 Release 2.8.1 is available as CurseForge file 10294295.",
+    "Adds biome-specific content including Coconut Crabs, penguins, squirrel variants, trees, plants, food and desert ruins.",
+    "The official Relations page lists zero required dependencies.",
+    "Offers a distinct biome-content approach if the pack later wants more than creature-only additions."
+  ],
+  "risks": [
+    "Penguins overlap thematically with Clutter and Ambient Creatures; Coconut Crabs overlap coastal crab content from Friends&Foes. No shared entity registry IDs or hard technical conflict have been established.",
+    "Adds biome features and structures; evaluate new-chunk generation, structure density and interaction with Repurposed Structures and other biome/worldgen mods.",
+    "The 26.4 file's Walrus is explicitly experimental and is not available through normal survival or standard Creative gameplay; do not count it as a finished survival creature.",
+    "The file documents a dispenser bucket-placement override for maple spiles that may conflict with datapacks or mods using the same empty_bucket behavior.",
+    "The source license is split: resource directories are All Rights Reserved while other repository files are MIT. Do not treat the full binary/assets as MIT or assume unrestricted redistribution."
+  ],
+  "vanilla_plus_fit": "medium_conditional_biome_content_fit",
+  "decision": "possible",
+  "priority": "medium",
+  "inclusion_type": "candidate",
+  "compatibility": {
+    "minecraft_target": "26.4",
+    "current_status": "verified_release_file",
+    "selected_loader": "Fabric",
+    "verified_file": {
+      "minecraft_version": "26.4",
+      "loader": "Fabric",
+      "version": "2.8.1",
+      "file_name": "Ecologics-NeoFab-26.4-2.8.1.jar",
+      "file_id": "10294295",
+      "release_maturity": "release",
+      "uploaded": "2026-12-14",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/ecologics/files/10294295",
+      "checked_on": "2026-12-17"
+    },
+    "notes": "Exact Minecraft 26.4 Fabric Release 2.8.1, file 10294295. Official Relations page lists zero dependencies. On Fabric 26.4+, biome modifications are data-driven. The file notes a datapack interaction risk around empty_bucket dispenser behavior and describes Walrus as experimental."
+  },
+  "environment": "client & server",
+  "multiplayer": "Client and server content mod. The server must use the matching file for its added mobs, blocks and biome/world-generation content. New structures and biome features generally affect newly generated chunks; existing terrain is not retroactively regenerated.",
+  "dependencies": [],
+  "conflicts": [],
+  "overlaps": [
+    "MOD-000030",
+    "MOD-000060",
+    "MOD-000062",
+    "MOD-000063"
+  ],
+  "alternatives": [],
+  "configuration": {
+    "status": "not_selected",
+    "notes": "No configuration approved. Evaluate biome distribution, wildlife spawns, structure spacing and the experimental Walrus status before considering any selection. Do not assume a configuration switch exists for every feature."
+  },
+  "performance": {
+    "status": "not_measured"
+  },
+  "world_safety": {
+    "status": "not_tested"
+  },
+  "licensing": {
+    "status": "source_license_recorded_distribution_review_required",
+    "source": "CurseForge project page and official source license",
+    "project_license": "Custom license: common/Fabric/Forge resource directories are All Rights Reserved; other repository files are MIT.",
+    "checked_on": "2026-12-17",
+    "distribution_note": "Do not treat the entire JAR or resource assets as MIT. No blanket binary/resource redistribution permission is established. Review the exact CurseForge manifest route and obtain/verify permission before Modrinth or off-platform distribution; never mirror assets or JARs."
+  },
+  "installation": {
+    "status": "not_installed"
+  },
+  "testing": {
+    "status": "not_tested",
+    "combined_runtime": false,
+    "public_multiplayer": false
+  },
+  "evidence": [
+    {
+      "type": "official_project_page",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/ecologics",
+      "checked_on": "2026-12-17",
+      "claim": "Official project identity, vanilla biome-update scope, categories, custom license and Client & Server environment."
+    },
+    {
+      "type": "official_file_page",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/ecologics/files/10294295",
+      "checked_on": "2026-12-17",
+      "claim": "Exact Fabric 26.4 Release 2.8.1, file 10294295; includes experimental Walrus and documented dispenser/datapack interaction."
+    },
+    {
+      "type": "official_dependency_page",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/ecologics/relations/dependencies",
+      "checked_on": "2026-12-17",
+      "claim": "Official Relations page lists zero required dependencies."
+    },
+    {
+      "type": "official_source_license",
+      "url": "https://github.com/samedifferent/Ecologics/blob/1.19-crossplatform/LICENSE",
+      "checked_on": "2026-12-17",
+      "claim": "Resource directories are All Rights Reserved; other repository files are MIT."
+    }
+  ],
+  "research_status": "current",
+  "last_updated": "2026-12-17",
+  "owner_selection": "research_candidate",
+  "proposed_role": "deferred_biome_content_candidate"
+}

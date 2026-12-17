@@ -9,7 +9,8 @@
     "CAT-031"
   ],
   "candidate_mods": [
-    "MOD-000011"
+    "MOD-000011",
+    "MOD-000070"
   ],
   "acceptance": [
     "Verify an exact Minecraft 26.4 Fabric file, maturity, dependencies, license and client/server placement.",
@@ -17,11 +18,14 @@
     "Check recipe and usage search for BetterDeco, Traveler's Backpack, Pet Companions, Friends&Foes and selected wildlife content.",
     "Keep cheat mode and unintended recipe actions disabled for survival use.",
     "Compare the convenience of recipe lookup against the current vanilla recipe book and assess UI, keybind and performance impact.",
-    "Keep JEI optional while its exact 26.4 Fabric file is Beta; do not add it to the seven-mod proposed core."
+    "Keep JEI optional while its exact 26.4 Fabric file is Beta; do not add it to the seven-mod proposed core.",
+    "RRV is the preferred advisory first-test candidate because its 26.4 Fabric file is Release and its Relations page lists no required dependencies; JEI remains an alternative because Jade's Show Recipes/Show Uses shortcuts require JEI.",
+    "Use one recipe viewer only. RRV is not an owner-approved replacement for the existing optional JEI candidate."
   ],
   "open_questions": [
     "Does the final selected mod set create enough recipe/item discovery complexity to justify JEI?",
     "Is the 26.4 Beta file acceptable for a disposable test profile, or should a Release be required?",
-    "Does JEI's client UI and server-side recipe synchronization behave correctly with the final stack?"
+    "Does JEI's client UI and server-side recipe synchronization behave correctly with the final stack?",
+    "Does RRV cover the selected mods' recipes and Traveler's Backpack integration sufficiently, or are Jade's JEI-specific shortcuts essential?"
   ]
 }

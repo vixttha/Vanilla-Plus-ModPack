@@ -1,0 +1,115 @@
+{
+  "schema_version": 1,
+  "id": "MOD-000072",
+  "name": "Pet Status",
+  "aliases": [
+    "Pet Status | Remote Pet Tracker"
+  ],
+  "author": "ZeroTeam",
+  "project_url": "https://www.curseforge.com/minecraft/mc-mods/pet-status",
+  "curseforge_project_id": 1682598,
+  "categories": [
+    "CAT-031",
+    "CAT-037",
+    "CAT-033"
+  ],
+  "desired_features": [
+    "FEAT-018"
+  ],
+  "purpose": "Adds a private remote dashboard for tracking pet health, sitting state, location and distance, including last-known location without force-loading distant chunks.",
+  "benefits": [
+    "Exact Fabric 26.4 Release 1.0.2 is available as CurseForge file 10258634.",
+    "Tracks pet health, sitting state, location and distance from a private dashboard.",
+    "Designed to retain last-known information without force-loading unloaded chunks.",
+    "The author explicitly permits free modpacks distributed through CurseForge or Modrinth under the project's terms.",
+    "Official description explicitly supports vanilla tamed animals, tamed horses, donkeys, mules and compatible modded pets; each player's list is private."
+  ],
+  "risks": [
+    "This is a tracking/dashboard layer, not a companion progression system; it does not replace Pet Companions.",
+    "Recognition of Pet Companions summoned entities and arbitrary Clutter tameables is not documented and must not be promised.",
+    "The exact 26.4 Fabric file had low adoption at the time checked; downloads are not proof of stability.",
+    "The official dependency page lists Architectury API and Zero Lib as required. Fabric API remains part of the separate runtime foundation.",
+    "Zero Lib has its own All Rights Reserved license and separate permission status; Pet Status's permission does not automatically grant rights for its dependency."
+  ],
+  "vanilla_plus_fit": "medium_optional_pet_tracking_fit",
+  "decision": "possible",
+  "priority": "medium",
+  "inclusion_type": "candidate",
+  "compatibility": {
+    "minecraft_target": "26.4",
+    "current_status": "verified_release_file",
+    "selected_loader": "Fabric",
+    "verified_file": {
+      "minecraft_version": "26.4",
+      "loader": "Fabric",
+      "version": "1.0.2",
+      "file_name": "pet-status-26.4-fabric-1.0.2.jar",
+      "file_id": "10258634",
+      "release_maturity": "release",
+      "uploaded": "2026-12-12",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/pet-status/files/10258634",
+      "checked_on": "2026-12-17"
+    },
+    "notes": "Exact Fabric 26.4 Release 1.0.2, file 10258634. Official Relations lists Architectury API and Zero Lib as required dependencies; the file release notes specifically require Zero Lib 1.0.6 or newer. Project metadata lists Client & Server."
+  },
+  "environment": "client & server",
+  "multiplayer": "Client and server. Intended to expose player-private pet tracking data. Verify ownership privacy, server persistence, logout/login, dimension changes and dedicated-server behavior. It does not force-load distant chunks.",
+  "dependencies": [
+    "MOD-000067",
+    "MOD-000073"
+  ],
+  "conflicts": [],
+  "overlaps": [
+    "MOD-000065"
+  ],
+  "alternatives": [],
+  "configuration": {
+    "status": "not_selected",
+    "notes": "No configuration approved. Treat the dashboard as optional tracking only; do not assume it recognizes Pet Companions summons or modded tameables."
+  },
+  "performance": {
+    "status": "not_measured"
+  },
+  "world_safety": {
+    "status": "not_tested"
+  },
+  "licensing": {
+    "status": "source_license_recorded_distribution_review_required",
+    "source": "CurseForge project page and author modpack statement",
+    "project_license": "All Rights Reserved; author explicitly permits free modpacks through CurseForge or Modrinth under the project terms.",
+    "checked_on": "2026-12-17",
+    "distribution_note": "Use only through the permitted free CurseForge/Modrinth modpack route. Do not rehost the JAR. Zero Lib's separate All Rights Reserved terms must be cleared independently."
+  },
+  "installation": {
+    "status": "not_installed"
+  },
+  "testing": {
+    "status": "not_tested",
+    "combined_runtime": false,
+    "public_multiplayer": false
+  },
+  "evidence": [
+    {
+      "type": "official_project_page",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/pet-status",
+      "checked_on": "2026-12-17",
+      "claim": "Official project description, author, All Rights Reserved license, Client & Server environment and free modpack permission statement."
+    },
+    {
+      "type": "official_file_page",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/pet-status/files/10258634",
+      "checked_on": "2026-12-17",
+      "claim": "Exact Fabric 26.4 Release 1.0.2, file 10258634; release notes require Zero Lib 1.0.6 or newer."
+    },
+    {
+      "type": "official_dependency_page",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/pet-status/relations/dependencies",
+      "checked_on": "2026-12-17",
+      "claim": "Architectury API and Zero Lib are required dependencies."
+    }
+  ],
+  "research_status": "current",
+  "last_updated": "2026-12-17",
+  "owner_selection": "research_candidate",
+  "proposed_role": "optional_pet_tracking_candidate"
+}

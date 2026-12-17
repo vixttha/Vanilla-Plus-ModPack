@@ -84,6 +84,14 @@ Canonical records are in `state/mods/`. This view is regenerated from those reco
 - **MOD-000069 — GeckoLib** — Possible / dependency-only; Fabric 26.4 Alpha 5.6-alpha-1, CurseForge file 10186760; no stable 26.4 Fabric file found. [Official project page](https://www.curseforge.com/minecraft/mc-mods/geckolib)
 
 
+## Canonicalized supplemental candidates — 2026-12-17
+
+- **MOD-000070 — Reliable Recipe Viewer (RRV)** — Preferred advisory recipe-viewer test candidate; Fabric 26.4 Release 9.0.4, file 10220937; MIT; zero required dependencies. JEI remains the owner-listed optional alternative. [Official file](https://www.curseforge.com/minecraft/mc-mods/rrv/files/10220937)
+- **MOD-000071 — Ecologics** — Deferred biome-content candidate; Fabric 26.4 Release 2.8.1, file 10294295; no required dependencies. Custom license separates All Rights Reserved resource directories from MIT source files. [Official file](https://www.curseforge.com/minecraft/mc-mods/ecologics/files/10294295)
+- **MOD-000072 — Pet Status** — Optional pet-tracking dashboard candidate; Fabric 26.4 Release 1.0.2, file 10258634; requires MOD-000067 Architectury API and MOD-000073 Zero Lib. Pet Companions summon recognition is unverified. [Official file](https://www.curseforge.com/minecraft/mc-mods/pet-status/files/10258634)
+- **MOD-000073 — Zero Lib** — Dependency-only library for Pet Status; Fabric 26.4 Release 1.0.6, file 10207247; All Rights Reserved and separate distribution permission remains unresolved. [Official file](https://www.curseforge.com/minecraft/mc-mods/zero-lib/files/10207247)
+
+
 ## Reconciled research notes — 2026-12-16
 
 - MOD-000011 JEI: exact Fabric 26.4 Beta 32.5.0.10, file 10326706; optional recipe viewer, not core. Combined registered recipe count is unmeasured.

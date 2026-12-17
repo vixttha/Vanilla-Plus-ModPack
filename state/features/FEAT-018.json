@@ -17,7 +17,8 @@
     "MOD-000064",
     "MOD-000065",
     "MOD-000066",
-    "MOD-000068"
+    "MOD-000068",
+    "MOD-000072"
   ],
   "acceptance": [
     "Full companion progression is intended, not merely pet-safety quality of life.",
@@ -27,7 +28,8 @@
     "No passive infinite resource generation, effortless whole-vein/tree gathering, unrestricted flight or permanent high-power combat advantage without deliberate balance review.",
     "Pet Companions documents a vanilla-mob roster; custom modded species remain separate unless an explicit integration is verified.",
     "Select at most one primary progression system. Companion is conditional safety/conflict-test only, not a second default pet system.",
-    "Verify exact 26.4 files, dependency maturity, Java/runtime, client/server authority, persistence, death/recovery, multiplayer, performance and distribution permission."
+    "Verify exact 26.4 files, dependency maturity, Java/runtime, client/server authority, persistence, death/recovery, multiplayer, performance and distribution permission.",
+    "Pet Status is an optional tracking/dashboard candidate only; do not assume it recognizes Pet Companions summons or arbitrary modded tameables."
   ],
   "open_questions": [
     "Is Pet Companions' progression limited to its vanilla-mob roster acceptable, with modded wildlife using native tame/breed behavior separately?",
@@ -35,6 +37,7 @@
     "Which companion bonuses are acceptable, and which would trivialize mining, combat, travel, gathering or trading?",
     "Should guild mode be required for the intended survival experience, and what sanctuary/entity cap should be tested?",
     "Can Companion recognize Pet Companions entities, or does it only improve ordinary tamed pets/leashed mobs?",
-    "Should any modded wildlife species receive progression support in a later, separately researched integration?"
+    "Should any modded wildlife species receive progression support in a later, separately researched integration?",
+    "Does Pet Status recognize Pet Companions summoned entities, and does its private dashboard add enough value beyond the companion system's own interface?"
   ]
 }

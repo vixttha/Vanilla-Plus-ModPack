@@ -48,3 +48,11 @@
 - Replaced the prior broad plan with five staged rounds: core+QoL baseline, pet isolation, individual wildlife, ecosystem pairing and full integration preview.
 - Expanded catalog tests for the new feature, JEI file, Pet Companions constraints, Ambient species and the no-install/no-main-merge boundary.
 - No mod installation, profile change, runtime test, Confirmed/Denied promotion, main merge or public release.
+
+## 2026-12-17 — Complete inventory and peer-product reconciliation
+
+- Added a complete explanatory inventory for all 73 canonical records (59 gameplay/content mod projects and 14 dependencies/libraries).
+- Canonicalized RRV, Ecologics, Pet Status and Zero Lib as Possible records; preserved the existing seven-mod core, optional candidates, investigation candidate and all owner decision states.
+- Reconciled feature relationships, dependency closure, compatibility evidence and distribution licensing notes; added inventory coverage validation.
+- Documented Provenistem .32 reference-only status and the A.R.C.H .1.7 consumer installation versus the current frozen .1.8 product baseline. No peer product was installed, upgraded or modified.
+- Documentation/catalog only: no mod installation, profile change, Minecraft runtime testing, main merge or release.

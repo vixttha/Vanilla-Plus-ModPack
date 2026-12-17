@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "id": "MOD-000073",
+  "name": "Zero Lib",
+  "aliases": [],
+  "author": "ZeroTeam",
+  "project_url": "https://www.curseforge.com/minecraft/mc-mods/zero-lib",
+  "curseforge_project_id": 1639878,
+  "categories": [
+    "CAT-004"
+  ],
+  "desired_features": [],
+  "purpose": "Shared cross-loader runtime library required by ZeroTeam mods, including Pet Status; it adds no standalone gameplay feature.",
+  "benefits": [
+    "Exact Fabric 26.4 Release 1.0.6 is available as CurseForge file 10207247.",
+    "Closes the documented Zero Lib 1.0.6+ dependency requirement for Pet Status."
+  ],
+  "risks": [
+    "No standalone gameplay value; include only if Pet Status or another selected mod requires it.",
+    "The project is All Rights Reserved. No separate author modpack permission was established in this review.",
+    "Pet Status's own modpack permission does not automatically extend to this separate library."
+  ],
+  "vanilla_plus_fit": "dependency_only",
+  "decision": "possible",
+  "priority": "dependency",
+  "inclusion_type": "dependency",
+  "compatibility": {
+    "minecraft_target": "26.4",
+    "current_status": "verified_release_file",
+    "selected_loader": "Fabric",
+    "verified_file": {
+      "minecraft_version": "26.4",
+      "loader": "Fabric",
+      "version": "1.0.6",
+      "file_name": "zero-lib-26.4-fabric-1.0.6.jar",
+      "file_id": "10207247",
+      "release_maturity": "release",
+      "uploaded": "2026-12-11",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/zero-lib/files/10207247",
+      "checked_on": "2026-12-17"
+    },
+    "notes": "Exact Fabric 26.4 Release 1.0.6, file 10207247. Required by Pet Status 1.0.2. The official project page lists Client & Server."
+  },
+  "environment": "client & server",
+  "multiplayer": "Install on the sides required by Pet Status. It is a dependency library and has no standalone gameplay behavior.",
+  "dependencies": [],
+  "conflicts": [],
+  "overlaps": [],
+  "alternatives": [],
+  "configuration": {
+    "status": "not_selected",
+    "notes": "Dependency research only. No configuration or installation approved."
+  },
+  "performance": {
+    "status": "not_measured"
+  },
+  "world_safety": {
+    "status": "not_tested"
+  },
+  "licensing": {
+    "status": "source_license_recorded_distribution_review_required",
+    "source": "CurseForge project page and license",
+    "project_license": "All Rights Reserved",
+    "checked_on": "2026-12-17",
+    "distribution_note": "Separate permission must be confirmed before including this library in a distributed pack. Do not rehost the JAR."
+  },
+  "installation": {
+    "status": "not_installed"
+  },
+  "testing": {
+    "status": "not_tested",
+    "combined_runtime": false,
+    "public_multiplayer": false
+  },
+  "evidence": [
+    {
+      "type": "official_project_page",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/zero-lib",
+      "checked_on": "2026-12-17",
+      "claim": "Official project identity, shared runtime-library purpose, All Rights Reserved license and Client & Server environment."
+    },
+    {
+      "type": "official_file_page",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/zero-lib/files/10207247",
+      "checked_on": "2026-12-17",
+      "claim": "Exact Fabric 26.4 Release 1.0.6, file 10207247."
+    }
+  ],
+  "research_status": "current",
+  "last_updated": "2026-12-17",
+  "owner_selection": "dependency_candidate",
+  "proposed_role": "dependency_only"
+}

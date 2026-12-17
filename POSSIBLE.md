@@ -1,6 +1,8 @@
 # Possible Mods
+> **Catalog reconciliation — 2026-12-17:** 73 canonical Possible records (59 mod projects and 14 dependencies/libraries). No mod is Confirmed or installed.
 
-All 69 catalog records remain in the Possible decision state (56 mod projects and 13 dependency/library records). New research roles are tracked separately and do not change the proposed core. Seven are selected for the proposed core, three are optional candidates and one is under investigation. Proposed selection is not Confirmed, installed or combined-tested.
+
+All 73 catalog records remain in the Possible decision state (59 mod projects and 14 dependency/library records). New research roles are tracked separately and do not change the proposed core. Seven are selected for the proposed core, three are optional candidates and one is under investigation. Proposed selection is not Confirmed, installed or combined-tested.
 
 - **MOD-000001 — Xaero's Minimap** — Proposed core; Fabric 26.4 Release 26.6.4. [Official project page](https://www.curseforge.com/minecraft/mc-mods/xaeros-minimap)
 - **MOD-000002 — Xaero's World Map** — Proposed core; Fabric 26.4 Release 1.47.5. [Official project page](https://www.curseforge.com/minecraft/mc-mods/xaeros-world-map)
@@ -82,3 +84,10 @@ All 69 catalog records remain in the Possible decision state (56 mod projects an
 
 - **MOD-000068 — Mochi Pets** — Possible / blocked single-species companion progression; Fabric 26.4 Release 0.34.2+26.4, Modrinth version ID `6dqcgr9r`; requires MOD-000069 GeckoLib 5.6-alpha-1 (Fabric 26.4 Alpha). All Rights Reserved; distribution permission unresolved. [Official project page](https://modrinth.com/mod/adorable-mochi-pets)
 - **MOD-000069 — GeckoLib** — Possible / dependency-only; Fabric 26.4 Alpha 5.6-alpha-1, CurseForge file 10186760; no stable 26.4 Fabric file found. [Official project page](https://www.curseforge.com/minecraft/mc-mods/geckolib)
+
+## Additional canonical research records — 2026-12-17
+
+- **MOD-000070 — Reliable Recipe Viewer (RRV):** preferred advisory recipe-viewer test candidate; Fabric 26.4 Release 9.0.4, file 10220937. Not an owner-approved selection; JEI remains the owner-listed optional alternative.
+- **MOD-000071 — Ecologics:** deferred biome-content candidate; Fabric 26.4 Release 2.8.1, file 10294295. Its custom resource/code license split requires separate distribution review.
+- **MOD-000072 — Pet Status:** optional pet-tracking dashboard candidate; Fabric 26.4 Release 1.0.2, file 10258634. Requires Architectury API and Zero Lib; custom companion integration is unverified.
+- **MOD-000073 — Zero Lib:** dependency-only library for Pet Status; Fabric 26.4 Release 1.0.6, file 10207247. All Rights Reserved; separate distribution permission is unresolved.

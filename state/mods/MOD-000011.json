@@ -23,7 +23,8 @@
     "The exact Fabric 26.4 file is Beta, not Release; do not treat it as a stable dependency or default-core selection.",
     "The combined pack's registered recipe count has not been measured; do not invent a count or claim that a numeric threshold has been met.",
     "JEI provides discovery UI, not recipes or gameplay content. Keep it optional and evaluate actual usefulness in the assembled candidate profile.",
-    "Verify the exact client/server placement and recipe synchronization behavior with the final candidate stack."
+    "Verify the exact client/server placement and recipe synchronization behavior with the final candidate stack.",
+    "RRV is the preferred advisory first-test alternative with a 26.4 Fabric Release; choose one viewer only and do not treat RRV as an owner-approved replacement."
   ],
   "vanilla_plus_fit": "high_optional_qol_fit",
   "decision": "possible",
@@ -50,8 +51,12 @@
   "multiplayer": "Recipe browsing is a client UI. The project lists Client & Server; verify recipe sync and server placement in the exact chosen mod stack. JEI does not add recipes or change gameplay.",
   "dependencies": [],
   "conflicts": [],
-  "overlaps": [],
-  "alternatives": [],
+  "overlaps": [
+    "MOD-000070"
+  ],
+  "alternatives": [
+    "MOD-000070"
+  ],
   "configuration": {
     "status": "not_selected",
     "notes": "No configuration approved. Keep cheat mode/recipe actions disabled for normal survival testing; verify keybind and search behavior."

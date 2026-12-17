@@ -4,13 +4,13 @@
 - Canonical branch: `mod-list-discussion`.
 - BNAI blueprint: BP-02, Layers 1–3.
 - Provenistem v0.0.2.32 is an optional reference only; no mandatory dependency.
-- Canonical catalog records: 69 (56 mod projects + 13 dependency/library records); all remain Possible until individually confirmed or denied.
+- Canonical catalog records: 73 (59 mod projects + 14 dependency/library records); all remain Possible until individually confirmed or denied.
 - Canonical feature records: 24.
 - Categories: 37.
 - Existing proposed core: 7 mods, unchanged.
 - Existing optional ideas: Better X-ray and Experience Skills. RRV is the preferred first recipe-viewer test; JEI is the Beta alternative because Jade's recipe/usage shortcuts require JEI. Player Profiles remains an investigation candidate.
 - Existing investigation candidate: Player Profiles, unchanged.
-- Research-scope records: 54 (MOD-000016–MOD-000069), including 42 mod projects and 12 dependency/library records.
+- Research-scope records: 58 (MOD-000016–MOD-000073), including 45 mod projects and 13 dependency/library records.
 - Owner-approved pet direction: full companion progression; RPG depth allowed but must not trivialize survival, exploration, combat, gathering, travel or economy.
 - Owner-approved mob direction: balanced realistic wildlife and Minecraft-style/fantasy creatures.
 - Research topics: inventory, backpacks, building, farming, animals, exploration/world generation, sound, animations, accessibility and controller input.
@@ -71,3 +71,12 @@
 - Canonical selection status unchanged. No mods installed, no profile changes, no runtime tests/worlds, no Confirmed/Denied promotions, no main merge or public release.
 
 - Updated HANDOFF with the six-area design recommendation and candidate-by-candidate distribution review; no canonical mod decision changed.
+
+## 2026-12-17 — Complete inventory and peer-product reconciliation
+
+- Added [MOD-INVENTORY.md](MOD-INVENTORY.md), covering all 73 canonical records: 59 gameplay/content mod projects and 14 dependency/library records. Every record remains Possible; the seven-mod proposed core, three owner-listed optional candidates and one investigation candidate are unchanged.
+- Added canonical Possible records for RRV, Ecologics, Pet Status and Zero Lib. The three supplemental candidates are now represented in the catalog; Zero Lib closes Pet Status's dependency record. Updated feature relationships, dependency edges, inventory and catalog views, interaction matrix and distribution review.
+- RRV is the preferred advisory recipe-viewer test candidate, not an owner-approved selection or replacement for JEI. Ecologics remains deferred. Pet Status remains an optional tracking dashboard with Pet Companions summon recognition unverified. Zero Lib's separate All Rights Reserved license remains a distribution gate.
+- Added [ECOSYSTEM-RECONCILIATION.md](ECOSYSTEM-RECONCILIATION.md). Provenistem .32 is reference-only; no Provenistem branch is installed. A.R.C.H is installed in this repository on the dedicated consumer branch at .1.7, while the current owner-frozen A.R.C.H baseline is .1.8. The upgrade gap is documented but not changed; the adapter requires separate authorization for an observation refresh or branch update.
+- BNAI BP-02 Layers 1–3 remain unchanged. No mandatory Provenistem/A.R.C.H dependency or cross-branch writer was added.
+- Documentation/catalog work only. No mod installation, CurseForge profile change, Minecraft runtime test, test world, confirmation/denial promotion, main merge, product-repository write or public release.

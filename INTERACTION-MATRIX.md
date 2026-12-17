@@ -148,7 +148,7 @@ Known required libraries for the current matrix are below. Fabric API is the com
 | Architectury API | 23.2.3, file 10305251 | Clutter: Bestiary and Pet Status | LGPLv3. |
 | YetAnotherConfigLib (YACL) | 3.9.12, file 10154149 | Controlify; optional configuration support for Friends&Foes and Variants&Ventures | LGPLv3. |
 | Cloth Config API | 26.4.173, file 10271452 | Falling Leaves; optional Companion configuration UI | LGPLv3. |
-| Zero Lib | 1.0.6, file 10207247 | Pet Status | All Rights Reserved. Verify its own distribution permission; do not assume Pet Status permission automatically covers this separate library. |
+| Zero Lib (MOD-000073) | 1.0.6, file 10207247 | Pet Status (MOD-000072) | All Rights Reserved. Verify its own distribution permission; do not assume Pet Status permission automatically covers this separate library. |
 
 Additional optional relations if those integrations are wanted: Trinkets for Traveler's Backpack/Clutter; Mod Menu for Friends&Foes; Kiwi and Cloth Config for Companion. These are not all mandatory for the core feature set and should not be added automatically.
 
@@ -198,13 +198,17 @@ See [DISTRIBUTION-REVIEW.md](DISTRIBUTION-REVIEW.md) for the complete candidate-
 ### Corrections surfaced by this matrix
 
 - **Companion environment:** official CurseForge metadata lists client/server, while the Modrinth project metadata has described it as server-side/singleplayer. Do not hard-code a single placement from generic metadata; verify the exact 26.4 file's instructions and test client/server behavior.
-- **Pet Status is a real 26.4 Fabric candidate:** exact Release 1.0.2, file 10258634. It requires Zero Lib 1.0.6+, Architectury API, and Fabric API; Zero Lib Fabric file is 10207247.
-- **RRV is a real 26.4 Fabric Release:** 9.0.4, file 10220937, MIT, no required dependencies on its Relations page. Traveler's Backpack lists RRV as an optional integration. Jade's recipe/usage shortcuts explicitly require JEI; RRV compatibility with those shortcuts is not documented.
-- **Ecologics is a real 26.4 Fabric Release:** 2.8.1, file 10294295, no dependencies on its Relations page. Its custom resource/code license split needs explicit distribution review.
+- **Pet Status (MOD-000072) is a real 26.4 Fabric candidate:** exact Release 1.0.2, file 10258634. It requires Architectury API (MOD-000067) and Zero Lib (MOD-000073); Fabric API remains the separate runtime foundation. The 26.4 file release notes require Zero Lib 1.0.6+; its Pet Companions summon recognition remains unverified.
+- **RRV (MOD-000070) is a real 26.4 Fabric Release:** 9.0.4, file 10220937, MIT, no required dependencies on its Relations page. It is now a canonical Possible record and remains an advisory first-test candidate, not an owner-approved selection. Traveler's Backpack lists RRV as an optional integration. Jade's recipe/usage shortcuts explicitly require JEI; RRV compatibility with those shortcuts is not documented.
+- **Ecologics (MOD-000071) is a real 26.4 Fabric Release:** 2.8.1, file 10294295, no dependencies on its Relations page. It is now a canonical Possible record; the custom resource/code license split remains a distribution gate. Its custom resource/code license split needs explicit distribution review.
 - **Clutter's species list includes Emperor Penguins.** Ecologics adds Penguins and Ambient Creatures also adds Penguins; this is a real thematic/spawn overlap, even though the entities are not proven to share registry IDs.
 - **Friends&Foes adds a Crab in beaches/mangrove swamps; Ecologics adds Coconut Crabs on beaches.** Treat this as coastal ecological overlap, not a proven technical entity-ID conflict.
 - **Repurposed Structures + Friends&Foes compatibility:** an official integration add-on exists, but the latest verified version found is 26.2, not 26.4.
 - **JEI vs RRV:** both are recipe viewers. RRV has a 26.4 Release; JEI's exact 26.4 Fabric file is Beta. This is a maturity difference, not a final selection.
+
+### Canonical record reconciliation — 2026-12-17
+
+The three previously supplemental candidates now have permanent Possible records: RRV, Ecologics and Pet Status. Zero Lib has its own dependency-only record. The full explanatory list is in [MOD-INVENTORY.md](MOD-INVENTORY.md). No selection or installation status changed.
 
 ### Official source register
 

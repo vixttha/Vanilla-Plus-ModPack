@@ -111,7 +111,7 @@ class CatalogTests(unittest.TestCase):
         selection = read_json(STATE / "pack-selection.json")
         self.assertEqual(selection["owner_direction"]["pet_system"]["choice"], "full_companion_progression")
         self.assertEqual(selection["owner_direction"]["additional_mobs"]["choice"], "balanced_mixture_of_realistic_wildlife_and_minecraft_style_fantasy_creatures")
-        research_ids = {f"MOD-{i:06d}" for i in range(16, 70)}
+        research_ids = {f"MOD-{i:06d}" for i in range(16, 74)}
         self.assertEqual(set(selection["research_scope"]["candidate_ids"]), research_ids)
         core = {x["mod_id"] for x in selection["proposed_core_mods"]}
         self.assertTrue(research_ids.isdisjoint(core))
@@ -120,7 +120,7 @@ class CatalogTests(unittest.TestCase):
                 self.assertEqual(mod["decision"], "possible")
                 self.assertIn(mod["research_status"], {"current", "blocked"})
                 self.assertEqual(mod["installation"]["status"], "not_installed")
-        self.assertEqual(len(self.mods), 69)
+        self.assertEqual(len(self.mods), 73)
         self.assertEqual(len(self.features), 24)
         self.assertEqual(next(m for m in self.mods if m["id"] == "MOD-000026")["dependencies"], ["MOD-000042"])
         self.assertEqual(next(m for m in self.mods if m["id"] == "MOD-000019")["dependencies"], ["MOD-000044"])
@@ -177,6 +177,33 @@ class CatalogTests(unittest.TestCase):
         self.assertIn("Grandmaster", plan)
         self.assertIn("guild mode ON", plan)
         self.assertIn("guild mode OFF", plan)
+
+    def test_complete_inventory_covers_every_canonical_record_once(self):
+        inventory = (ROOT / "MOD-INVENTORY.md").read_text(encoding="utf-8")
+        inventory_ids = re.findall(r"MOD-\d{6}", inventory)
+        catalog_ids = {mod["id"] for mod in self.mods}
+        self.assertEqual(len(inventory_ids), len(self.mods))
+        self.assertEqual(set(inventory_ids), catalog_ids)
+
+    def test_new_research_records_preserve_owner_selection_boundary(self):
+        by_id = {mod["id"]: mod for mod in self.mods}
+        self.assertEqual(by_id["MOD-000070"]["owner_selection"], "research_candidate")
+        self.assertEqual(by_id["MOD-000071"]["owner_selection"], "research_candidate")
+        self.assertEqual(by_id["MOD-000072"]["owner_selection"], "research_candidate")
+        self.assertEqual(by_id["MOD-000073"]["inclusion_type"], "dependency")
+        self.assertEqual(by_id["MOD-000072"]["dependencies"], ["MOD-000067", "MOD-000073"])
+        selection = read_json(STATE / "pack-selection.json")
+        optional_ids = {item["mod_id"] for item in selection["optional_candidates"]}
+        self.assertNotIn("MOD-000070", optional_ids)
+        self.assertIn("MOD-000011", optional_ids)
+
+    def test_peer_product_reconciliation_does_not_claim_unauthorized_upgrade(self):
+        reconciliation = (ROOT / "ECOSYSTEM-RECONCILIATION.md").read_text(encoding="utf-8")
+        self.assertIn("installed manifest records source revision", reconciliation)
+        self.assertIn("v0.0.1.7", reconciliation)
+        self.assertIn("v0.0.1.8", reconciliation)
+        self.assertIn("No upgrade or observation refresh was performed.", reconciliation)
+
 
 if __name__ == "__main__":
     unittest.main()

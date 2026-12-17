@@ -10,10 +10,11 @@
     "CAT-004"
   ],
   "desired_features": [],
-  "purpose": "Required multiplatform API library for Clutter: Bestiary on Fabric.",
+  "purpose": "Required multiplatform API library for Clutter: Bestiary and Pet Status on Fabric.",
   "benefits": [
     "Exact Fabric 26.4 Release 23.2.3 is available.",
-    "Mature shared API library with broad ecosystem use."
+    "Mature shared API library with broad ecosystem use.",
+    "The official Pet Status dependency page also lists Architectury API as required."
   ],
   "risks": [
     "No standalone gameplay value; include only if Clutter: Bestiary or another selected mod requires it."
@@ -45,7 +46,7 @@
       "source_url": "https://www.curseforge.com/minecraft/mc-mods/architectury-api/files/10305251",
       "checked_on": "2026-12-16"
     },
-    "notes": "Exact Fabric 26.4 Release 23.2.3, file 10305251, 652.5 KB. Required by MOD-000062 Clutter: Bestiary; Fabric API remains in runtime_foundation."
+    "notes": "Exact Fabric 26.4 Release 23.2.3, file 10305251, 652.5 KB. Required by MOD-000062 Clutter: Bestiary; Fabric API remains in runtime_foundation. Also required by MOD-000072 Pet Status."
   },
   "environment": "client & server",
   "multiplayer": "Install on the sides required by the dependent mod; not a standalone gameplay feature.",
@@ -88,6 +89,12 @@
       "url": "https://www.curseforge.com/minecraft/mc-mods/clutterbestiary/relations/dependencies",
       "checked_on": "2026-12-16",
       "claim": "Architectury API is a required dependency for Clutter: Bestiary."
+    },
+    {
+      "type": "official_dependency_page",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/pet-status/relations/dependencies",
+      "checked_on": "2026-12-17",
+      "claim": "Architectury API is a required dependency for Pet Status."
     }
   ],
   "research_status": "current",

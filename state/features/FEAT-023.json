@@ -13,7 +13,8 @@
     "MOD-000060",
     "MOD-000061",
     "MOD-000062",
-    "MOD-000063"
+    "MOD-000063",
+    "MOD-000071"
   ],
   "acceptance": [
     "Include both realistic wildlife and imaginative vanilla-style/fantasy creatures; neither category should dominate the roster.",
@@ -23,7 +24,8 @@
     "Evaluate tameable creatures as part of FEAT-018, but do not assume integration with Pet Companions' documented vanilla-mob roster.",
     "Require exact Minecraft 26.4 Fabric files, required libraries, server placement, world-generation implications and distribution permissions.",
     "Test Friends&Foes, Clutter and Ambient Creatures individually in separate disposable worlds before pairing; test Friends&Foes+Clutter as preferred pair and Friends&Foes+Ambient as fallback.",
-    "Add Variants&Ventures only after the base ecosystem passes; preserve existing worlds and avoid untested world-generation changes."
+    "Add Variants&Ventures only after the base ecosystem passes; preserve existing worlds and avoid untested world-generation changes.",
+    "Ecologics is a deferred biome-content candidate, not an automatic third wildlife layer; account for penguin and coastal-crab overlap, biome distribution and world-generation effects."
   ],
   "open_questions": [
     "Does Clutter: Bestiary's realistic-plus-fantasy mix provide the right content density, or is Ambient Creatures' smaller wildlife set a better fallback?",
@@ -31,6 +33,7 @@
     "Should Clutter and Ambient Creatures ever be combined, given capybara overlap and additional spawn density?",
     "Which species should remain wild, be natively tameable or be considered for a future companion-progression integration?",
     "What passive/neutral/hostile counts and spawn density are acceptable in fixed biome samples?",
-    "Should Variants&Ventures add enough value to justify another hostile layer?"
+    "Should Variants&Ventures add enough value to justify another hostile layer?",
+    "Should Ecologics remain deferred, or does its biome-specific content provide enough value beyond Friends&Foes plus one dedicated wildlife mod?"
   ]
 }

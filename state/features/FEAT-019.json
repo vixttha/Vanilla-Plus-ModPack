@@ -17,16 +17,19 @@
     "MOD-000033",
     "MOD-000034",
     "MOD-000048",
-    "MOD-000049"
+    "MOD-000049",
+    "MOD-000071"
   ],
   "acceptance": [
     "Prefer additive structure variety before full terrain overhauls.",
     "Treat world-generation presets as new-world-only decisions.",
-    "Do not combine terrain-generation overhauls without exact compatibility evidence."
+    "Do not combine terrain-generation overhauls without exact compatibility evidence.",
+    "Treat Ecologics as a separate biome-content option; compare it with Repurposed Structures and do not automatically combine both broad worldgen additions."
   ],
   "open_questions": [
     "Are additional vanilla-style structures enough, or is a new terrain preset desired?",
     "Must all additions preserve existing world saves?",
-    "Should cosmetic client-side particles/foliage be included independently of structure/world-generation additions?"
+    "Should cosmetic client-side particles/foliage be included independently of structure/world-generation additions?",
+    "Do Ecologics' biome features, wildlife and desert ruins add enough value to justify the custom resource/code license split and overlap with the selected wildlife layer?"
   ]
 }

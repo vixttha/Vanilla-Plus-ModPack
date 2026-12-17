@@ -106,12 +106,14 @@
 - Balance tests must target Silverfish mining, Blaze ore smelting, Villager trade discounts, Allay item/XP collection, crop-growth bonuses, Piglin Brute bartering, Enderman reach/avoidance, Warden immunity/detection and Wither Skeleton lifesteal.
 - MOD-000028 Companion is conditional safety/conflict-test only, not a second default pet system. Test it only if Pet Companions leaves a measured safety gap and public distribution permission is resolved.
 - MOD-000068 Mochi Pets remains blocked by GeckoLib 26.4 Alpha and unresolved modpack distribution permission.
+- MOD-000072 Pet Status is an optional tracking/dashboard candidate only; it does not provide progression, and recognition of Pet Companions summons or arbitrary modded tameables is unverified.
 - Acceptance: meaningful unlocks/progression/commands/care/recovery/persistence without trivializing survival; bounded entity behavior and reliable multiplayer ownership.
 - Open questions: accept vanilla-only progression; guild-mode/rank/sanctuary caps; allowed power budget; future modded-species integration.
 
 ## FEAT-019 — Exploration, structures and world improvements
 - Owner status: **requested for research**
-- Candidate records: MOD-000030–MOD-000034.
+- Candidate records: MOD-000030–MOD-000034 and MOD-000071 Ecologics.
+- Ecologics is a deferred biome-content option, not an automatic addition alongside Repurposed Structures; compare biome features, structures, wildlife overlap and its custom license.
 - Prefer additive structures before terrain-generation overhauls.
 - Open questions: new-world-only changes and existing-save preservation.
 
@@ -152,6 +154,7 @@
 - MOD-000060 Friends&Foes is the first vanilla-style Mob Vote/hostile-content layer.
 - MOD-000062 Clutter: Bestiary is the preferred first wildlife candidate: 20+ real and imaginative species, tameables, ecology mechanics; exact 26.4 Release 1.2.3/file 10341614 had 43 downloads at check time; requires Architectury API MOD-000067.
 - MOD-000063 Ambient Creatures is the fallback: four documented species (capybara, penguin, raccoon, owl) despite stale three-mob headers; exact artifact is Beta-named 0.3.0-beta, raccoon/owl WIP, only penguins/owls currently make sounds.
+- MOD-000071 Ecologics is a deferred biome-content candidate; its penguins and coastal content overlap the wildlife layer, so do not treat it as an automatic third creature pack.
 - Test all three independently, then compare Friends&Foes + Clutter (preferred) against Friends&Foes + Ambient (fallback). Do not stack both wildlife mods by default; capybara overlap and spawn density require evidence.
 - MOD-000061 Variants&Ventures is a later hostile layer after the base ecosystem passes.
 - Acceptance: biome-appropriate ecology, restrained spawn density, no pathological AI/entity crowding, balanced drops/encounters, coherent visual/audio style and acceptable client/server performance.
@@ -159,6 +162,7 @@
 
 ## FEAT-024 — Item and recipe discovery
 - Owner status: **proposed; not owner-approved as a required feature**
-- MOD-000011 JEI is an optional recipe/item viewer candidate, exact Fabric 26.4 Beta 32.5.0.10/file 10326706.
+- MOD-000011 JEI is the owner-listed optional recipe/item viewer candidate, exact Fabric 26.4 Beta 32.5.0.10/file 10326706.
+- MOD-000070 RRV is the preferred advisory first-test candidate, exact Fabric 26.4 Release 9.0.4/file 10220937 with zero required dependencies. It is not an owner-approved replacement; choose one viewer only.
 - Actual combined recipe count is unmeasured; measure loaded recipes by namespace after the candidate content stack is assembled.
 - Keep JEI outside the seven-mod core; test cheat-mode-disabled survival lookup and UI/performance impact.
