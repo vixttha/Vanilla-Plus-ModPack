@@ -37,13 +37,15 @@ Companion is **conditional safety/conflict-test only**, not a second default pet
 
 Downloads are not compatibility proof. Each mod must pass its own isolated test.
 
-### JEI (MOD-000011)
+### Recipe viewer — RRV preferred, JEI alternative
 
-JEI is returned to the **optional test shortlist**, not the seven-mod core:
-- Exact Fabric 26.4 Beta 32.5.0.10, file 10326706; MIT.
-- Its recipe/item lookup is useful alongside BetterDeco's 100+ furniture pieces, Traveler's Backpack's five tiers and eleven functional upgrades, Pet Companions' progression crafting stations/items, and Friends&Foes' added items/blocks.
+Use one recipe viewer only.
+
+- **RRV:** preferred first test. Exact Fabric 26.4 Release 9.0.4, file 10220937; MIT; no required dependencies listed on its official Relations page. Traveler's Backpack lists RRV as an optional integration.
+- **JEI (MOD-000011):** alternative if Jade's Show Recipes and Show Uses shortcuts are essential and RRV does not support them. Exact Fabric 26.4 Beta 32.5.0.10, file 10326706; MIT. Jade's official description explicitly says those shortcuts require JEI.
+- Do not install RRV and JEI together by default. Compare search, recipe/usage coverage, Backpack integration, keybinds and screen readability.
 - The combined registered recipe count has not been measured. Do not invent one. Measure actual loaded recipe registrations and item-use lookups after the candidate content stack is assembled.
-- Keep cheat mode and unintended recipe actions disabled for survival use. JEI remains optional while the exact 26.4 file is Beta.
+- Keep cheat mode and unintended recipe actions disabled for survival use. JEI remains the Beta fallback, not the default recommendation.
 
 ## 2. Stage A — Core + QoL baseline
 
