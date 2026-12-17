@@ -8,7 +8,7 @@
 - Canonical feature records: 24.
 - Categories: 37.
 - Existing proposed core: 7 mods, unchanged.
-- Existing optional candidates: Better X-ray, Experience Skills and JEI (optional Beta recipe viewer; no core change).
+- Existing optional ideas: Better X-ray and Experience Skills. RRV is the preferred first recipe-viewer test; JEI is the Beta alternative because Jade's recipe/usage shortcuts require JEI. Player Profiles remains an investigation candidate.
 - Existing investigation candidate: Player Profiles, unchanged.
 - Research-scope records: 54 (MOD-000016–MOD-000069), including 42 mod projects and 12 dependency/library records.
 - Owner-approved pet direction: full companion progression; RPG depth allowed but must not trivialize survival, exploration, combat, gathering, travel or economy.
@@ -33,7 +33,7 @@
 7. Keep Tame Every Mob as a secondary alternative and [CMSJ] Pets blocked for multiplayer pending evidence.
 8. Verify dependencies, exact files, licensing and distribution permission before any future installation.
 9. Do not change the seven-mod proposed core, optional X-ray/skills or Player Profiles investigation without separate owner direction.
-10. No mod installation, profile changes, Confirmed/Denied promotion, main merge or public release is authorized. JEI is optional only; actual combined recipe count remains unmeasured.
+10. No mod installation, profile changes, Confirmed/Denied promotion, main merge or public release is authorized. Use one recipe viewer only (RRV preferred, JEI alternative); actual combined recipe count remains unmeasured.
 
 
 ## Exact core evidence correction
@@ -69,3 +69,5 @@
 - Distribution recommendation: CurseForge-first manifest; no third-party JAR mirroring. Jade's 1.16+ license is CC BY-NC-SA 4.0; Not Enough Animations uses tr7zw Protective License; Friends&Foes and Variants&Ventures use CC BY-NC-ND 4.0. Treat pack as free/noncommercial unless written permission is obtained.
 - Corrected current evidence: Traveler's Backpack 11.5.2; Controlify YACL required; RRV no required dependencies; Variants&Ventures 1.0.31 file 10323075; Clutter 26.4 beaver behavior is limited to natural trees, not player-built log walls.
 - Canonical selection status unchanged. No mods installed, no profile changes, no runtime tests/worlds, no Confirmed/Denied promotions, no main merge or public release.
+
+- Updated HANDOFF with the six-area design recommendation and candidate-by-candidate distribution review; no canonical mod decision changed.

@@ -36,6 +36,8 @@ Do not rehost third-party binaries in GitHub releases, repository folders, direc
 
 ## 2. Candidate permission register
 
+Each MOD- ID row is backed by the official project/file evidence in its canonical state/mods record. The three supplemental research candidates are linked in the source register below.
+
 The following covers the 30 candidates in the interaction matrix. “CurseForge manifest route” means the project is hosted on CurseForge and should be referenced by manifest.json, not copied into overrides/mods. It is not blanket permission to mirror the JAR elsewhere.
 
 | Candidate | Recorded license / author statement | Distribution disposition |
@@ -71,7 +73,17 @@ The following covers the 30 candidates in the interaction matrix. “CurseForge 
 | Ecologics | Custom source license: common/Fabric/Forge resource directories are All Rights Reserved; other repository files are MIT. | Do not treat the entire JAR/assets as MIT. Use the CurseForge manifest route; do not extract/rehost assets or binaries. For Modrinth/off-platform use, verify the exact file and permission separately. |
 | Pet Status | All Rights Reserved; author explicitly permits personal play, multiplayer servers and free modpacks distributed through CurseForge or Modrinth; rehosting elsewhere requires prior written permission. | Suitable for a free CurseForge/Modrinth pack. Do not mirror. Zero Lib is a separate All Rights Reserved dependency and must be handled independently. |
 
-## 3. Dependency license closure
+## 3. Additional pet alternatives outside the 30-candidate interaction matrix
+
+These were considered in the broader pet comparison and are not part of the 30-candidate interaction-matrix count:
+
+| Candidate | License / author statement | Distribution disposition |
+|---|---|---|
+| Tame Every Mob (MOD-000064) | All Rights Reserved; no explicit author modpack statement was located in the reviewed project page. | Defer. CurseForge manifest route only; no JAR mirroring or Modrinth/off-platform use without explicit permission. |
+| [CMSJ] Pets (MOD-000066) | MIT. | License is permissive with notices, but the current Beta build is documented as singleplayer-tested only; multiplayer is a technical no-go until validated. |
+| Mochi Pets (MOD-000068) | All Rights Reserved; no explicit author modpack permission was located in the reviewed source. | Keep blocked. Do not assume Modrinth/off-platform rights; CurseForge manifest route is the only route to investigate. It also depends on GeckoLib, whose recorded 26.4 Fabric file is Alpha. |
+
+## 4. Dependency license closure
 
 Only add a library when a selected mod requires it. Each library has its own terms.
 
@@ -89,7 +101,7 @@ Only add a library when a selected mod requires it. Each library has its own ter
 
 Optional integrations such as Trinkets and Mod Menu are not mandatory dependencies. Do not add them unless the selected feature actually needs them.
 
-## 4. Whole-pack monetization consequence
+## 5. Whole-pack monetization consequence
 
 Several current proposed/shortlisted candidates carry noncommercial terms:
 
@@ -102,7 +114,7 @@ The current proposed core includes Jade. Therefore the conservative pack policy 
 
 Xaero's own terms allow monetization through CurseForge or Modrinth, but that does not override the stricter noncommercial terms of other included mods. The strictest applicable condition controls the pack's practical distribution plan.
 
-## 5. Distribution recommendation
+## 6. Distribution recommendation
 
 1. Target CurseForge first.
 2. Use CurseForge's generated manifest.json for every CurseForge-hosted mod.
@@ -113,7 +125,7 @@ Xaero's own terms allow monetization through CurseForge or Modrinth, but that do
 7. Do not publish a Modrinth pack until every exact file, including dependencies, passes the Modrinth file/license/permission checklist.
 8. Keep the modpack's own license as not selected until the owner decides how original documentation/configs are licensed; it cannot override third-party terms.
 
-## 6. Sources
+## 7. Sources
 
 - [CurseForge: Exporting a Modpack for Project Submission and Third Party Mods](https://support.curseforge.com/support/solutions/articles/9000197908)
 - [Modrinth: Obtaining modpack permissions](https://support.modrinth.com/en/articles/8797527-obtaining-modpack-permissions)
@@ -128,7 +140,10 @@ Xaero's own terms allow monetization through CurseForge or Modrinth, but that do
 - [Pet Companions project, guild mode and modpack statement](https://www.curseforge.com/minecraft/mc-mods/pet-companions)
 - [Pet Status modpack statement](https://www.curseforge.com/minecraft/mc-mods/pet-status)
 - [Zero Lib license](https://www.curseforge.com/minecraft/mc-mods/zero-lib/license)
+- [Ecologics project page](https://www.curseforge.com/minecraft/mc-mods/ecologics)
 - [Ecologics source license](https://github.com/samedifferent/Ecologics/blob/1.19-crossplatform/LICENSE)
+- [RRV project page](https://www.curseforge.com/minecraft/mc-mods/rrv)
+- [Pet Status project page and permission statement](https://www.curseforge.com/minecraft/mc-mods/pet-status)
 - [Reliable Recipe Viewer dependencies](https://www.curseforge.com/minecraft/mc-mods/rrv/relations/dependencies)
 - [Traveler's Backpack dependencies](https://www.curseforge.com/minecraft/mc-mods/travelers-backpack-fabric/relations/dependencies)
 - [Controlify dependencies](https://www.curseforge.com/minecraft/mc-mods/controlify/relations/dependencies)

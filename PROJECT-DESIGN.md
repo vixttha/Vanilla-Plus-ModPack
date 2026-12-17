@@ -71,7 +71,7 @@ See [DESIGN-RESOLUTION.md](DESIGN-RESOLUTION.md) for the completed six-area desi
 
 ## Open design and verification gates
 
-- Confirm the exact individual CurseForge file ID for All-in-One 1.1.9 Fabric 26.4; current indexed listing shows the release, but the exact file ID was not captured.
+- Exact All-in-One 1.1.9 Fabric 26.4 Release file ID 10147818 is now captured; combined runtime, durability, activation and protection behavior remain untested.
 - Verify dependencies and required client/server placement in the CurseForge App.
 - Test harvesting activation, durability, structure protection, vein limits and disabling shovel excavation.
 - Test the seven-mod core together in a clean client and dedicated server.

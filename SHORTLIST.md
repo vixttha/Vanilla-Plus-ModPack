@@ -38,10 +38,9 @@ These are the additions I recommend evaluating first, not installing blindly.
 | **MOD-000028 Companion** | Conditional pet-safety/conflict-test only if Pet Companions leaves a measured gap. | Not a second progression system; entity recognition/overlap is unverified and All Rights Reserved distribution permission is unresolved. |
 | **MOD-000061 Variants&Ventures** | Compact, configurable, biome-appropriate hostile variants. | Adds combat pressure and encounter variation; test only after the base mob layer. |
 | **MOD-000034 Simple Zoom** | Small client-side convenience with little gameplay impact. | Useful but not essential to the pack identity. |
-| **MOD-000037 Not Enough Animations** | Focused player-action animations rather than a broad visual overhaul. | Cosmetic; custom-license review required. |
+| **MOD-000037 Not Enough Animations** | Focused player-action animations rather than a broad visual overhaul. | Its tr7zw Protective License prohibits commercial advantage or monetary compensation; keep the pack noncommercial if included. |
 | **MOD-000039 AmbientSounds 6** | Strong environmental ambience option. | Large 80.9 MB file; compare audio balance and performance. |
 | **MOD-000049 Falling Leaves** | Focused foliage atmosphere. | Purely cosmetic; skip if the pack already has enough visual effects. |
-| **MOD-000050 Controlify** | First controller-support candidate to test. | Controller usability is a first-pass UX gate; exact GUI coverage and keybinds still need runtime testing. |
 | **MOD-000005 Better X-Ray** | Retain only as the previously owner-approved optional utility. | Never default-enabled; public-server use requires explicit permission. |
 | **MOD-000008 Experience Skills** | Retain as the previously owner-approved optional experiment. | Beta and changes vanilla progression; do not include without a separate balance test. |
 | **MOD-000007 Player Profiles** | Retain as the existing investigation candidate. | Persistence, privacy, server requirements and low early adoption remain unresolved. |
@@ -112,7 +111,7 @@ Test Clutter and Ambient Creatures separately. Clutter is preferred; Ambient is 
 | MOD-000008 | Experience Skills | Optional experiment | Owner-approved optional idea, but the 26.4 build is Beta and skills alter vanilla progression/balance. |
 | MOD-000009 | Tab Info | Not shortlisted | Statistics overlap with Better Statistics Screen and it is server-side; no distinct need for the first pack. |
 | MOD-000010 | Sodium | Keep in proposed core | Client rendering/performance foundation. |
-| MOD-000011 | Just Enough Items (JEI) | Optional recipe-viewer shortlist | Exact Fabric 26.4 Beta 32.5.0.10/file 10326706; BetterDeco, Traveler's Backpack, Pet Companions and Friends&Foes make recipe lookup worth testing. Actual combined recipe count remains unmeasured. |
+| MOD-000011 | Just Enough Items (JEI) | Alternative recipe-viewer shortlist | Exact Fabric 26.4 Beta 32.5.0.10/file 10326706. RRV is preferred first; use JEI instead if Jade's JEI-specific recipe/usage shortcuts are required. Never run both by default. |
 | MOD-000012 | Collective | Dependency only | No independent gameplay value; include only if a selected mod requires it. |
 | MOD-000013 | All-in-One VeinMiner & TreeFeller | Keep in proposed core | Matches the owner's combined instant tree/vein direction. Keep shovel excavation off and test durability, activation and protection. |
 | MOD-000014 | Lithium | Keep in proposed core | Game-logic optimization complements Sodium's rendering focus. |
@@ -131,7 +130,7 @@ Test Clutter and Ambient Creatures separately. Clutter is preferred; Ambient is 
 | MOD-000027 | TONI's Farming Expansion | Not shortlisted | Watering, sprinklers, grow lamps and harvesters are an automation suite; very new and low adoption. |
 | MOD-000028 | Companion (Fabric) | Conditional conflict-test only | Test only if Pet Companions leaves a measured safety gap; no documented entity integration and public modpack permission unresolved. |
 | MOD-000029 | Mob Breeder | Not shortlisted | 26.4 file is Beta and automates animal breeding; risks mob-cap and survival-balance issues. |
-| MOD-000030 | Repurposed Structures | Shortlist | Additive structure variety preserves the familiar world; server-side and new structures generate in new chunks. |
+| MOD-000030 | Repurposed Structures | Defer as optional worldgen | Test only after Pet Companions/Friends&Foes content structures are measured; compare separately against Ecologics and choose at most one broad addition. |
 | MOD-000031 | ReTerraForged: From the Ashes | Not shortlisted | Full terrain/world-generation overhaul; new-world-only and creates upgrade/preset compatibility concerns. |
 | MOD-000032 | Better World Generation | Not shortlisted | Very immature 26.4 candidate with negligible exact-file adoption; not a safe foundation for the first world. |
 | MOD-000033 | Countered's Terrain Slabs | Hold for later | Small building enhancement, but new 26.4 file has low adoption and adds another block family. |
@@ -151,7 +150,7 @@ Test Clutter and Ambient Creatures separately. Clutter is preferred; Ambient is 
 | MOD-000047 | RightClickHarvest | Shortlist | Focused crop QoL; requires JamLib and server installation for multiplayer. |
 | MOD-000048 | Visuality | Not shortlisted for first pass | Cosmetic particles only; overlaps broad visual suites and adds another config dependency. |
 | MOD-000049 | Falling Leaves | Optional | Subtle foliage effect; use only if a dedicated leaves effect is wanted. |
-| MOD-000050 | Controlify | Optional | Best current controller-support candidate; verify server placement and test the real controller/menu flow. |
+| MOD-000050 | Controlify | First controller test candidate | Exact 26.4 Fabric Release 4.1.0/file 10208808; requires YACL. Test Xbox navigation and modded screens before selection. |
 | MOD-000051 | Sound Physics Remastered | Not shortlisted | Exact 26.4 Fabric file is Beta; hold until a Release and voice-chat/server testing exist. |
 | MOD-000060 | Friends&Foes | Shortlist | Strongest recognizable vanilla-like Mob Vote expansion; includes some hostile encounters, so test spawn and structure balance. |
 | MOD-000061 | Variants&Ventures | Optional later layer | Good configurable enemy-variant layer, but increases combat pressure; do not add before the base mob set is stable. |
