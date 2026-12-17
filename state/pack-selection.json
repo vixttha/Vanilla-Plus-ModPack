@@ -92,6 +92,14 @@
       "file_id": "10293234",
       "maturity": "beta",
       "scope": "optional experimental progression; not default"
+    },
+    {
+      "mod_id": "MOD-000011",
+      "name": "Just Enough Items (JEI)",
+      "version": "32.5.0.10",
+      "file_id": "10326706",
+      "maturity": "beta",
+      "scope": "optional item/recipe viewer for the modded-content test profile; not in default core; exact combined recipe count remains unmeasured"
     }
   ],
   "investigation_candidates": [
@@ -119,7 +127,7 @@
     },
     {
       "mod_id": "MOD-000011",
-      "reason": "JEI not selected for the minimal initial core; retain as Possible."
+      "reason": "Not part of the seven-mod core. Reconsidered as an optional recipe-viewer test candidate because BetterDeco, Traveler's Backpack, Pet Companions and Friends&Foes add a substantial item/crafting surface; exact recipe count is unmeasured and 26.4 Fabric file 10326706 is Beta."
     },
     {
       "mod_id": "MOD-000012",
@@ -253,7 +261,7 @@
       "realistic wildlife and fantasy mob balance",
       "pet progression dependency closure"
     ],
-    "notes": "All 54 research-scope records (MOD-000016–MOD-000069) remain Possible, including 42 mod projects and 12 dependency/library records. The owner selected full companion progression and a balanced mixture of realistic wildlife and Minecraft-style fantasy creatures; these are design directions, not individual mod selections. Pet Companions is the primary full-system test candidate. Mochi Pets is blocked by GeckoLib 26.4 Alpha maturity and unresolved distribution permission. The seven-mod proposed core, two optional candidates and one investigation candidate remain unchanged. No installation, profile change or main merge authorized."
+    "notes": "All 54 research-scope records (MOD-000016–MOD-000069) remain Possible, including 42 mod projects and 12 dependency/library records. The owner selected full companion progression and a balanced mixture of realistic wildlife and Minecraft-style fantasy creatures; these are design directions, not individual mod selections. Pet Companions is the primary full-system test candidate. Companion is conditional conflict-test only. Clutter: Bestiary is the preferred first wildlife candidate; Ambient Creatures is the fallback. Mochi Pets remains blocked by GeckoLib 26.4 Alpha maturity and unresolved distribution permission. The seven-mod proposed core, three optional candidates and one investigation candidate remain unchanged. No installation, profile change or main merge authorized."
   },
   "owner_direction": {
     "pet_system": {

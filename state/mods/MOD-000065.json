@@ -18,18 +18,19 @@
   ],
   "purpose": "Full companion progression and management for vanilla mobs: unlock challenges, levels, training, species-specific talents, a limited retinue, expeditions, guild progression and sanctuaries.",
   "benefits": [
-    "Companions are recognizable vanilla mobs with their own movement and animations; each has an unlock challenge and species-specific bonus.",
+    "Pet Companions turns a documented roster of vanilla mobs into companions; each has an unlock challenge and species-specific bonus.",
     "Companions level from 1 to 100, pass ten-level seals with item/XP tributes and companion-specific tasks, and develop vitality, strength and gift talents through training.",
-    "The retinue holds two companions, with one summoned at a time; additional companions rest in guild storage.",
+    "The retinue has two slots and one companion is summoned at a time; other companions use guild storage. This is not a two-companion lifetime cap.",
+    "Guild ranks raise the owned roster cap: No Guild 2, Applicant 4, Member 8, Journeyman 14, Master 22, Grandmaster unlimited. Sanctuaries can host up to three companions each; lending and expeditions add further entity/state interactions.",
     "Expeditions, daily orders, guild ranks, guild villages, sanctuaries and companion lending provide a substantial optional RPG progression loop.",
     "The author explicitly permits modpack inclusion when distributed through CurseForge or Modrinth; do not re-upload the JAR elsewhere."
   ],
   "risks": [
-    "The companion roster includes powerful hostile/late-game mobs such as Warden, Enderman, Wither Skeleton, Ghast and Piglin Brute; their unlock gates and bonuses need adversarial balance testing.",
-    "Some bonuses affect mining, combat, fire/lava safety, villager prices, reach, exploration and resource collection; measure whether they bypass core survival progression.",
+    "High-impact bonuses need adversarial balance testing: Silverfish mining speed (+7 at level 100 on top of Efficiency), Blaze ore smelting and fire/lava rescue, Villager discounts/trades, Allay item and XP collection, Panda/Bee crop growth, Piglin Brute bartering/combat, Enderman reach/projectile avoidance/void rescue, Warden detection/immunities and Wither Skeleton lifesteal/Wither damage.",
+    "Guild-mode roster limits rise to unlimited at Grandmaster. Without guild mode, the author says there are no limits and every companion can be summoned anywhere. The two-slot retinue is not the total owned/active entity limit; test sanctuaries, lending and simultaneous entities.",
     "Guild villages, daily orders, expeditions, ranks and sanctuaries add a substantial RPG side-system; test whether it feels coherent rather than intrusive.",
-    "The exact 26.4 Fabric Release file is listed as 1.3.0, file 10148691. The project requirements paragraph still lists 26.3/26.2, so verify the 26.4 file in CurseForge App and on a clean dedicated server.",
-    "The documented companion roster is vanilla mobs; custom species from Clutter: Bestiary or Ambient Creatures are not proven to integrate.",
+    "The exact 26.4 Fabric Release file is 1.3.0, file 10148691. The CurseForge file metadata explicitly labels it 26.4, while the project description's Requirements paragraph still says 26.3 or 26.2. This is a stale documentation discrepancy, not absence of a 26.4 file. Runtime testing remains necessary.",
+    "The documented companion roster is vanilla mobs; custom species from Clutter: Bestiary or Ambient Creatures are not documented as supported.",
     "All Rights Reserved; modpack inclusion is explicitly permitted only through CurseForge or Modrinth. Do not rehost the JAR elsewhere."
   ],
   "vanilla_plus_fit": "medium_candidate_fit_full_rpg_direction",
@@ -46,7 +47,7 @@
   ],
   "configuration": {
     "status": "not_selected",
-    "notes": "Research only. No configuration or installation approved."
+    "notes": "Research only; no configuration approved. Explicitly test guild-mode on/off, sanctuary enablement/cap and rank limits. Keep the highest-rank unlimited roster and no-guild unlimited behavior under adversarial review."
   },
   "compatibility": {
     "minecraft_target": "26.4",
@@ -63,10 +64,10 @@
       "source_url": "https://www.curseforge.com/minecraft/mc-mods/pet-companions/files/10148691",
       "checked_on": "2026-12-16"
     },
-    "notes": "Exact Fabric 26.4 Release 1.3.0, file 10148691, 12.2 MB. Fabric API is required and already exists in runtime_foundation. The page lists a 26.4 release but its requirements paragraph still names 26.3/26.2; reconcile that documentation mismatch in CurseForge App before runtime testing. Combined compatibility remains untested."
+    "notes": "Exact Fabric 26.4 Release 1.3.0, file 10148691, 12.2 MB. CurseForge file metadata explicitly identifies Minecraft 26.4/Fabric Release. The project description's Requirements paragraph is stale (it still says 26.3 or 26.2); the file itself is correctly tagged 26.4. Requirements list Fabric Loader, Fabric API and Java 25, and say the mod is needed on both client and server. runtime_foundation provides Fabric API 0.169.4+26.4. This resolves the listing-vs-description discrepancy at the metadata level; clean client/server runtime validation remains outstanding."
   },
   "environment": "client & server",
-  "multiplayer": "Client and server required. Author documents singleplayer, LAN and dedicated-server support, per-player saved companions/levels/unlocks, and a guild-mode game rule. Test with two clients and server restarts; do not infer combined-mod compatibility.",
+  "multiplayer": "Both client and server required; use Java 25, Fabric Loader and Fabric API. Author documents singleplayer, LAN and dedicated-server support with per-player companions/levels/unlocks saved across death. New worlds enable guild mode by default; existing worlds default it off. Test mcpets:guild_mode, mcpets:sanctuaries and mcpets:max_sanctuaries with two players and server restarts.",
   "performance": {
     "status": "not_measured"
   },
@@ -112,10 +113,16 @@
       "url": "https://www.curseforge.com/minecraft/mc-mods/pet-companions/files/10148691",
       "checked_on": "2026-12-16",
       "claim": "Exact Fabric 26.4 Release 1.3.0 file 10148691."
+    },
+    {
+      "type": "official_requirements_and_guild_rules",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/pet-companions",
+      "checked_on": "2026-12-16",
+      "claim": "Author documents Java 25, Fabric API, both-side installation, per-player persistence, guild-mode defaults, rank limits and companion bonuses; Requirements paragraph is stale about 26.4."
     }
   ],
   "research_status": "current",
   "last_updated": "2026-12-16",
-  "owner_selection": "research_candidate",
+  "owner_selection": "primary_progression_test_candidate",
   "proposed_role": "primary_full_companion_progression_test_candidate"
 }

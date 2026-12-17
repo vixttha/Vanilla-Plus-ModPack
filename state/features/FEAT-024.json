@@ -1,0 +1,27 @@
+{
+  "id": "FEAT-024",
+  "slug": "item-and-recipe-discovery",
+  "title": "Item and recipe discovery",
+  "owner_status": "proposed",
+  "description": "Evaluate an optional recipe/item viewer to help players discover the crafting recipes and uses contributed by the expanded Vanilla+ content catalog without adding recipes or changing survival rules.",
+  "categories": [
+    "CAT-011",
+    "CAT-031"
+  ],
+  "candidate_mods": [
+    "MOD-000011"
+  ],
+  "acceptance": [
+    "Verify an exact Minecraft 26.4 Fabric file, maturity, dependencies, license and client/server placement.",
+    "Measure actual registered recipes and item-use lookups contributed by the chosen mods; do not estimate or invent a combined recipe count from feature descriptions.",
+    "Check recipe and usage search for BetterDeco, Traveler's Backpack, Pet Companions, Friends&Foes and selected wildlife content.",
+    "Keep cheat mode and unintended recipe actions disabled for survival use.",
+    "Compare the convenience of recipe lookup against the current vanilla recipe book and assess UI, keybind and performance impact.",
+    "Keep JEI optional while its exact 26.4 Fabric file is Beta; do not add it to the seven-mod proposed core."
+  ],
+  "open_questions": [
+    "Does the final selected mod set create enough recipe/item discovery complexity to justify JEI?",
+    "Is the 26.4 Beta file acceptable for a disposable test profile, or should a Release be required?",
+    "Does JEI's client UI and server-side recipe synchronization behave correctly with the final stack?"
+  ]
+}

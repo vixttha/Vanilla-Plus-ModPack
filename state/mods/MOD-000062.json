@@ -17,18 +17,21 @@
   ],
   "purpose": "Expand wildlife and tameable species with more than twenty creatures across the Overworld, Nether and End.",
   "benefits": [
-    "Adds beavers, capybaras, emperor penguins, koi, jellyfish, turtles, butterflies, coatis, red pandas, stoats, crocodiles and more.",
-    "Several species are tameable, including capybaras, chameleons, Mossblooms, coatis, red pandas, stoats and crocodiles.",
+    "Adds more than twenty creatures across the Overworld, Nether and End, mixing recognizable wildlife with imaginative Minecraft-style species.",
+    "Several species have native tame/breed behaviors, including capybaras, chameleons, Mossblooms, coatis, red pandas, stoats and crocodiles; these are not documented as Pet Companions progression targets.",
+    "The 26.4 1.2.3 release includes ecology fixes: capybaras no longer avoid water or heal hostile mobs while sleeping, stoats get seasonal coats, manta rays have a daily feeding cap, and turtle breeding/search behavior was fixed.",
     "MIT licensed; exact Fabric 26.4 Release 1.2.3 is available."
   ],
   "risks": [
-    "The roster intentionally mixes real animals with magical/whimsical creatures (Booplets, Mossblooms, Potion Wasps, Echofins, Nether Newts, Ember Tortoises).",
-    "Some mechanics add progression/economy effects: butterfly elytra templates, beaver log stripping, coati item foraging and tameable combat species.",
-    "The exact 26.4 file is very new (43 downloads at check time); combined spawn density and AI are untested. Public wiki documents some config but not a full per-species enable/disable matrix."
+    "The roster intentionally mixes real animals with magical/whimsical creatures (Booplets, Mossblooms, Potion Wasps, Echofins, Nether Newts, Ember Tortoises). This matches the new owner direction but still needs aesthetic and density review.",
+    "Some mechanics affect progression/economy: butterfly elytra templates, beaver log stripping, coati item foraging, crop growth and tameable combat species.",
+    "The exact 26.4 file had 43 downloads at research time; this is a low-adoption signal, not proof of instability. Treat the first test as an early-adopter validation.",
+    "Required Architectury API adds dependency closure. No complete per-species enable/disable matrix was found in the public guide; do not assume every species can be disabled by config.",
+    "Combined spawn density, AI cost and Pet Companions integration are untested."
   ],
-  "vanilla_plus_fit": "medium",
+  "vanilla_plus_fit": "preferred_candidate_balanced_real_and_fantasy_wildlife",
   "decision": "possible",
-  "priority": "optional",
+  "priority": "high",
   "inclusion_type": "candidate",
   "dependencies": [
     "MOD-000067"
@@ -59,7 +62,7 @@
       "source_url": "https://www.curseforge.com/minecraft/mc-mods/clutterbestiary/files/10341614",
       "checked_on": "2026-12-16"
     },
-    "notes": "Exact Fabric 26.4 Release 1.2.3, file 10341614, 1.6 MB (43 downloads at check time). Required dependency Architectury API is MOD-000067 (23.2.3, file 10305251); Trinkets is optional; Fabric API is already in runtime_foundation."
+    "notes": "Exact Fabric 26.4 Release 1.2.3, file 10341614, 1.6 MB (43 downloads at research time). Required Architectury API is MOD-000067 (23.2.3, file 10305251); Trinkets optional; Fabric API is in runtime_foundation. 26.4 release notes contain ecology and AI-search cost fixes. Combined compatibility remains untested."
   },
   "environment": "client & server",
   "multiplayer": "Server and all clients need the mod. Architectury API is required; Trinkets is optional; Fabric API is part of runtime_foundation.",
@@ -113,5 +116,5 @@
   "research_status": "current",
   "last_updated": "2026-12-16",
   "owner_selection": "research_candidate",
-  "proposed_role": "research_only"
+  "proposed_role": "preferred_first_wildlife_test_candidate"
 }

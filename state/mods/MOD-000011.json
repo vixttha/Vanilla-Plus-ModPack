@@ -5,45 +5,56 @@
   "aliases": [],
   "author": "mezz",
   "project_url": "https://www.curseforge.com/minecraft/mc-mods/jei",
-  "curseforge_project_id": null,
+  "curseforge_project_id": 238222,
   "categories": [
     "CAT-011",
     "CAT-031"
   ],
-  "desired_features": [],
-  "purpose": "Candidate implementation for a potential Vanilla+ quality-of-life improvement.",
+  "desired_features": [
+    "FEAT-024"
+  ],
+  "purpose": "Optional item and recipe discovery interface for a modded Vanilla+ pack; helps players inspect recipes and item uses without changing gameplay or adding recipes itself.",
   "benefits": [
-    "Provides item and recipe lookup.",
-    "Can make a larger mod catalog easier to navigate."
+    "Displays item and recipe information and supports recipe/usage lookup for content added by mods.",
+    "Useful alongside BetterDeco's 100+ furniture pieces, Traveler's Backpack tiers/upgrades, Pet Companions' craftable progression stations/items and Friends&Foes' additional content.",
+    "Exact Minecraft 26.4 Fabric file exists: JEI 32.5.0.10, CurseForge file 10326706."
   ],
   "risks": [
-    "May be unnecessary for a deliberately small Vanilla+ pack.",
-    "Exact 26.4 loader files and dependencies require refresh."
+    "The exact Fabric 26.4 file is Beta, not Release; do not treat it as a stable dependency or default-core selection.",
+    "The combined pack's registered recipe count has not been measured; do not invent a count or claim that a numeric threshold has been met.",
+    "JEI provides discovery UI, not recipes or gameplay content. Keep it optional and evaluate actual usefulness in the assembled candidate profile.",
+    "Verify the exact client/server placement and recipe synchronization behavior with the final candidate stack."
   ],
-  "vanilla_plus_fit": "candidate_review_required",
+  "vanilla_plus_fit": "high_optional_qol_fit",
   "decision": "possible",
-  "priority": "Medium",
-  "inclusion_type": "candidate",
+  "priority": "medium",
+  "inclusion_type": "optional",
   "compatibility": {
     "minecraft_target": "26.4",
-    "current_status": "not_revalidated",
-    "historical_research_date": "2026-12-14",
-    "historical_file_version": null,
-    "previously_observed_loaders": [
-      "Forge",
-      "NeoForge"
-    ],
-    "notes": "Historical research note only. Refresh exact file, file ID, loader, release maturity and dependencies before approval."
+    "current_status": "verified_beta_file",
+    "selected_loader": "Fabric",
+    "verified_file": {
+      "minecraft_version": "26.4",
+      "loader": "Fabric",
+      "version": "32.5.0.10",
+      "file_name": "jei-26.4-fabric-32.5.0.10.jar",
+      "file_id": "10326706",
+      "release_maturity": "beta",
+      "uploaded": "2026-12-15",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/jei/files/10326706",
+      "checked_on": "2026-12-16"
+    },
+    "notes": "Exact Fabric 26.4 Beta file 32.5.0.10, file 10326706 (6.8 MB). CurseForge project metadata lists Client & Server; recipe lookup is a client-facing UI. The GitHub README still lists 26.3 as its latest version, while CurseForge exposes the 26.4 Beta file. Test only in an isolated optional profile; do not call it stable."
   },
-  "environment": "client",
-  "multiplayer": "Client-side recipe viewing; verify server-specific integrations.",
+  "environment": "client & server",
+  "multiplayer": "Recipe browsing is a client UI. The project lists Client & Server; verify recipe sync and server placement in the exact chosen mod stack. JEI does not add recipes or change gameplay.",
   "dependencies": [],
   "conflicts": [],
   "overlaps": [],
   "alternatives": [],
   "configuration": {
     "status": "not_selected",
-    "notes": "No configuration has been approved or tested."
+    "notes": "No configuration approved. Keep cheat mode/recipe actions disabled for normal survival testing; verify keybind and search behavior."
   },
   "performance": {
     "status": "not_measured"
@@ -52,8 +63,11 @@
     "status": "not_tested"
   },
   "licensing": {
-    "status": "not_assessed_for_distribution",
-    "source": "official project listing must be checked"
+    "status": "source_license_recorded",
+    "source": "CurseForge project page",
+    "project_license": "MIT License",
+    "checked_on": "2026-12-16",
+    "distribution_note": "MIT; retain copyright and license notices."
   },
   "installation": {
     "status": "not_installed"
@@ -67,10 +81,24 @@
     {
       "type": "official_project_page",
       "url": "https://www.curseforge.com/minecraft/mc-mods/jei",
-      "checked_on": "2026-12-14",
-      "claim": "Project listing used in prior research; exact current file must be refreshed."
+      "checked_on": "2026-12-16",
+      "claim": "Official project page identifies JEI as an item and recipe viewer; MIT license."
+    },
+    {
+      "type": "official_26_4_fabric_beta_file",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/jei/files/10326706",
+      "checked_on": "2026-12-16",
+      "claim": "Exact Fabric 26.4 Beta 32.5.0.10, file 10326706, 6.8 MB."
+    },
+    {
+      "type": "official_source_repository",
+      "url": "https://github.com/mezz/JustEnoughItems",
+      "checked_on": "2026-12-16",
+      "claim": "Project source README describes item/recipe viewing; GitHub README has not yet listed 26.4 among latest versions."
     }
   ],
-  "research_status": "refresh_required",
-  "last_updated": "2026-12-16"
+  "research_status": "current",
+  "last_updated": "2026-12-16",
+  "owner_selection": "optional_candidate",
+  "proposed_role": "optional_recipe_viewer_test_candidate"
 }

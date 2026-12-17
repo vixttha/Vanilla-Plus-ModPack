@@ -22,20 +22,19 @@
   "acceptance": [
     "Full companion progression is intended, not merely pet-safety quality of life.",
     "Prefer species identity, unlock challenges, levels/training, commands, naming, care, recovery and persistent progression.",
-    "Prefer a limited active roster over an uncontrolled army; verify active limits, storage, recall, dismissal and multiplayer ownership.",
+    "Prefer a limited active summoned roster and clearly bounded sanctuary/entity behavior; verify owned limits, active summons, recall, dismissal and multiplayer ownership.",
     "Abilities may be strong, but must not trivialize survival, exploration, combat, resource gathering, travel, storage or the economy.",
     "No passive infinite resource generation, effortless whole-vein/tree gathering, unrestricted flight or permanent high-power combat advantage without deliberate balance review.",
-    "Test whether pet systems support custom creatures from selected wildlife mods; do not assume compatibility from vanilla-mob support.",
-    "Select at most one primary progression system. Test Companion as a possible safety layer separately and combine only after explicit interaction testing.",
-    "Verify exact 26.4 files, dependency maturity, client/server authority, persistence, death/recovery, multiplayer, performance and distribution permission."
+    "Pet Companions documents a vanilla-mob roster; custom modded species remain separate unless an explicit integration is verified.",
+    "Select at most one primary progression system. Companion is conditional safety/conflict-test only, not a second default pet system.",
+    "Verify exact 26.4 files, dependency maturity, Java/runtime, client/server authority, persistence, death/recovery, multiplayer, performance and distribution permission."
   ],
   "open_questions": [
-    "Should companion progression primarily cover vanilla mobs, custom wildlife, or both?",
-    "Is Pet Companions' two-member retinue (one active at a time) the right player-facing limit?",
-    "Which progression loops are desirable: unlock challenges, levels, training, guild ranks, expeditions, sanctuary/home behavior, or a smaller subset?",
+    "Is Pet Companions' progression limited to its vanilla-mob roster acceptable, with modded wildlife using native tame/breed behavior separately?",
+    "Is a two-slot retinue with one summoned companion and the guild rank roster limits acceptable, given Grandmaster's unlimited cap?",
     "Which companion bonuses are acceptable, and which would trivialize mining, combat, travel, gathering or trading?",
-    "Should companions be permanently lost or recover after a cooldown?",
-    "Can Companion's pet-protection behaviors coexist with Pet Companions without duplicate teleport/follow/damage logic?",
-    "Can custom species from Clutter: Bestiary or Ambient Creatures become true companions?"
+    "Should guild mode be required for the intended survival experience, and what sanctuary/entity cap should be tested?",
+    "Can Companion recognize Pet Companions entities, or does it only improve ordinary tamed pets/leashed mobs?",
+    "Should any modded wildlife species receive progression support in a later, separately researched integration?"
   ]
 }

@@ -20,16 +20,17 @@
     "Use biome-appropriate spawning, believable behavior, clear passive/neutral/hostile roles and restrained spawn density.",
     "Preserve distinct ecological roles and avoid duplicate species, overlapping spawn rules or crowded biomes.",
     "Keep hostile encounters interesting but proportionate; measure spawn frequency, mob caps, drops, combat difficulty and structure rewards.",
-    "Evaluate tameable creatures as part of FEAT-018, but do not assume integration with the selected companion-progression mod.",
+    "Evaluate tameable creatures as part of FEAT-018, but do not assume integration with Pet Companions' documented vanilla-mob roster.",
     "Require exact Minecraft 26.4 Fabric files, required libraries, server placement, world-generation implications and distribution permissions.",
-    "Test each mob mod alone on a disposable fresh world before combining; preserve existing worlds and avoid untested world-generation changes."
+    "Test Friends&Foes, Clutter and Ambient Creatures individually in separate disposable worlds before pairing; test Friends&Foes+Clutter as preferred pair and Friends&Foes+Ambient as fallback.",
+    "Add Variants&Ventures only after the base ecosystem passes; preserve existing worlds and avoid untested world-generation changes."
   ],
   "open_questions": [
-    "Which realistic wildlife species are essential, and which imaginative creatures best complement them?",
-    "Should Clutter: Bestiary be the broad wildlife foundation, with Ambient Creatures as an alternative or supplemental layer?",
-    "Which Mob Vote concepts and hostile variants should be common, rare, biome-specific or progression-gated?",
-    "What passive/neutral/hostile ratio and spawn density make the world feel alive without feeling crowded?",
-    "Which creatures can be tamed, bred, kept as companions or simply observed?",
-    "Do Friends&Foes and Repurposed Structures create excessive encounter density or loot?"
+    "Does Clutter: Bestiary's realistic-plus-fantasy mix provide the right content density, or is Ambient Creatures' smaller wildlife set a better fallback?",
+    "Which Friends&Foes hostile concepts and structures should remain enabled after encounter balance testing?",
+    "Should Clutter and Ambient Creatures ever be combined, given capybara overlap and additional spawn density?",
+    "Which species should remain wild, be natively tameable or be considered for a future companion-progression integration?",
+    "What passive/neutral/hostile counts and spawn density are acceptable in fixed biome samples?",
+    "Should Variants&Ventures add enough value to justify another hostile layer?"
   ]
 }

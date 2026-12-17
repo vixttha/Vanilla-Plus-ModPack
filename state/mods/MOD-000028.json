@@ -13,22 +13,26 @@
   "desired_features": [
     "FEAT-018"
   ],
-  "purpose": "Pet-safety support layer for a progression-based companion system: portal following, recovery from imminent chunk unload, low-health retreat/teleport and pet-friendly-fire controls.",
+  "purpose": "Conditional pet-safety utility for vanilla tamed pets and leashed mobs; not a second companion progression or management system.",
   "benefits": [
-    "Vanilla-friendly pet reliability improvements."
+    "Can improve recovery and reliability of vanilla pets through portal/chunk-unload and low-health behavior.",
+    "Potentially useful only if Pet Companions leaves a measured pet-safety gap and the Companion mod recognizes the relevant entity type."
   ],
   "risks": [
-    "Some configuration options require Kiwi and/or Cloth Config; test pet teleporting and chunk unloading.",
-    "All Rights Reserved; no explicit modpack distribution permission was located in the reviewed project page. Resolve permission before including it in a distributed pack.",
-    "Its teleport, follow, low-health and friendly-fire logic may overlap Pet Companions; combined behavior must be tested rather than assumed."
+    "Not part of the default first-test shortlist and not a second progression system.",
+    "Pet Companions already has its own companion follow, distance-recall and recovery behavior; overlapping entity hooks must be tested, not assumed.",
+    "No documented evidence confirms Companion recognizes Pet Companions' custom companion ownership/state; it may only affect ordinary tamed pets/leashed entities.",
+    "All Rights Reserved; no explicit modpack distribution permission was located in the reviewed project page. Do not include in a public pack without permission."
   ],
-  "vanilla_plus_fit": "high_candidate_fit",
+  "vanilla_plus_fit": "conditional_safety_only",
   "decision": "possible",
-  "priority": "High",
-  "inclusion_type": "candidate",
+  "priority": "low",
+  "inclusion_type": "optional",
   "dependencies": [],
   "conflicts": [],
-  "overlaps": [],
+  "overlaps": [
+    "MOD-000065"
+  ],
   "alternatives": [],
   "configuration": {
     "status": "not_selected",
@@ -49,7 +53,7 @@
       "source_url": "https://www.curseforge.com/minecraft/mc-mods/companion-fabric/files/10154238",
       "checked_on": "2026-12-16"
     },
-    "notes": "Exact Fabric 26.4 Release 26.4.0, file 10154238. Kiwi and Cloth Config are optional configuration helpers. Test separately, then with Pet Companions; do not assume its pet recovery logic composes safely."
+    "notes": "Exact Fabric 26.4 Release 26.4.0, file 10154238. Kiwi and Cloth Config are optional configuration helpers. Conditional conflict-test only: first test Pet Companions alone; only test Companion if a specific safety gap is observed. Check whether Companion recognizes Pet Companions entities before attempting combined use."
   },
   "environment": "client & server",
   "multiplayer": "Follow project client/server instructions; verify dependencies before installation.",
@@ -95,6 +99,6 @@
   ],
   "research_status": "current",
   "last_updated": "2026-12-16",
-  "owner_selection": "research_candidate",
-  "proposed_role": "optional_pet_safety_support_layer_test_candidate"
+  "owner_selection": "conditional_conflict_test_only",
+  "proposed_role": "conditional_pet_safety_conflict_test_only"
 }

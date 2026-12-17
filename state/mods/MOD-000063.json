@@ -14,20 +14,22 @@
     "FEAT-018",
     "FEAT-023"
   ],
-  "purpose": "Add a small set of mostly passive wildlife for ambient world life.",
+  "purpose": "Smaller, mostly passive wildlife layer intended to make the world feel more alive; fallback to Clutter: Bestiary if its broader ecosystem proves too complex.",
   "benefits": [
-    "Adds capybaras, penguins and raccoons; capybaras can be tamed with melon slices and told to sit.",
-    "Small file (867.3 KB), MIT licensed, and no required dependencies are listed.",
-    "Exact Fabric 26.4 file is available."
+    "Detailed author documentation lists four mostly passive species: capybara, penguin, raccoon and owl (the project header still says three, so its count is internally stale).",
+    "Capybaras can be tamed with melon slices; penguins hunt nearby fish and slide on ice; raccoons have limited chest-food behavior; owls fly and play ambient clips.",
+    "MIT licensed, no required dependencies are listed, and an exact Minecraft 26.4 Fabric artifact exists."
   ],
   "risks": [
-    "The file is named 0.3.0-beta even though CurseForge labels its file type Release; treat maturity as Beta.",
-    "Raccoon behavior is WIP and only penguins currently make sounds; the author says sounds for all mobs are planned.",
-    "The 26.4 file has 428 downloads at check time; capybaras overlap Clutter: Bestiary."
+    "The exact artifact is named 0.3.0-beta even though CurseForge labels its file type Release; treat it as Beta.",
+    "Raccoon and owl behaviors are explicitly WIP. The author documents penguins and owls as the only species with sounds so far.",
+    "Raccoons may leave chests stuck open until a world reload or chest replacement.",
+    "The 26.4 file had 428 downloads at research time; adoption is only a weak signal and does not replace testing.",
+    "Capybara overlap with Clutter: Bestiary; compare both on separate fresh worlds before choosing."
   ],
-  "vanilla_plus_fit": "medium",
+  "vanilla_plus_fit": "medium_candidate_fit_realistic_wildlife",
   "decision": "possible",
-  "priority": "optional",
+  "priority": "medium",
   "inclusion_type": "candidate",
   "dependencies": [],
   "conflicts": [],
@@ -43,7 +45,7 @@
   },
   "compatibility": {
     "minecraft_target": "26.4",
-    "current_status": "verified_release_file",
+    "current_status": "verified_beta_file",
     "selected_loader": "Fabric",
     "verified_file": {
       "minecraft_version": "26.4",
@@ -56,7 +58,7 @@
       "source_url": "https://www.curseforge.com/minecraft/mc-mods/ambient-creatures/files/10146660",
       "checked_on": "2026-12-16"
     },
-    "notes": "Exact Fabric 26.4 file 10146660, 867.3 KB, 428 downloads at check time. CurseForge file type is Release, but the artifact is explicitly named 0.3.0-beta and should be treated as Beta for maturity."
+    "notes": "Exact Fabric 26.4 artifact 0.3.0-beta, file 10146660, 867.3 KB, 428 downloads at research time. CurseForge labels the file type Release, but the artifact is explicitly Beta-named. Detailed Modrinth species guide lists capybara, penguin, raccoon and owl despite a stale three-mob header; raccoon/owl WIP, penguins/owls currently have sounds, and raccoon chest behavior can leave a chest stuck open. No required dependencies listed."
   },
   "environment": "client & server",
   "multiplayer": "Server and all clients need the mod for its mobs. Project metadata labels Client & Server; no dependencies are listed.",
@@ -86,19 +88,19 @@
       "type": "official_project_page",
       "url": "https://www.curseforge.com/minecraft/mc-mods/ambient-creatures",
       "checked_on": "2026-12-16",
-      "claim": "Official project identity, feature description, environment and license."
+      "claim": "Official project page identity, license, loader and supported environment."
     },
     {
-      "type": "official_file_page",
+      "type": "official_26_4_file_page",
       "url": "https://www.curseforge.com/minecraft/mc-mods/ambient-creatures/files/10146660",
       "checked_on": "2026-12-16",
-      "claim": "Exact Fabric 26.4 Beta file 0.3.0-beta, file ID 10146660."
+      "claim": "Exact Fabric 26.4 file 0.3.0-beta, file 10146660; CurseForge labels file type Release."
     },
     {
-      "type": "official_species_description",
-      "url": "https://www.curseforge.com/minecraft/mc-mods/ambient-creatures",
+      "type": "official_species_guide",
+      "url": "https://modrinth.com/project/ambient-creatures",
       "checked_on": "2026-12-16",
-      "claim": "Author documents capybara taming, penguin behavior and raccoon WIP; only penguins currently make sounds."
+      "claim": "Author's detailed species guide lists capybara, penguin, raccoon and owl; raccoon/owl WIP, only penguins/owls have sounds, and raccoon chest behavior has a known issue."
     },
     {
       "type": "official_dependency_page",
@@ -110,5 +112,5 @@
   "research_status": "current",
   "last_updated": "2026-12-16",
   "owner_selection": "research_candidate",
-  "proposed_role": "research_only"
+  "proposed_role": "fallback_realistic_wildlife_test_candidate"
 }
