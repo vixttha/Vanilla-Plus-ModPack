@@ -1,6 +1,6 @@
 # Possible Mods
 
-All 67 catalog records remain in the Possible decision state (55 mod projects and 12 dependency/library records). New research roles are tracked separately and do not change the proposed core. Seven are selected for the proposed core, two are optional candidates and one is under investigation. Proposed selection is not Confirmed, installed or combined-tested.
+All 69 catalog records remain in the Possible decision state (56 mod projects and 13 dependency/library records). New research roles are tracked separately and do not change the proposed core. Seven are selected for the proposed core, two are optional candidates and one is under investigation. Proposed selection is not Confirmed, installed or combined-tested.
 
 - **MOD-000001 — Xaero's Minimap** — Proposed core; Fabric 26.4 Release 26.6.4. [Official project page](https://www.curseforge.com/minecraft/mc-mods/xaeros-minimap)
 - **MOD-000002 — Xaero's World Map** — Proposed core; Fabric 26.4 Release 1.47.5. [Official project page](https://www.curseforge.com/minecraft/mc-mods/xaeros-world-map)
@@ -79,3 +79,6 @@ All 67 catalog records remain in the Possible decision state (55 mod projects an
 - **MOD-000065 — Pet Companions** — Full companion progression; Fabric 26.4 Release 1.3.0, file 10148691. Optional isolated test only: levels, guild, expeditions, bonuses and new structures. [Official project page](https://www.curseforge.com/minecraft/mc-mods/pet-companions)
 - **MOD-000066 — [CMSJ] Pets** — Fabric 26.4 Beta 1.0.0; exact file ID pending. Author states singleplayer-only testing; dedicated servers and multiplayer are untested. [Official project page](https://www.curseforge.com/minecraft/mc-mods/cmsj-pets)
 - **MOD-000067 — Architectury API** — Dependency-only; Fabric 26.4 Release 23.2.3, file 10305251. Required by MOD-000062 Clutter: Bestiary. [Official project page](https://www.curseforge.com/minecraft/mc-mods/architectury-api)
+
+- **MOD-000068 — Mochi Pets** — Possible / blocked single-species companion progression; Fabric 26.4 Release 0.34.2+26.4, Modrinth version ID `6dqcgr9r`; requires MOD-000069 GeckoLib 5.6-alpha-1 (Fabric 26.4 Alpha). All Rights Reserved; distribution permission unresolved. [Official project page](https://modrinth.com/mod/adorable-mochi-pets)
+- **MOD-000069 — GeckoLib** — Possible / dependency-only; Fabric 26.4 Alpha 5.6-alpha-1, CurseForge file 10186760; no stable 26.4 Fabric file found. [Official project page](https://www.curseforge.com/minecraft/mc-mods/geckolib)

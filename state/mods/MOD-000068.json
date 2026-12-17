@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "id": "MOD-000068",
+  "name": "Mochi Pets",
+  "aliases": [
+    "Adorable Mochi Pets"
+  ],
+  "author": "conftag",
+  "project_url": "https://modrinth.com/mod/adorable-mochi-pets",
+  "modrinth_project_id": "s9yDUMze",
+  "categories": [
+    "CAT-037",
+    "CAT-026",
+    "CAT-017",
+    "CAT-022",
+    "CAT-010",
+    "CAT-006",
+    "CAT-007"
+  ],
+  "desired_features": [
+    "FEAT-018"
+  ],
+  "purpose": "A deep single-species companion experience built around a tameable red-panda-like Mochi with personality, bonding, levels, abilities, home behavior, commands and recovery.",
+  "benefits": [
+    "A distinctive companion with 24 colour morphs, five personalities, breeding, home/bed behavior, treats, bonding, animations and a command wheel.",
+    "Progression includes levels 1–30, combat abilities, guarding, recovery and configurable ability toggles.",
+    "Exact Minecraft 26.4 Fabric Release 0.34.2+26.4 is listed with Modrinth version ID 6dqcgr9r; client and server are supported."
+  ],
+  "risks": [
+    "High power budget: dragon/dolphin/raven/phantom/allay forms, flight, combat skills, ore sensing, whole-vein mining, whole-tree harvesting and a 54-slot backpack.",
+    "Mining/woodcutting and backpack features overlap proposed All-in-One VeinMiner & TreeFeller (MOD-000013) and Traveler's Backpack (MOD-000018); test whether abilities can be disabled cleanly.",
+    "The 26.4 build is 0.34.2+26.4; the newer 0.34.3 changelog surfaced for 26.1.2, not 26.4, so do not assume the newest multiplayer fixes are present in the 26.4 file.",
+    "Requires Fabric API and GeckoLib. The verified Fabric 26.4 GeckoLib file is 5.6-alpha-1 (MOD-000069), an Alpha build; no stable 26.4 Fabric GeckoLib file was found in this pass.",
+    "All Rights Reserved; no explicit modpack redistribution permission was located in the reviewed Modrinth project material. Permission must be resolved before distribution.",
+    "Its single custom pet is a different design from Pet Companions' broad vanilla-mob roster; the two systems should not be combined."
+  ],
+  "vanilla_plus_fit": "conditional_high_rpg_candidate",
+  "decision": "possible",
+  "priority": "medium",
+  "inclusion_type": "candidate",
+  "dependencies": [
+    "MOD-000069"
+  ],
+  "conflicts": [],
+  "overlaps": [
+    "MOD-000013",
+    "MOD-000018",
+    "MOD-000065"
+  ],
+  "alternatives": [
+    "MOD-000065"
+  ],
+  "configuration": {
+    "status": "not_selected",
+    "notes": "Research only. No configuration or installation approved. Ability toggles must be reviewed before any test profile is created."
+  },
+  "compatibility": {
+    "minecraft_target": "26.4",
+    "current_status": "verified_release_file",
+    "selected_loader": "Fabric",
+    "verified_file": {
+      "minecraft_version": "26.4",
+      "loader": "Fabric",
+      "version": "0.34.2+26.4",
+      "version_id": "6dqcgr9r",
+      "release_maturity": "release",
+      "source_url": "https://modrinth.com/mod/adorable-mochi-pets/version/6dqcgr9r",
+      "checked_on": "2026-12-16"
+    },
+    "notes": "Exact Modrinth version 0.34.2+26.4 is Release for Fabric, client and server. Requires Fabric API and GeckoLib. GeckoLib 5.6-alpha-1 is the only exact Fabric 26.4 GeckoLib file found; dependency maturity blocks this candidate pending a stable dependency or explicit owner tolerance for Alpha."
+  },
+  "environment": "client & server",
+  "multiplayer": "Client and server supported. Exact 26.4 build is 0.34.2; test persistence, one-pet limits, dimension transitions, ownership, item handling and server/client sync. Newer 0.34.3 fixes were not verified for 26.4.",
+  "performance": {
+    "status": "not_measured"
+  },
+  "world_safety": {
+    "status": "not_tested"
+  },
+  "licensing": {
+    "status": "source_license_recorded_distribution_review_required",
+    "source": "Modrinth project page",
+    "project_license": "All Rights Reserved",
+    "checked_on": "2026-12-16",
+    "distribution_note": "All Rights Reserved. No explicit modpack distribution permission was located in the reviewed source; do not assume permission or rehost the JAR."
+  },
+  "installation": {
+    "status": "not_installed"
+  },
+  "testing": {
+    "status": "not_tested",
+    "combined_runtime": false,
+    "public_multiplayer": false
+  },
+  "evidence": [
+    {
+      "type": "official_project_page",
+      "url": "https://modrinth.com/mod/adorable-mochi-pets",
+      "checked_on": "2026-12-16",
+      "claim": "Official project page reviewed for feature set, Fabric/client-server support, dependencies and license."
+    },
+    {
+      "type": "official_26_4_release_page",
+      "url": "https://modrinth.com/mod/adorable-mochi-pets/version/6dqcgr9r",
+      "checked_on": "2026-12-16",
+      "claim": "Exact Fabric 26.4 Release 0.34.2+26.4; Modrinth version ID 6dqcgr9r."
+    },
+    {
+      "type": "official_dependency_and_setup_notes",
+      "url": "https://modrinth.com/project/adorable-mochi-pets",
+      "checked_on": "2026-12-16",
+      "claim": "Project setup notes require Fabric API and GeckoLib; Mod Menu and Jade are optional."
+    }
+  ],
+  "research_status": "blocked",
+  "last_updated": "2026-12-16",
+  "owner_selection": "research_candidate",
+  "proposed_role": "blocked_alternative_single_species_companion_test_candidate"
+}

@@ -13,12 +13,14 @@
   "desired_features": [
     "FEAT-018"
   ],
-  "purpose": "Pet safety: portal following, low-health protection and pet-friendly-fire rule.",
+  "purpose": "Pet-safety support layer for a progression-based companion system: portal following, recovery from imminent chunk unload, low-health retreat/teleport and pet-friendly-fire controls.",
   "benefits": [
     "Vanilla-friendly pet reliability improvements."
   ],
   "risks": [
-    "Some configuration options require Kiwi and/or Cloth Config; test pet teleporting and chunk unloading."
+    "Some configuration options require Kiwi and/or Cloth Config; test pet teleporting and chunk unloading.",
+    "All Rights Reserved; no explicit modpack distribution permission was located in the reviewed project page. Resolve permission before including it in a distributed pack.",
+    "Its teleport, follow, low-health and friendly-fire logic may overlap Pet Companions; combined behavior must be tested rather than assumed."
   ],
   "vanilla_plus_fit": "high_candidate_fit",
   "decision": "possible",
@@ -47,7 +49,7 @@
       "source_url": "https://www.curseforge.com/minecraft/mc-mods/companion-fabric/files/10154238",
       "checked_on": "2026-12-16"
     },
-    "notes": "Exact Fabric 26.4 Release file recorded."
+    "notes": "Exact Fabric 26.4 Release 26.4.0, file 10154238. Kiwi and Cloth Config are optional configuration helpers. Test separately, then with Pet Companions; do not assume its pet recovery logic composes safely."
   },
   "environment": "client & server",
   "multiplayer": "Follow project client/server instructions; verify dependencies before installation.",
@@ -94,5 +96,5 @@
   "research_status": "current",
   "last_updated": "2026-12-16",
   "owner_selection": "research_candidate",
-  "proposed_role": "research_only"
+  "proposed_role": "optional_pet_safety_support_layer_test_candidate"
 }

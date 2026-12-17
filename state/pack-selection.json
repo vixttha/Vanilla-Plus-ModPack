@@ -220,7 +220,9 @@
       "MOD-000064",
       "MOD-000065",
       "MOD-000066",
-      "MOD-000067"
+      "MOD-000067",
+      "MOD-000068",
+      "MOD-000069"
     ],
     "categories": [
       "inventory management",
@@ -244,8 +246,35 @@
       "additional vanilla-style mobs and wildlife",
       "tameable species and pet safety",
       "biome-appropriate creature ecology",
-      "hostile mob variants and encounter balance"
+      "hostile mob variants and encounter balance",
+      "full companion progression",
+      "companion training and unlocks",
+      "single-species companion progression",
+      "realistic wildlife and fantasy mob balance",
+      "pet progression dependency closure"
     ],
-    "notes": "All 52 research-scope records (MOD-000016–MOD-000067) remain Possible, including 41 mod projects and 11 dependency/library records. SHORTLIST.md is advisory only. The seven-mod proposed core, two optional candidates and one investigation candidate are unchanged. No installation or profile changes authorized."
+    "notes": "All 54 research-scope records (MOD-000016–MOD-000069) remain Possible, including 42 mod projects and 12 dependency/library records. The owner selected full companion progression and a balanced mixture of realistic wildlife and Minecraft-style fantasy creatures; these are design directions, not individual mod selections. Pet Companions is the primary full-system test candidate. Mochi Pets is blocked by GeckoLib 26.4 Alpha maturity and unresolved distribution permission. The seven-mod proposed core, two optional candidates and one investigation candidate remain unchanged. No installation, profile change or main merge authorized."
+  },
+  "owner_direction": {
+    "pet_system": {
+      "status": "owner_selected_design_direction",
+      "choice": "full_companion_progression",
+      "boundary": "RPG progression is welcome, but companion power must not push the overall game too far from balanced Minecraft survival, exploration, combat, resource gathering, travel or economy.",
+      "required_experience": [
+        "companion unlocks",
+        "levels and training",
+        "species identity and meaningful abilities",
+        "commands and naming",
+        "care, persistence and recovery",
+        "multiplayer-safe ownership"
+      ],
+      "selection_note": "This approves the feature direction, not Pet Companions, Mochi Pets or any other individual mod."
+    },
+    "additional_mobs": {
+      "status": "owner_selected_design_direction",
+      "choice": "balanced_mixture_of_realistic_wildlife_and_minecraft_style_fantasy_creatures",
+      "boundary": "Use both believable wildlife and imaginative vanilla-like creatures, with biome-appropriate ecology and restrained hostile density.",
+      "selection_note": "This approves the content direction, not any individual mob mod."
+    }
   }
 }

@@ -16,20 +16,25 @@
   "desired_features": [
     "FEAT-018"
   ],
-  "purpose": "Provide a full companion progression and management system for vanilla mobs.",
+  "purpose": "Full companion progression and management for vanilla mobs: unlock challenges, levels, training, species-specific talents, a limited retinue, expeditions, guild progression and sanctuaries.",
   "benefits": [
-    "Dedicated menu, naming, follow/close behavior, passive/defend/aggressive modes, healing, recovery and sanctuaries.",
-    "Companions level from 1 to 100, unlock through challenges and provide species-specific bonuses; supports a two-companion retinue and guild storage.",
-    "Author explicitly permits inclusion in modpacks distributed through CurseForge or Modrinth."
+    "Companions are recognizable vanilla mobs with their own movement and animations; each has an unlock challenge and species-specific bonus.",
+    "Companions level from 1 to 100, pass ten-level seals with item/XP tributes and companion-specific tasks, and develop vitality, strength and gift talents through training.",
+    "The retinue holds two companions, with one summoned at a time; additional companions rest in guild storage.",
+    "Expeditions, daily orders, guild ranks, guild villages, sanctuaries and companion lending provide a substantial optional RPG progression loop.",
+    "The author explicitly permits modpack inclusion when distributed through CurseForge or Modrinth; do not re-upload the JAR elsewhere."
   ],
   "risks": [
-    "Guild ranks, expeditions, bonuses, new guild villages and 1–100 leveling make it much more RPG-like than a light Vanilla+ pet system.",
-    "Some bonuses are powerful (ore smelting, villager discounts, reach increases, combat and protection bonuses); no full balancing review has been performed.",
-    "Exact 26.4 file is new (92 downloads at check time), 12.2 MB; the project's requirements section still says 26.3/26.2 although a separate 26.4 Release file exists."
+    "The companion roster includes powerful hostile/late-game mobs such as Warden, Enderman, Wither Skeleton, Ghast and Piglin Brute; their unlock gates and bonuses need adversarial balance testing.",
+    "Some bonuses affect mining, combat, fire/lava safety, villager prices, reach, exploration and resource collection; measure whether they bypass core survival progression.",
+    "Guild villages, daily orders, expeditions, ranks and sanctuaries add a substantial RPG side-system; test whether it feels coherent rather than intrusive.",
+    "The exact 26.4 Fabric Release file is listed as 1.3.0, file 10148691. The project requirements paragraph still lists 26.3/26.2, so verify the 26.4 file in CurseForge App and on a clean dedicated server.",
+    "The documented companion roster is vanilla mobs; custom species from Clutter: Bestiary or Ambient Creatures are not proven to integrate.",
+    "All Rights Reserved; modpack inclusion is explicitly permitted only through CurseForge or Modrinth. Do not rehost the JAR elsewhere."
   ],
-  "vanilla_plus_fit": "medium",
+  "vanilla_plus_fit": "medium_candidate_fit_full_rpg_direction",
   "decision": "possible",
-  "priority": "optional",
+  "priority": "high",
   "inclusion_type": "candidate",
   "dependencies": [],
   "conflicts": [],
@@ -58,10 +63,10 @@
       "source_url": "https://www.curseforge.com/minecraft/mc-mods/pet-companions/files/10148691",
       "checked_on": "2026-12-16"
     },
-    "notes": "Exact Fabric 26.4 Release 1.3.0, file 10148691, 12.2 MB, 92 downloads at check time. Fabric API is required. The project requirements paragraph still lists 26.3/26.2, so verify the 26.4 file in CurseForge App and test dedicated-server behavior."
+    "notes": "Exact Fabric 26.4 Release 1.3.0, file 10148691, 12.2 MB. Fabric API is required and already exists in runtime_foundation. The page lists a 26.4 release but its requirements paragraph still names 26.3/26.2; reconcile that documentation mismatch in CurseForge App before runtime testing. Combined compatibility remains untested."
   },
   "environment": "client & server",
-  "multiplayer": "Client and server are supported; author documents dedicated-server play, per-player persistence and server game rules. Fabric API is required and is already in runtime_foundation.",
+  "multiplayer": "Client and server required. Author documents singleplayer, LAN and dedicated-server support, per-player saved companions/levels/unlocks, and a guild-mode game rule. Test with two clients and server restarts; do not infer combined-mod compatibility.",
   "performance": {
     "status": "not_measured"
   },
@@ -112,5 +117,5 @@
   "research_status": "current",
   "last_updated": "2026-12-16",
   "owner_selection": "research_candidate",
-  "proposed_role": "research_only"
+  "proposed_role": "primary_full_companion_progression_test_candidate"
 }

@@ -2,8 +2,8 @@
   "id": "FEAT-018",
   "slug": "pets-companion-management-and-animal-husbandry",
   "title": "Pets, companion management and animal husbandry",
-  "owner_status": "requested",
-  "description": "Research a balanced pet experience spanning pet safety, tameable wildlife, commands, healing, recovery and optional companion progression. Preserve recognizable vanilla behavior and avoid turning pets into an overpowered second combat/progression system.",
+  "owner_status": "approved",
+  "description": "A full companion-progression experience is an owner-selected direction. Companions may be unlocked, named, trained and leveled, with species-specific roles, meaningful abilities, commands, care, recovery and persistent progression. RPG depth is welcome, but companion power must not trivialize survival, exploration, combat, gathering, storage, travel or the economy.",
   "categories": [
     "CAT-026",
     "CAT-013",
@@ -16,18 +16,26 @@
     "MOD-000063",
     "MOD-000064",
     "MOD-000065",
-    "MOD-000066"
+    "MOD-000066",
+    "MOD-000068"
   ],
   "acceptance": [
-    "Separate lightweight pet safety and species-specific taming from full companion progression systems.",
-    "Prefer naming, Follow/Stay/Sit, feeding, healing and safe recovery over powerful combat skills, hostile-mob armies, ride-anything upgrades or passive item production.",
-    "Select at most one full pet-management system; do not assume compatibility with Companion or wildlife mods without testing.",
-    "Verify exact 26.4 files, dependencies, server authority, persistence, death/recovery and multiplayer behavior."
+    "Full companion progression is intended, not merely pet-safety quality of life.",
+    "Prefer species identity, unlock challenges, levels/training, commands, naming, care, recovery and persistent progression.",
+    "Prefer a limited active roster over an uncontrolled army; verify active limits, storage, recall, dismissal and multiplayer ownership.",
+    "Abilities may be strong, but must not trivialize survival, exploration, combat, resource gathering, travel, storage or the economy.",
+    "No passive infinite resource generation, effortless whole-vein/tree gathering, unrestricted flight or permanent high-power combat advantage without deliberate balance review.",
+    "Test whether pet systems support custom creatures from selected wildlife mods; do not assume compatibility from vanilla-mob support.",
+    "Select at most one primary progression system. Test Companion as a possible safety layer separately and combine only after explicit interaction testing.",
+    "Verify exact 26.4 files, dependency maturity, client/server authority, persistence, death/recovery, multiplayer, performance and distribution permission."
   ],
   "open_questions": [
-    "Should the default experience remain lightweight (vanilla taming plus pet safety and a few tameable species), or include a full companion progression system?",
-    "Does Pet Companions' guild, leveling and bonus structure feel too RPG-heavy?",
-    "Does Companion protect Clutter: Bestiary's tameable creatures, or only supported vanilla pets?",
-    "Which pet behaviors are essential: follow/stay/sit, home behavior, recall, feeding, healing, storage or recovery?"
+    "Should companion progression primarily cover vanilla mobs, custom wildlife, or both?",
+    "Is Pet Companions' two-member retinue (one active at a time) the right player-facing limit?",
+    "Which progression loops are desirable: unlock challenges, levels, training, guild ranks, expeditions, sanctuary/home behavior, or a smaller subset?",
+    "Which companion bonuses are acceptable, and which would trivialize mining, combat, travel, gathering or trading?",
+    "Should companions be permanently lost or recover after a cooldown?",
+    "Can Companion's pet-protection behaviors coexist with Pet Companions without duplicate teleport/follow/damage logic?",
+    "Can custom species from Clutter: Bestiary or Ambient Creatures become true companions?"
   ]
 }

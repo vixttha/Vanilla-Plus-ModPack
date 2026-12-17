@@ -6,7 +6,7 @@
 
 ## Pack identity
 
-Vanilla Plus should feel like Minecraft with thoughtful additions that could plausibly belong in the base game. Favor useful quality-of-life, modest survival improvements, biome-appropriate wildlife, meaningful pets and additive exploration. Avoid large progression systems, excessive storage, automation chains, unrelated fantasy rosters and combat power creep.
+Vanilla Plus should remain recognizably Minecraft, but it may include a deliberate RPG layer—especially for companion progression, exploration and creature discovery. Favor coherent systems with meaningful depth. Avoid progression that trivializes survival, unlimited pet armies, excessive storage/automation, unrelated fantasy rosters and uncontrolled combat power creep. The creature roster should balance believable wildlife with imaginative Minecraft-style creatures.
 
 ## Recommended first-test shortlist
 
@@ -17,9 +17,9 @@ These are the additions I recommend evaluating first, not installing blindly.
 | Inventory | **MOD-000045 Mouse Wheelie** | Lightweight client-side sorting and item-transfer conveniences; less intrusive than a full inventory suite. | Test keybinds and public-server rules. |
 | Backpacks | **MOD-000018 Traveler's Backpack** | Wearable storage with configurable abilities/upgrades; author permits private and public modpacks. | Test a storage-focused config, capacity, recipes, death behavior and persistence. |
 | Farming | **MOD-000047 RightClickHarvest** | Small crop-harvesting convenience rather than a new farming economy. | Requires JamLib and server installation; test replanting/tool rules. |
-| Pet safety | **MOD-000028 Companion** | Lightweight pet-safety candidate that improves familiar vanilla pet reliability without an RPG progression tree. | Verify exact behaviors and whether it supports modded tameable species. |
+| Pet progression | **MOD-000065 Pet Companions** | Primary full companion-progression candidate: unlock challenges, levels, species talents, training, retinue, expeditions and guild/sanctuary progression. | Verify exact 26.4 file in CurseForge App, server behavior, strong late-game bonuses and the page's version-requirement discrepancy. |
 | Mob Vote content | **MOD-000060 Friends&Foes** | The strongest recognizable Minecraft-style mob expansion: restores forgotten Mob Vote concepts and adds related vanilla-like features. | Includes hostile encounters/structures; check spawn balance and CC BY-NC-ND noncommercial conditions. |
-| Wildlife | **MOD-000063 Ambient Creatures** *or* **MOD-000062 Clutter: Bestiary** | Ambient Creatures is the smaller realistic option; Clutter adds a much larger species roster and more tameable animals. | Do not stack them initially; both have early 26.4 builds and distinct maturity/content risks. |
+| Wildlife | **MOD-000062 Clutter: Bestiary** and **MOD-000063 Ambient Creatures** | Compare a broad real-and-fantasy bestiary with a smaller realistic wildlife roster to achieve the requested mixture. | Test separately first; avoid duplicate species and excessive spawn density. Ambient Creatures is Beta-labelled and has WIP behaviors. |
 | Exploration | **MOD-000030 Repurposed Structures** | Adds reasons to explore while preserving familiar structure language. | Server-side world generation; new structures appear in new chunks. |
 | Decoration | **MOD-000021 BetterDeco** | The clearest restrained furniture/decoration fit in the current catalog. | Review palette, recipe costs, block count and survival balance. |
 
@@ -40,38 +40,48 @@ These are the additions I recommend evaluating first, not installing blindly.
 | **MOD-000008 Experience Skills** | Retain as the previously owner-approved optional experiment. | Beta and changes vanilla progression; do not include without a separate balance test. |
 | **MOD-000007 Player Profiles** | Retain as the existing investigation candidate. | Persistence, privacy, server requirements and low early adoption remain unresolved. |
 
-## Pet-system recommendation
+## Pet-system recommendation — full companion progression
 
-The pet requirement needs a deliberate choice between lightweight animal care and a full companion progression system.
+The owner has selected **B — full companion progression**. This is an approved design direction, not approval of a specific mod.
 
-### Preferred Vanilla+ direction
+### Primary candidate: Pet Companions (MOD-000065)
 
-- Keep vanilla wolves, cats, parrots and mounts as the baseline.
-- Test **Companion (MOD-000028)** for pet safety and recovery.
-- Add one carefully chosen wildlife mod if it provides tameable animals that fit the world.
-- Prefer naming, Follow/Stay/Sit, feeding, healing, safe recovery and home behavior. Avoid automatic resource production, hostile-mob armies and high-power combat skills.
+This is the first system to evaluate. It turns vanilla mobs into a progression roster:
+- Individual unlock challenges and advancement tracking.
+- Companion levels 1–100, ten-level seals, item/XP tributes and companion-specific tasks.
+- Species talents for vitality, strength and gifts, with training focus.
+- A two-member retinue with one companion summoned at a time; additional companions use guild storage.
+- Expeditions to explored areas, daily orders, guild ranks, guild villages and sanctuaries.
+- Passive, defend and aggressive modes, naming, recovery and per-player persistence.
 
-This is the best Vanilla+ direction, but Companion is not a full pet-management UI.
+The 26.4 Fabric Release is 1.3.0, file 10148691. The official page lists the 26.4 release but its requirements paragraph still mentions 26.3/26.2; verify the actual file in CurseForge App before testing. The author documents dedicated-server support and permits modpack inclusion through CurseForge or Modrinth, but does not permit re-uploading the JAR. [Official Pet Companions page](https://www.curseforge.com/minecraft/mc-mods/pet-companions).
 
-### Full pet-system alternative
+**Balance gates:** test Warden, Enderman, Wither Skeleton, Ghast, Piglin Brute, Blaze, Villager, Allay and Silverfish bonuses; measure combat, mining, travel, resource and economy effects. The goal is meaningful progression, not a pet that removes the need to play the game. Custom wildlife integration is unproven.
 
-**Pet Companions (MOD-000065)** is the strongest full system worth testing separately. It provides a companion menu, naming, follow/close behavior, passive/defend/aggressive modes, recovery, levels, species bonuses, expeditions, guild ranks, retinue, storage and sanctuaries. Its 26.4 Fabric Release is file 10148691 (12.2 MB; 92 downloads at check time). Some bonuses are powerful (ore smelting, villager discounts, reach increases and combat abilities), and the guild/leveling loop is more RPG-like than the intended pack. The author explicitly permits modpack inclusion through CurseForge or Modrinth; do not rehost the JAR elsewhere.
+### Supporting safety candidate: Companion (MOD-000028)
 
-Test it in a separate profile. Do not assume it manages Clutter's or Ambient Creatures' custom animals; its documented companion roster is vanilla mobs.
+This adds pet-safety behavior rather than a progression tree. Test portal following, chunk-unload recovery, low-health retreat and friendly fire alone, then test with Pet Companions. Both mods can affect pet movement/recovery. All Rights Reserved; explicit modpack distribution permission was not located in the reviewed source.
 
-### Pet systems not recommended for default
+### Alternative: Mochi Pets (MOD-000068) — blocked
 
-- **Tame Every Mob (MOD-000064):** too broad. It makes hostile and powerful mobs tameable and adds ride-anything upgrades, pet armor, combat abilities, Mob Pockets and recall. All Rights Reserved; no explicit modpack permission was located.
-- **[CMSJ] Pets (MOD-000066):** not eligible for multiplayer consideration yet. The author labels it Beta and explicitly says only singleplayer testing has been performed. It also adds over 60 pets, skill trees, resource production and powerful mounts.
+Mochi Pets is a different model: one distinctive red-panda-like companion with personality, breeding, a home, bonding, levels 1–30, commands and abilities. Its 26.4 Fabric Release is 0.34.2+26.4, Modrinth version ID `6dqcgr9r`. It also adds flight/morph forms, combat abilities, ore sensing, whole-vein/whole-tree mining and a 54-slot backpack. Those powers overlap MOD-000013 and MOD-000018. More importantly, it requires GeckoLib, whose exact Fabric 26.4 file is Alpha 5.6-alpha-1 (MOD-000069); its All Rights Reserved license also has no explicit modpack permission in the reviewed source. Do not test until dependency maturity and distribution rights are resolved. [Official Mochi Pets page](https://modrinth.com/mod/adorable-mochi-pets).
 
-## Extra-mob recommendation
+### Other pet alternatives
 
-The best first comparison is **Friends&Foes plus one wildlife mod**.
+- **Tame Every Mob (MOD-000064):** keep as a secondary alternative, not an automatic rejection for being RPG-like. It allows hostile/powerful mob taming, ride upgrades, equipment, storage pockets and recall; its scope is broad and All Rights Reserved with no explicit modpack permission located.
+- **[CMSJ] Pets (MOD-000066):** blocked from multiplayer testing; Beta and author says only singleplayer testing has been performed. Adds 60+ mobs, skill trees, item production and mounts.
+- **Pets Mod:** screened but not cataloged as a progression candidate because it is client-side cosmetic pet display, not a persistent server-authoritative companion system.
 
-- **Friends&Foes** supplies recognizable Mob Vote concepts and related structures. The author explicitly permits modpack use with credit/link back under CC BY-NC-ND 4.0. That license is noncommercial and no-derivatives; do not assume commercial distribution or permission to modify assets/code.
-- **Ambient Creatures** is the smaller wildlife option: capybara, penguin and raccoon. The capybara is tameable; raccoon behavior is WIP and only penguins currently make sounds.
-- **Clutter: Bestiary** is the larger alternative: more than 20 creatures, including tameable species, but it mixes real animals with magical/whimsical creatures and adds gameplay mechanics such as foraging, butterfly elytra templates and combat pets. The current 26.4 file is very new.
-- **Variants&Ventures** is a later optional layer for hostile variants. It is configurable and its author permits modpack use with credit/link back under CC BY-NC-ND 4.0, which remains noncommercial/no-derivatives.
+## Extra-mob recommendation — balanced realistic and fantasy mix
+
+The owner selected a balanced mixture of real-world wildlife and Minecraft-style/fantasy creatures. Test these layers separately:
+
+- **Friends&Foes (MOD-000060):** first Mob Vote/vanilla-like creature layer. 5.0.8, Fabric 26.4 Release file 10321930. Adds Copper Golem, Crab, Glare, Moobloom, Iceologer, Rascal, Tuff Golem, Wildfire, Illusioner and Zombie Horse, with related features. CC BY-NC-ND 4.0; author permits modpack use with credit/link back, subject to noncommercial/no-derivatives terms.
+- **Clutter: Bestiary (MOD-000062):** broad wildlife comparison, combining real animals with magical/whimsical species across dimensions; some creatures are tameable. 1.2.3 Fabric 26.4 Release file 10341614; requires Architectury API MOD-000067. Recent ecology fixes make this build worth testing, but measure spawn density and its added gameplay mechanics.
+- **Ambient Creatures (MOD-000063):** smaller realistic wildlife comparison: capybara, penguin and raccoon. 26.4 file 10146660 is named `0.3.0-beta` even though CurseForge labels its file type Release; raccoon behavior remains WIP and only penguins currently make sounds.
+- **Variants&Ventures (MOD-000061):** later hostile-variant layer, not part of the initial passive-wildlife comparison. 1.0.31 Fabric 26.4 Release file 10323075; configurable and no required library.
+
+Test Clutter and Ambient Creatures separately before considering both. Capybara/penguin overlap and combined spawn density need review. Then combine Friends&Foes with the chosen wildlife layer. Add Variants&Ventures only after the baseline mob mix passes.
 
 ## Reason for retaining or excluding every cataloged mod project
 
@@ -106,7 +116,7 @@ The best first comparison is **Friends&Foes plus one wildlife mod**.
 | MOD-000025 | Croptopia | Not shortlisted | Hundreds of food/crop additions are a content overhaul, not a small Vanilla+ farming improvement; exact file evidence also needs refresh. |
 | MOD-000026 | Farming for Blockheads | Not shortlisted | Market, feeding troughs and automation introduce a larger farming/economy system; requires Balm. |
 | MOD-000027 | TONI's Farming Expansion | Not shortlisted | Watering, sprinklers, grow lamps and harvesters are an automation suite; very new and low adoption. |
-| MOD-000028 | Companion (Fabric) | Shortlist | Best lightweight pet-safety candidate; verify portal, low-health and friendly-fire behavior, including support for modded tameable species. |
+| MOD-000028 | Companion (Fabric) | Supporting pet-safety test candidate | Complements the progression system with portal/recovery/friendly-fire protections, but overlaps Pet Companions movement logic and has unresolved modpack permission. |
 | MOD-000029 | Mob Breeder | Not shortlisted | 26.4 file is Beta and automates animal breeding; risks mob-cap and survival-balance issues. |
 | MOD-000030 | Repurposed Structures | Shortlist | Additive structure variety preserves the familiar world; server-side and new structures generate in new chunks. |
 | MOD-000031 | ReTerraForged: From the Ashes | Not shortlisted | Full terrain/world-generation overhaul; new-world-only and creates upgrade/preset compatibility concerns. |
@@ -132,11 +142,13 @@ The best first comparison is **Friends&Foes plus one wildlife mod**.
 | MOD-000051 | Sound Physics Remastered | Not shortlisted | Exact 26.4 Fabric file is Beta; hold until a Release and voice-chat/server testing exist. |
 | MOD-000060 | Friends&Foes | Shortlist | Strongest recognizable vanilla-like Mob Vote expansion; includes some hostile encounters, so test spawn and structure balance. |
 | MOD-000061 | Variants&Ventures | Optional later layer | Good configurable enemy-variant layer, but increases combat pressure; do not add before the base mob set is stable. |
-| MOD-000062 | Clutter: Bestiary | Optional wildlife alternative | Broadest species roster and several tameable animals, but includes magical/whimsical creatures and new gameplay mechanics; exact 26.4 file has only 43 downloads at check time. |
-| MOD-000063 | Ambient Creatures | Optional wildlife alternative | More restrained animal roster, including a tameable capybara, but the 26.4 file is beta-labelled, raccoon behavior is WIP and only penguins currently make sounds. |
-| MOD-000064 | Tame Every Mob | Not shortlisted | Too powerful for default: hostile-mob taming, ride-anything upgrades, combat duplicates and pet storage; All Rights Reserved. |
-| MOD-000065 | Pet Companions | Optional full-system test | Closest complete pet-management system, but guild ranks, levels, bonuses and guild villages push it toward RPG; test separately. |
-| MOD-000066 | [CMSJ] Pets | Not shortlisted | Beta and singleplayer-only tested; dedicated-server/multiplayer behavior is unverified, with high-power pet abilities. |
+| MOD-000062 | Clutter: Bestiary | Primary broad-wildlife comparison | Best single package for a mixture of realistic and magical wildlife; includes tameable species and mechanics, so inspect balance, spawn density and required Architectury API. |
+| MOD-000063 | Ambient Creatures | Realistic-wildlife comparison | Smaller, more grounded roster with tameable capybara; 26.4 file is beta-labelled, raccoon behavior is WIP and only penguins currently make sounds. Compare with Clutter rather than blindly stacking. |
+| MOD-000064 | Tame Every Mob | Secondary alternative only | Not rejected for RPG depth; held back because hostile-mob taming, ride-anything upgrades, equipment and pet storage create a very broad power budget. All Rights Reserved; distribution permission unresolved. |
+| MOD-000065 | Pet Companions | Primary full-system test candidate | Best match for the owner's selected progression direction: unlocks, levels, training, species talents, limited retinue, expeditions and guild progression. Test strong late-game bonuses and 26.4 requirements-page discrepancy. |
+| MOD-000066 | [CMSJ] Pets | Blocked for multiplayer | Beta and singleplayer-only tested; dedicated-server/multiplayer behavior is unverified, with high-power pet abilities. |
+
+| MOD-000068 | Mochi Pets | Blocked alternative | Strong single-species progression but flight, combat, whole-vein/tree mining and a 54-slot backpack exceed the desired power budget; GeckoLib is Alpha on 26.4 and distribution permission is unresolved. |
 
 ## Dependency-only records
 
@@ -156,6 +168,7 @@ These are not independent gameplay features. Include only when a shortlisted mod
 | MOD-000058 | Forge Config API Port | Traveler's Backpack is selected | Required compatibility library for the preferred backpack. |
 | MOD-000059 | TCDCommons API | Better Statistics Screen is selected | Required by the owner-selected stats mod; custom license limits binary inclusion to CurseForge/Modrinth-hosted packs. |
 | MOD-000067 | Architectury API | Clutter: Bestiary is selected | Required library for Clutter: Bestiary; Trinkets is optional. |
+| MOD-000069 | GeckoLib | Mochi Pets is reconsidered after its blocker clears | Required animation library; the only exact Fabric 26.4 file found is Alpha 5.6-alpha-1. |
 
 Fabric API 0.169.4+26.4 is the canonical runtime foundation, not a gameplay mod record.
 

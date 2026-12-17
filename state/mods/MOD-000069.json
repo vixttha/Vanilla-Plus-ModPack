@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "id": "MOD-000069",
+  "name": "GeckoLib",
+  "aliases": [],
+  "author": "Gecko",
+  "project_url": "https://www.curseforge.com/minecraft/mc-mods/geckolib",
+  "curseforge_project_id": 388172,
+  "categories": [
+    "CAT-004"
+  ],
+  "desired_features": [],
+  "purpose": "Shared 3D animation and rendering library required by Mochi Pets.",
+  "benefits": [
+    "Mature and widely used animation library across Minecraft mod ecosystems.",
+    "Exact Fabric 26.4 file exists and satisfies the reported GeckoLib 5.5+ dependency version range."
+  ],
+  "risks": [
+    "The only exact Fabric 26.4 file found is 5.6-alpha-1, file 10186760, marked Alpha; no stable 26.4 Fabric file was found in this pass.",
+    "Include only if a selected mod requires it; it provides no standalone gameplay feature."
+  ],
+  "vanilla_plus_fit": "dependency_only",
+  "decision": "possible",
+  "priority": "dependency",
+  "inclusion_type": "dependency",
+  "dependencies": [],
+  "conflicts": [],
+  "overlaps": [],
+  "alternatives": [],
+  "configuration": {
+    "status": "not_selected",
+    "notes": "Dependency research only; do not install while Mochi Pets remains blocked."
+  },
+  "compatibility": {
+    "minecraft_target": "26.4",
+    "current_status": "verified_alpha_file",
+    "selected_loader": "Fabric",
+    "verified_file": {
+      "minecraft_version": "26.4",
+      "loader": "Fabric",
+      "version": "5.6-alpha-1",
+      "file_id": "10186760",
+      "file_name": "geckolib-fabric-26.4-5.6-alpha-1.jar",
+      "release_maturity": "alpha",
+      "uploaded": "2026-12-10",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/geckolib/files/10186760",
+      "checked_on": "2026-12-16"
+    },
+    "notes": "Exact Fabric 26.4 Alpha 5.6-alpha-1. The project lists stable Fabric 5.5.7 for 26.3 and 5.5.8 for 26.2; no stable 26.4 Fabric file was found. This blocks MOD-000068 from the normal release-only test path."
+  },
+  "environment": "client & server",
+  "multiplayer": "Library required by Mochi Pets; use on the sides required by its dependent mod. No standalone gameplay behavior.",
+  "performance": {
+    "status": "not_measured"
+  },
+  "world_safety": {
+    "status": "not_tested"
+  },
+  "licensing": {
+    "status": "source_license_recorded",
+    "source": "CurseForge project page",
+    "project_license": "MIT License",
+    "checked_on": "2026-12-16",
+    "distribution_note": "MIT; retain copyright and license notices."
+  },
+  "installation": {
+    "status": "not_installed"
+  },
+  "testing": {
+    "status": "not_tested",
+    "combined_runtime": false,
+    "public_multiplayer": false
+  },
+  "evidence": [
+    {
+      "type": "official_project_page",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/geckolib",
+      "checked_on": "2026-12-16",
+      "claim": "Official project identity, purpose and MIT license."
+    },
+    {
+      "type": "official_26_4_fabric_alpha_file",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/geckolib/files/10186760",
+      "checked_on": "2026-12-16",
+      "claim": "Exact Fabric 26.4 GeckoLib 5.6-alpha-1, file 10186760, marked Alpha."
+    }
+  ],
+  "research_status": "blocked",
+  "last_updated": "2026-12-16",
+  "owner_selection": "dependency_candidate",
+  "proposed_role": "dependency_only_blocked_alpha"
+}
