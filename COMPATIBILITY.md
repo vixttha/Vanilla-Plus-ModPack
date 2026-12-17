@@ -15,7 +15,7 @@ The owner approved the initial comparison of Forge, NeoForge and Fabric and then
 |---|---|---:|---|---|
 | Xaero's Minimap | 26.6.4 — `xaerominimap-fabric-26.4-26.6.4.jar` | 10213660 | Release | All Rights Reserved |
 | Xaero's World Map | 1.47.5 — `xaeroworldmap-fabric-26.4-1.47.5.jar` | 10213644 | Release | All Rights Reserved |
-| All-in-One VeinMiner & TreeFeller | 1.1.9, Fabric 26.4 listing | Not captured | Release listing; file ID needs recheck | All Rights Reserved |
+| All-in-One VeinMiner & TreeFeller | 1.1.9 | 10147818 | Release | All Rights Reserved |
 | Sodium | 0.9.4 — `sodium-fabric-0.9.4-mc26.4.jar` | 10150741 | Release | PolyForm Shield License 1.0.0 |
 | Lithium | 0.27.0 — `lithium-fabric-0.27.0-mc26.4.jar` | 10145335 | Release | LGPLv3 |
 | Jade | 26.4.1 — `Jade-mc26.4-Fabric-26.4.1.jar` | 10139971 | Release | Custom License |
@@ -130,3 +130,48 @@ Initial comparison priority: **Packed Up and Traveler's Backpack**. Keep Backpac
 
 | MOD-000043 | PadCraft | 1.1.1 | 10348830 | Controller/menu navigation and input controls; new project |
 | MOD-000044 | OG Core | 1.4.0 | 10161130 | Dependency-only shared library for OG mods; aligns with Backpacks OG 1.4.0 |
+
+
+## Additional exact Fabric 26.4 files — verified 2026-12-16
+
+| ID | Project | Exact file | Maturity | Environment | Required non-runtime dependencies | License |
+|---|---|---|---|---|---|---|
+| MOD-000045 | Mouse Wheelie | 1.16.7 · 10252853 | Release | Client | Fabric API (runtime foundation) | Apache-2.0 |
+| MOD-000046 | Inventory Profiles Next | 2.3.9 · 10313338 | Release | Client | MOD-000055 libIPN | AGPLv3 |
+| MOD-000047 | RightClickHarvest | 4.7.2+26.4.x · 10160600 | Release | Client & Server | MOD-000052 JamLib | MIT |
+| MOD-000048 | Visuality | 0.8.0 · 10175122 | Release | Client | MOD-000053 Cloth Config API; Fabric API runtime | MIT |
+| MOD-000049 | Falling Leaves | 2.0.9 · 10187798 | Release | Client | MOD-000053 Cloth Config API; Fabric API runtime | MIT |
+| MOD-000050 | Controlify | 4.1.0+mc26.4 · 10208808 | Release | Client & Server | MOD-000054 YetAnotherConfigLib; Fabric API runtime | LGPLv3 |
+| MOD-000051 | Sound Physics Remastered | 1.5.4+26.4 · 10184225 | Beta | Client & Server | None required; optional Cloth Config, Mod Menu and Simple Voice Chat | GPLv3 |
+| MOD-000052 | JamLib | 2.3.3+26.4.x · 10160456 | Release | Client & Server | None | MIT |
+| MOD-000053 | Cloth Config API | 26.4.173 · 10271452 | Release | Client & Server | None | LGPLv3 |
+| MOD-000054 | YetAnotherConfigLib | 3.9.12 · 10154149 | Release | Client & Server | None | LGPLv3 |
+| MOD-000055 | libIPN | 6.10.0 · 10313140 | Release | Client | None | AGPLv3 |
+| MOD-000056 | SuperMartijn642's Config Lib | 1.1.8 · 10143225 | Release | Client & Server | None | All Rights Reserved |
+| MOD-000057 | SuperMartijn642's Core Lib | 1.1.28 · 10289012 | Release | Client & Server | None | All Rights Reserved |
+| MOD-000058 | Forge Config API Port | 26.4.2-mc26.4.x+fabric · 10245114 | Release | Client & Server | None | MPL-2.0 |
+| MOD-000059 | TCDCommons API | 5.11.0+fn-26.4 · 10160658 | Release | Client & Server | Fabric API runtime | Custom License |
+
+### Required dependency edges
+
+- MOD-000006 Better Statistics Screen → MOD-000059 TCDCommons API.
+- MOD-000017 Packed Up → MOD-000056 Config Lib + MOD-000057 Core Lib.
+- MOD-000018 Traveler's Backpack → MOD-000058 Forge Config API Port.
+- MOD-000046 Inventory Profiles Next → MOD-000055 libIPN.
+- MOD-000047 RightClickHarvest → MOD-000052 JamLib.
+- MOD-000048 Visuality and MOD-000049 Falling Leaves → MOD-000053 Cloth Config API.
+- MOD-000050 Controlify → MOD-000054 YetAnotherConfigLib.
+- Fabric API 0.169.4+26.4 (file 10273003) remains in runtime_foundation and is intentionally not duplicated as a gameplay-mod record.
+
+### Compatibility and placement notes
+
+- Mouse Wheelie and Inventory Profiles Next are client-side inventory alternatives; do not stack them with Inventory Management by default.
+- RightClickHarvest is server-dependent; it is not guaranteed on arbitrary public servers.
+- Visuality and Falling Leaves are client-side cosmetics; both partially overlap Tactile.
+- Controlify's project labels Client & Server; test controller detection, menu navigation and actual server placement.
+- Sound Physics Remastered is Beta for 26.4 and is not eligible for default-core consideration until a Release file is published.
+- Backpacks remain alternatives: Packed Up requires two All Rights Reserved libraries; Traveler's Backpack requires Forge Config API Port and exposes configurable utility upgrades.
+
+### Distribution boundary
+
+CurseForge's current support instructions state that CurseForge-hosted mods are referenced through the generated manifest.json rather than bundled directly in overrides/mods. TCDCommons' custom license separately limits binary inclusion to CurseForge- or Modrinth-hosted modpacks. Preserve third-party licenses; the pack's own license does not relicense its dependencies.

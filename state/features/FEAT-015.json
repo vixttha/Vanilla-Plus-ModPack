@@ -13,7 +13,9 @@
     "MOD-000016",
     "MOD-000017",
     "MOD-000018",
-    "MOD-000019"
+    "MOD-000019",
+    "MOD-000045",
+    "MOD-000046"
   ],
   "acceptance": [
     "Research exact 26.4 Fabric files, capacity, recipes, persistence and multiplayer placement.",
@@ -21,6 +23,7 @@
   ],
   "open_questions": [
     "What storage capacity and recipe balance preserve vanilla survival?",
-    "How should backpacks behave on death, in multiplayer and during world upgrades?"
+    "How should backpacks behave on death, in multiplayer and during world upgrades?",
+    "Which inventory approach is sufficient: Mouse Wheelie, Inventory Profiles Next or the server-dependent Inventory Management?"
   ]
 }

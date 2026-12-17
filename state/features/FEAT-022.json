@@ -13,7 +13,8 @@
     "MOD-000034",
     "MOD-000035",
     "MOD-000041",
-    "MOD-000043"
+    "MOD-000043",
+    "MOD-000050"
   ],
   "acceptance": [
     "Preserve vanilla subtitles and accessibility options.",
@@ -23,6 +24,7 @@
   "open_questions": [
     "Find a supported 26.4 Fabric caption or visual-alert enhancement.",
     "Which controls and readability accommodations should be improved?",
-    "Does PadCraft provide reliable controller/menu navigation across the pack, and does it conflict with other keybind tools?"
+    "Does PadCraft provide reliable controller/menu navigation across the pack, and does it conflict with other keybind tools?",
+    "Does Controlify provide reliable controller/menu navigation with the target controller and selected mods?"
   ]
 }

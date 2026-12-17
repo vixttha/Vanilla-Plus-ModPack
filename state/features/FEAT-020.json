@@ -11,13 +11,15 @@
     "MOD-000036",
     "MOD-000038",
     "MOD-000039",
-    "MOD-000040"
+    "MOD-000040",
+    "MOD-000051"
   ],
   "acceptance": [
     "Compare file size, configurability, sound intensity and client/server placement.",
     "Avoid overlapping sound suites by default."
   ],
   "open_questions": [
-    "Prefer environmental ambience or improved block/UI interaction sounds?"
+    "Prefer environmental ambience or improved block/UI interaction sounds?",
+    "Should acoustic simulation be considered only after its 26.4 Beta becomes a Release?"
   ]
 }

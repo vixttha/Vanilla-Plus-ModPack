@@ -11,7 +11,8 @@
   "candidate_mods": [
     "MOD-000025",
     "MOD-000026",
-    "MOD-000027"
+    "MOD-000027",
+    "MOD-000047"
   ],
   "acceptance": [
     "Record dependencies and exact Fabric 26.4 files.",
@@ -19,6 +20,7 @@
   ],
   "open_questions": [
     "Prefer light farming tools or a larger crop/food expansion?",
-    "Should automated feeding, watering and harvesting be included?"
+    "Should automated feeding, watering and harvesting be included?",
+    "Would a small right-click harvesting convenience be preferred over market and automation systems?"
   ]
 }

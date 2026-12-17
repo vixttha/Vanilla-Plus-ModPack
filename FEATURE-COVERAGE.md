@@ -20,7 +20,7 @@
 
 ## FEAT-004 — Instant whole-tree harvesting
 - Owner status: **approved**
-- Proposed combined candidate: MOD-000013 (All-in-One VeinMiner & TreeFeller).
+- Proposed combined candidate: MOD-000013 (All-in-One VeinMiner & TreeFeller), exact Fabric 26.4 Release 1.1.9, file 10147818. Shovel excavation remains excluded pending separate approval.
 - MOD-000003 (Tree Harvester) remains an unselected alternative.
 - Open questions: Activation mode, axe requirements, durability, tree/building protection.
 
@@ -127,3 +127,15 @@
 - Candidate records: MOD-000034, MOD-000035, MOD-000041 and MOD-000043.
 - Preserve vanilla accessibility settings and subtitles; Accessibility Alerts has no 26.4 file.
 - Open questions: a verified 26.4 caption/visual-alert enhancement and improved control/readability support.
+
+
+## Research expansion links — 2026-12-16
+
+- FEAT-007 Player statistics: MOD-000006 requires MOD-000059 TCDCommons API (file 10160658).
+- FEAT-015 Inventory and portable storage: add MOD-000045 Mouse Wheelie and MOD-000046 Inventory Profiles Next; compare against MOD-000016 and choose at most one inventory manager.
+- FEAT-017 Farming: add MOD-000047 RightClickHarvest; server installation is required for multiplayer gameplay.
+- FEAT-019 World improvements: add MOD-000048 Visuality and MOD-000049 Falling Leaves as optional client-side cosmetics.
+- FEAT-020 Sound: add MOD-000051 Sound Physics Remastered as conditional because its 26.4 file is Beta.
+- FEAT-021 Animations/particles: add MOD-000048 and MOD-000049; both partially overlap MOD-000036 Tactile.
+- FEAT-022 Accessibility/input: add MOD-000050 Controlify as a controller-support alternative to MOD-000043 PadCraft; it requires MOD-000054 YACL.
+- FEAT-004/005 harvesting: MOD-000013 exact file 10147818 is verified; keep shovel excavation disabled pending separate approval.

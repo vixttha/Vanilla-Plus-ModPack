@@ -9,13 +9,16 @@
   ],
   "candidate_mods": [
     "MOD-000036",
-    "MOD-000037"
+    "MOD-000037",
+    "MOD-000048",
+    "MOD-000049"
   ],
   "acceptance": [
     "Compare animation coverage and conflicts.",
     "Keep optional cinematic effects disabled by default."
   ],
   "open_questions": [
-    "Prioritize third-person player actions or broader environmental animation?"
+    "Prioritize third-person player actions or broader environmental animation?",
+    "Should focused cosmetic effects be chosen instead of the broader Tactile suite?"
   ]
 }

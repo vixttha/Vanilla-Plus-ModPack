@@ -15,7 +15,9 @@
     "MOD-000031",
     "MOD-000032",
     "MOD-000033",
-    "MOD-000034"
+    "MOD-000034",
+    "MOD-000048",
+    "MOD-000049"
   ],
   "acceptance": [
     "Prefer additive structure variety before full terrain overhauls.",
@@ -24,6 +26,7 @@
   ],
   "open_questions": [
     "Are additional vanilla-style structures enough, or is a new terrain preset desired?",
-    "Must all additions preserve existing world saves?"
+    "Must all additions preserve existing world saves?",
+    "Should cosmetic client-side particles/foliage be included independently of structure/world-generation additions?"
   ]
 }
