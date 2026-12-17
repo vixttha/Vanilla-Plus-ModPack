@@ -145,7 +145,7 @@ class CatalogTests(unittest.TestCase):
         self.assertIn("Java 25", pet["multiplayer"])
         self.assertIn("unlimited", " ".join(pet["risks"]).lower())
         self.assertIn("every companion can be summoned anywhere", " ".join(pet["risks"]).lower())
-        self.assertIn("guild mode must remain ON", pet["configuration"]["notes"].lower())
+        self.assertIn("guild mode must remain on", pet["configuration"]["notes"].lower())
         self.assertIn("stale", pet["compatibility"]["notes"].lower())
         jei = next(m for m in self.mods if m["id"] == "MOD-000011")
         self.assertEqual(jei["compatibility"]["verified_file"]["file_id"], "10326706")
