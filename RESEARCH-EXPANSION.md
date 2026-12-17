@@ -26,7 +26,7 @@ Research expansion only. Minecraft 26.4, Fabric, the seven-mod proposed core, op
 - **MOD-000027 TONI's Farming Expansion**: watering cans, sprinklers, fertilizer, grow lamps, harvesters, sickles and tillers. Very recent file, low adoption and a recent MixinExtras startup fix; low priority until tested.
 
 ## Animals and pets
-- **MOD-000028 Companion**: strong vanilla-friendly pet safety and reliability candidate.
+- **MOD-000028 Companion**: conditional pet-safety/conflict-test only if Pet Companions leaves a measured gap; not a default pet-system recommendation.
 - **MOD-000029 Mob Breeder**: optional animal husbandry automation; 26.4 file is Beta and has very low adoption. Keep out of default core pending tests.
 
 ## Exploration and world improvements
