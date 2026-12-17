@@ -30,7 +30,7 @@ Canonical records are in `state/mods/`. This view is regenerated from those reco
 - **MOD-000025 — Croptopia** — Research candidate; Fabric 26.4 Release 4.4.1; individual file ID pending. [Official project page](https://www.curseforge.com/minecraft/mc-mods/croptopia)
 - **MOD-000026 — Farming for Blockheads** — Research candidate; Fabric 26.4 Release 26.4.0.1; file 10145819; requires Balm. [Official project page](https://www.curseforge.com/minecraft/mc-mods/farming-for-blockheads)
 - **MOD-000027 — TONI's Farming Expansion** — Research candidate; Fabric 26.4 Release 1.1.25; file 10348095. [Official project page](https://www.curseforge.com/minecraft/mc-mods/tonis-farming-expansion)
-- **MOD-000028 — Companion (Fabric)** — Research candidate; Fabric 26.4 Release 26.4.0; file 10154238. [Official project page](https://www.curseforge.com/minecraft/mc-mods/companion-fabric)
+- **MOD-000028 — Companion (Fabric)** — Possible / conditional pet-safety conflict-test only; Fabric 26.4 Release 26.4.0; file 10154238. [Official project page](https://www.curseforge.com/minecraft/mc-mods/companion-fabric)
 - **MOD-000029 — Mob Breeder** — Research candidate; Fabric 26.4 Beta 0.9.5; file 10239933. [Official project page](https://www.curseforge.com/minecraft/mc-mods/mob-breeder)
 - **MOD-000030 — Repurposed Structures (Fabric)** — Research candidate; Fabric 26.4 Release 7.9.1; file 10325632. [Official project page](https://www.curseforge.com/minecraft/mc-mods/repurposed-structures-fabric)
 - **MOD-000031 — ReTerraForged: From the Ashes** — Research candidate; Fabric 26.4 Release 0.0.38; file 10324739. [Official project page](https://www.curseforge.com/minecraft/mc-mods/reterraforged-from-the-ashes)
@@ -76,7 +76,7 @@ Canonical records are in `state/mods/`. This view is regenerated from those reco
 - **MOD-000062 — Clutter: Bestiary** — Possible / broader wildlife and tameable species; Fabric 26.4 Release 1.2.3; file 10341614; requires MOD-000067. [Official project page](https://www.curseforge.com/minecraft/mc-mods/clutterbestiary)
 - **MOD-000063 — Ambient Creatures** — Possible / smaller wildlife alternative; Fabric 26.4 beta-labelled 0.3.0; file 10146660. [Official project page](https://www.curseforge.com/minecraft/mc-mods/ambient-creatures)
 - **MOD-000064 — Tame Every Mob** — Possible / full pet-management alternative; Fabric 26.4 Release 1.5; file 10157706. [Official project page](https://www.curseforge.com/minecraft/mc-mods/tame-ervery-mob)
-- **MOD-000065 — Pet Companions** — Possible / optional full pet-progression test; Fabric 26.4 Release 1.3.0; file 10148691. [Official project page](https://www.curseforge.com/minecraft/mc-mods/pet-companions)
+- **MOD-000065 — Pet Companions** — Possible / primary full pet-progression test candidate; Fabric 26.4 Release 1.3.0; file 10148691. [Official project page](https://www.curseforge.com/minecraft/mc-mods/pet-companions)
 - **MOD-000066 — [CMSJ] Pets** — Possible / blocked from multiplayer consideration; Fabric 26.4 Beta 1.0.0; exact file ID pending. [Official project page](https://www.curseforge.com/minecraft/mc-mods/cmsj-pets)
 - **MOD-000067 — Architectury API** — Possible / dependency-only; Fabric 26.4 Release 23.2.3; file 10305251. [Official project page](https://www.curseforge.com/minecraft/mc-mods/architectury-api)
 
