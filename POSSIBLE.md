@@ -1,6 +1,6 @@
 # Possible Mods
 
-All 69 catalog records remain in the Possible decision state (56 mod projects and 13 dependency/library records). New research roles are tracked separately and do not change the proposed core. Seven are selected for the proposed core, two are optional candidates and one is under investigation. Proposed selection is not Confirmed, installed or combined-tested.
+All 69 catalog records remain in the Possible decision state (56 mod projects and 13 dependency/library records). New research roles are tracked separately and do not change the proposed core. Seven are selected for the proposed core, three are optional candidates and one is under investigation. Proposed selection is not Confirmed, installed or combined-tested.
 
 - **MOD-000001 — Xaero's Minimap** — Proposed core; Fabric 26.4 Release 26.6.4. [Official project page](https://www.curseforge.com/minecraft/mc-mods/xaeros-minimap)
 - **MOD-000002 — Xaero's World Map** — Proposed core; Fabric 26.4 Release 1.47.5. [Official project page](https://www.curseforge.com/minecraft/mc-mods/xaeros-world-map)
@@ -12,7 +12,7 @@ All 69 catalog records remain in the Possible decision state (56 mod projects an
 - **MOD-000008 — Experience Skills** — Optional experimental candidate; Fabric 26.4 Beta 26.4.0.0. [Official project page](https://www.curseforge.com/minecraft/mc-mods/experience-skills)
 - **MOD-000009 — Tab Info** — Medium research priority. [Official project page](https://www.curseforge.com/minecraft/mc-mods/tab-info)
 - **MOD-000010 — Sodium** — Proposed core; Fabric 26.4 Release 0.9.4. [Official project page](https://www.curseforge.com/minecraft/mc-mods/sodium)
-- **MOD-000011 — Just Enough Items (JEI)** — Medium research priority. [Official project page](https://www.curseforge.com/minecraft/mc-mods/jei)
+- **MOD-000011 — Just Enough Items (JEI)** — Optional recipe/item viewer candidate; exact Fabric 26.4 Beta 32.5.0.10, file 10326706; MIT. Not part of the seven-mod core; actual combined recipe count remains unmeasured. [Official project page](https://www.curseforge.com/minecraft/mc-mods/jei)
 - **MOD-000012 — Collective** — Conditional research priority. [Official project page](https://www.curseforge.com/minecraft/mc-mods/collective)
 - **MOD-000013 — All-in-One VeinMiner & TreeFeller** — Proposed core combined harvesting option; Fabric 26.4 Release 1.1.9, file 10147818; shovel excavation remains excluded pending separate approval. [Official project page](https://www.curseforge.com/minecraft/mc-mods/all-in-one-veinminer)
 - **MOD-000014 — Lithium** — Proposed core; Fabric 26.4 Release 0.27.0; file 10145335. [Official project page](https://www.curseforge.com/minecraft/mc-mods/lithium)

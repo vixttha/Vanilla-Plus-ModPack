@@ -12,7 +12,7 @@ Canonical records are in `state/mods/`. This view is regenerated from those reco
 - **MOD-000008 — Experience Skills** — Possible / Optional experimental; Fabric 26.4 Beta 26.4.0.0; file 10293234. [Official project page](https://www.curseforge.com/minecraft/mc-mods/experience-skills)
 - **MOD-000009 — Tab Info** — Possible; Individual statistics, Multiplayer utilities. [Official project page](https://www.curseforge.com/minecraft/mc-mods/tab-info)
 - **MOD-000010 — Sodium** — Possible / Proposed core; Fabric 26.4 Release 0.9.4; file 10150741. [Official project page](https://www.curseforge.com/minecraft/mc-mods/sodium)
-- **MOD-000011 — Just Enough Items (JEI)** — Possible; Crafting and recipes, HUD and interfaces. [Official project page](https://www.curseforge.com/minecraft/mc-mods/jei)
+- **MOD-000011 — Just Enough Items (JEI)** — Possible / Optional candidate; Fabric 26.4 Beta 32.5.0.10; file 10326706; MIT. [Official project page](https://www.curseforge.com/minecraft/mc-mods/jei)
 - **MOD-000012 — Collective** — Possible; Dependencies and libraries. [Official project page](https://www.curseforge.com/minecraft/mc-mods/collective)
 - **MOD-000013 — All-in-One VeinMiner & TreeFeller — Possible / Proposed core; Fabric 26.4 Release 1.1.9; file 10147818. [Official project page](https://www.curseforge.com/minecraft/mc-mods/all-in-one-veinminer)
 - **MOD-000014 — Lithium** — Possible / Proposed core; Fabric 26.4 Release 0.27.0; file 10145335. [Official project page](https://www.curseforge.com/minecraft/mc-mods/lithium)
@@ -82,3 +82,13 @@ Canonical records are in `state/mods/`. This view is regenerated from those reco
 
 - **MOD-000068 — Mochi Pets** — Possible / blocked single-species companion alternative; Fabric 26.4 Release 0.34.2+26.4, Modrinth version ID `6dqcgr9r`; requires MOD-000069 GeckoLib 5.6-alpha-1 (26.4 Alpha). All Rights Reserved; distribution permission unresolved. [Official project page](https://modrinth.com/mod/adorable-mochi-pets)
 - **MOD-000069 — GeckoLib** — Possible / dependency-only; Fabric 26.4 Alpha 5.6-alpha-1, CurseForge file 10186760; no stable 26.4 Fabric file found. [Official project page](https://www.curseforge.com/minecraft/mc-mods/geckolib)
+
+
+## Reconciled research notes — 2026-12-16
+
+- MOD-000011 JEI: exact Fabric 26.4 Beta 32.5.0.10, file 10326706; optional recipe viewer, not core. Combined registered recipe count is unmeasured.
+- MOD-000065 Pet Companions: exact 26.4 Release metadata is valid; its Requirements paragraph is stale (26.3/26.2). Test with Java 25, Fabric Loader, Fabric API and both client/server.
+- MOD-000065 guild ranks permit an unlimited roster at Grandmaster; guild mode off also removes limits. A two-slot retinue is not a total companion cap.
+- MOD-000062 Clutter: Bestiary is the preferred first wildlife candidate; exact 26.4 Release 1.2.3/file 10341614 had 43 downloads at check time.
+- MOD-000063 Ambient Creatures has four documented species (capybara, penguin, raccoon, owl), despite stale three-mob headers. Exact 26.4 artifact is Beta-named 0.3.0-beta/file 10146660; raccoon/owl are WIP.
+- MOD-000028 Companion is conditional pet-safety conflict-test only, not part of the default first-test shortlist.

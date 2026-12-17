@@ -100,14 +100,14 @@
 
 ## FEAT-018 — Full companion progression and pet management
 - Owner status: **approved design direction; individual mod selection pending**
-- Owner decision: **B — full companion progression**. RPG depth is welcome, but companion power must not push the overall pack too far from balanced survival, exploration, combat, gathering, travel or economy.
-- Primary test candidate: MOD-000065 Pet Companions (vanilla-mob unlock challenges, levels 1–100, training, species talents, two-member retinue with one active, expeditions, guild progression and sanctuaries).
-- Supporting safety candidate: MOD-000028 Companion; test separately and then with Pet Companions because both can affect follow/teleport/recovery behavior.
-- Alternative: MOD-000068 Mochi Pets; currently blocked because its required GeckoLib 26.4 Fabric dependency is Alpha (MOD-000069) and modpack distribution permission is unresolved. Its flight, mining, woodcutting and large storage overlap other pack features.
-- MOD-000064 Tame Every Mob remains a broader alternative, but hostile-mob taming, ride-anything upgrades and Mob Pockets create a high power budget; distribution permission also needs review.
-- MOD-000066 [CMSJ] Pets is not eligible for multiplayer testing while the author labels it Beta and singleplayer-only tested.
-- Acceptance: meaningful unlocks, progression, species roles, commands, care, recovery, persistence and multiplayer ownership; no unlimited pet army or abilities that trivialize survival systems.
-- Open questions: vanilla versus custom species support; active companion limit; acceptable ability power; permanent loss versus recovery; guild/expedition depth; Companion compatibility.
+- Primary test candidate: MOD-000065 Pet Companions; exact 26.4 Release file 10148691 is verified. The page's Requirements paragraph is stale (26.3/26.2), while file metadata identifies 26.4. Test with Java 25, Fabric Loader, Fabric API and both client/server.
+- Pet Companions documents vanilla-mob progression only. Modded tameables from Clutter/Ambient remain separate native tamables unless an integration is proven.
+- Retinue: two slots, one summoned companion. This is not the total roster cap: guild ranks allow 2/4/8/14/22/unlimited companions; guild mode off removes limits. Sanctuaries can host three companions and lending/expeditions add further entity activity.
+- Balance tests must target Silverfish mining, Blaze ore smelting, Villager trade discounts, Allay item/XP collection, crop-growth bonuses, Piglin Brute bartering, Enderman reach/avoidance, Warden immunity/detection and Wither Skeleton lifesteal.
+- MOD-000028 Companion is conditional safety/conflict-test only, not a second default pet system. Test it only if Pet Companions leaves a measured safety gap and public distribution permission is resolved.
+- MOD-000068 Mochi Pets remains blocked by GeckoLib 26.4 Alpha and unresolved modpack distribution permission.
+- Acceptance: meaningful unlocks/progression/commands/care/recovery/persistence without trivializing survival; bounded entity behavior and reliable multiplayer ownership.
+- Open questions: accept vanilla-only progression; guild-mode/rank/sanctuary caps; allowed power budget; future modded-species integration.
 
 ## FEAT-019 — Exploration, structures and world improvements
 - Owner status: **requested for research**
@@ -148,10 +148,17 @@
 
 ## FEAT-023 — Balanced wildlife and Minecraft-style additional mobs
 - Owner status: **approved design direction; individual mod selection pending**
-- Owner decision: **a balanced mixture of realistic wildlife and imaginative Minecraft-style/fantasy creatures**.
-- MOD-000060 Friends&Foes is the first Mob Vote/vanilla-like creature test.
-- Compare MOD-000062 Clutter: Bestiary (broad real + magical wildlife) with MOD-000063 Ambient Creatures (smaller, more realistic wildlife; Beta-labelled build and WIP behaviors).
-- MOD-000061 Variants&Ventures is a later hostile-mob layer, not part of the first passive-wildlife comparison.
-- Acceptance: biome-appropriate ecology, distinct passive/neutral/hostile roles, restrained spawn density, coherent visuals/audio, meaningful but balanced drops, no duplicate species or overlapping spawn systems.
-- Test each mod alone in a disposable world, then Friends&Foes with the selected wildlife mod. Test custom-animal taming/companion integration separately; do not assume compatibility with FEAT-018.
-- Open questions: which real-world and fantasy species add the most value; passive/hostile ratio; which mobs should be tameable; spawn frequency and structure/loot balance.
+- Owner decision: a balanced mixture of realistic wildlife and imaginative Minecraft-style/fantasy creatures.
+- MOD-000060 Friends&Foes is the first vanilla-style Mob Vote/hostile-content layer.
+- MOD-000062 Clutter: Bestiary is the preferred first wildlife candidate: 20+ real and imaginative species, tameables, ecology mechanics; exact 26.4 Release 1.2.3/file 10341614 had 43 downloads at check time; requires Architectury API MOD-000067.
+- MOD-000063 Ambient Creatures is the fallback: four documented species (capybara, penguin, raccoon, owl) despite stale three-mob headers; exact artifact is Beta-named 0.3.0-beta, raccoon/owl WIP, only penguins/owls currently make sounds.
+- Test all three independently, then compare Friends&Foes + Clutter (preferred) against Friends&Foes + Ambient (fallback). Do not stack both wildlife mods by default; capybara overlap and spawn density require evidence.
+- MOD-000061 Variants&Ventures is a later hostile layer after the base ecosystem passes.
+- Acceptance: biome-appropriate ecology, restrained spawn density, no pathological AI/entity crowding, balanced drops/encounters, coherent visual/audio style and acceptable client/server performance.
+
+
+## FEAT-024 — Item and recipe discovery
+- Owner status: **proposed; not owner-approved as a required feature**
+- MOD-000011 JEI is an optional recipe/item viewer candidate, exact Fabric 26.4 Beta 32.5.0.10/file 10326706.
+- Actual combined recipe count is unmeasured; measure loaded recipes by namespace after the candidate content stack is assembled.
+- Keep JEI outside the seven-mod core; test cheat-mode-disabled survival lookup and UI/performance impact.

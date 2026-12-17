@@ -180,7 +180,7 @@ The pet requirement needs a deliberate choice between lightweight animal care an
 ### Wildlife and mob additions
 - MOD-000060 Friends&Foes 5.0.8, Fabric 26.4 Release file 10321930. Restores Mob Vote concepts (Copper Golem, Crab, Glare, Moobloom, Iceologer, Rascal, Tuff Golem, Wildfire, Illusioner and Zombie Horse) and includes Mauler updates. Strongest vanilla-like mob candidate; includes hostile encounters and structures. Fabric API required; Mod Menu and YACL optional. Author explicitly permits modpack use with credit/link back under CC BY-NC-ND 4.0; that license is noncommercial/no-derivatives.
 - MOD-000061 Variants&Ventures 1.0.31, Fabric 26.4 Release file 10323075. Adds biome-appropriate hostile variants and spawn changes; compact and configurable, but increases combat variety. Optional later layer. YACL optional; no required dependency. Author permits modpack use with credit/link back under CC BY-NC-ND 4.0; noncommercial/no-derivatives terms still apply.
-- MOD-000063 Ambient Creatures 0.3.0-beta, Fabric 26.4 file 10146660. Adds capybara, penguin and raccoon; capybara is tameable. Smaller and more realistic than Clutter, but raccoon behavior is WIP and only penguins currently make sounds. The 26.4 file has 428 downloads at check time; no dependencies.
+- MOD-000063 Ambient Creatures 0.3.0-beta, Fabric 26.4 file 10146660. Detailed author documentation lists four species: capybara, penguin, raccoon and owl (the page header still says three). Capybara is tameable; raccoon and owl are WIP; only penguins and owls currently make sounds. The raccoon may leave a chest stuck open. The 26.4 file has 428 downloads at check time; no dependencies.
 - MOD-000062 Clutter: Bestiary 1.2.3, Fabric 26.4 Release file 10341614, MIT. Adds 20+ creatures across Overworld, Nether and End. Includes real-world animals but also magical/whimsical creatures, item/progression mechanics and some neutral/hostile species. Several are tameable. The 26.4 file has 43 downloads at check time. Required dependency: MOD-000067 Architectury API 23.2.3, file 10305251; optional Trinkets; Fabric API is in runtime_foundation. The public wiki does not document a complete per-species enable/disable matrix.
 
 ### Recommended test order
@@ -207,3 +207,12 @@ The owner has now selected **full companion progression** and **a balanced mixtu
 - **Friends&Foes (MOD-000060)** is the first vanilla-like Mob Vote/creature layer. Compare **Clutter: Bestiary (MOD-000062)** as a broad realistic-plus-magical wildlife layer with **Ambient Creatures (MOD-000063)** as the smaller realistic option. Test separately before combining; add **Variants&Ventures (MOD-000061)** only after the base ecosystem passes.
 
 The complete staged plan is [NEXT-RESEARCH-TEST-PLAN.md](NEXT-RESEARCH-TEST-PLAN.md). It is planning only; no profile installation or runtime test is authorized.
+
+
+## Triple-check reconciliation — 2026-12-16
+
+- Pet Companions: exact 26.4 Release metadata is verified; the project Requirements paragraph is stale (26.3/26.2). Use Java 25, Fabric Loader, Fabric API and both client/server. Guild rank caps are 2/4/8/14/22/unlimited; guild mode off removes limits. The two-slot retinue is not a total roster cap.
+- Pet progression boundary: Pet Companions documents vanilla mobs. Clutter/Ambient tameables remain native tamables unless explicit integration is proven.
+- Companion MOD-000028: conditional safety/conflict-test only. Do not include by default or treat as a second progression system; no explicit public modpack permission was found.
+- Wildlife ranking: Clutter: Bestiary is preferred first (20+ real/fantasy species, MIT, 26.4 Release 1.2.3/file 10341614, 43 file downloads at check time). Ambient Creatures is fallback (four species listed in detailed author docs despite stale three-mob header; 26.4 artifact 0.3.0-beta/file 10146660, 428 downloads; raccoon/owl WIP). Friends&Foes remains the vanilla-style layer.
+- JEI MOD-000011: returned to the optional shortlist, not the core. Exact Fabric 26.4 Beta 32.5.0.10/file 10326706, MIT. The actual combined recipe count remains unmeasured.

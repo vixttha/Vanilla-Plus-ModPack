@@ -209,3 +209,25 @@ Fabric API 0.169.4+26.4 (file 10273003) is already in `runtime_foundation` and i
 Pet Companions' project page describes one summoned companion at a time, a two-member retinue, level 1–100, unlock challenges, ten-level seals, training talents, expeditions, guild ranks/villages and sanctuaries. It documents dedicated-server use and per-player persistence. Its page's 26.4 release listing and requirements paragraph are inconsistent; treat this as a pre-test documentation gate, not proof of runtime success.
 
 Mochi Pets' 26.4 Release is 0.34.2+26.4 (version ID 6dqcgr9r). Its feature set includes flight/morph forms, combat abilities, a 54-slot bag, vein mining and whole-tree harvesting. These overlap existing proposed gameplay. The exact 26.4 GeckoLib dependency found is Alpha 5.6-alpha-1 (file 10186760), and the mod's All Rights Reserved page did not show explicit modpack distribution permission. Keep MOD-000068 blocked pending a stable 26.4 dependency and permission review.
+
+
+## Reconciliation pass — Pet Companions, wildlife and JEI — 2026-12-16
+
+| ID | Exact Fabric 26.4 file | Evidence status | Current interpretation |
+|---|---|---|---|
+| MOD-000065 Pet Companions | 1.3.0 · file 10148691 | Release; exact 26.4 metadata confirmed | Project description's Requirements paragraph is stale (26.3/26.2). File metadata itself explicitly lists 26.4. Requirements list Java 25, Fabric Loader and Fabric API; both client and server are required. Runtime still untested. |
+| MOD-000062 Clutter: Bestiary | 1.2.3 · file 10341614 | Release; 43 file downloads at check time | Preferred first wildlife test. Requires MOD-000067 Architectury API 23.2.3/file 10305251; Trinkets optional. MIT. 26.4 ecology/AI fixes documented. |
+| MOD-000063 Ambient Creatures | 0.3.0-beta · file 10146660 | CurseForge type Release, artifact Beta-named; 428 file downloads at check time | Fallback wildlife test. Detailed author page lists capybara, penguin, raccoon and owl despite stale three-mob header; raccoon/owl WIP; only penguins/owls currently make sounds. MIT; no required dependencies. |
+| MOD-000060 Friends&Foes | 5.0.8 · file 10321930 | Release; 393 file downloads at check time | Base vanilla-style creature/hostile layer. Latest 26.4 file fixes zombie-horse trap server crash, Glare animation and Mauler underground behavior. CC BY-NC-ND 4.0; author permits modpack use with credit, subject to noncommercial/no-derivatives terms. |
+| MOD-000011 JEI | 32.5.0.10 · file 10326706 | Beta | Optional item/recipe viewer candidate. MIT. Do not add to core. The assembled pack's recipe count is not yet measured. |
+| MOD-000028 Companion | 26.4.0 · file 10154238 | Release | Conditional pet-safety/conflict test only; All Rights Reserved and no explicit public modpack permission located. No documented integration with Pet Companions entities. |
+
+### Companion boundary and balance
+
+Pet Companions documents a vanilla-mob roster; no generic modded-mob progression integration was found in its official feature documentation. Treat Clutter/Ambient tameable species as native tamables unless a specific integration is verified. The retinue has two slots and one summoned companion, but guild ranks permit owned rosters of 2/4/8/14/22/unlimited; guild mode off removes roster limits. Sanctuaries can hold up to three companions and companion lending/expeditions add further entity interactions. Do not describe this as a two-pet total cap.
+
+High-impact documented bonuses requiring adversarial balance tests include Silverfish mining speed, Blaze ore smelting/fire-lava rescue, Villager discounts/trades, Allay item/XP collection, Bee/Panda crop growth, Piglin Brute bartering/combat, Enderman reach/projectile avoidance/void rescue, Warden detection/immunities and Wither Skeleton lifesteal/Wither damage.
+
+### JEI decision
+
+JEI is returned to the optional test shortlist because BetterDeco advertises 100+ furniture pieces, Traveler's Backpack has five tiers and eleven functional upgrades, Pet Companions adds craftable progression stations/items, and Friends&Foes adds item/block content. This establishes a meaningful discovery use case, not a measured recipe total. The exact combined recipe count must be measured from the assembled profile; do not estimate it from item counts.

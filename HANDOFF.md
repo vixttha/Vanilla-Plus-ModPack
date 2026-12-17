@@ -5,10 +5,10 @@
 - BNAI blueprint: BP-02, Layers 1–3.
 - Provenistem v0.0.2.32 is an optional reference only; no mandatory dependency.
 - Canonical catalog records: 69 (56 mod projects + 13 dependency/library records); all remain Possible until individually confirmed or denied.
-- Canonical feature records: 23.
+- Canonical feature records: 24.
 - Categories: 37.
 - Existing proposed core: 7 mods, unchanged.
-- Existing optional candidates: Better X-ray and Experience Skills, unchanged.
+- Existing optional candidates: Better X-ray, Experience Skills and JEI (optional Beta recipe viewer; no core change).
 - Existing investigation candidate: Player Profiles, unchanged.
 - Research-scope records: 54 (MOD-000016–MOD-000069), including 42 mod projects and 12 dependency/library records.
 - Owner-approved pet direction: full companion progression; RPG depth allowed but must not trivialize survival, exploration, combat, gathering, travel or economy.
@@ -25,15 +25,15 @@
 ## Next research gates
 
 1. Follow `NEXT-RESEARCH-TEST-PLAN.md` as the canonical next sequence; it is planning only.
-2. Pet Companions is the primary full-progression test candidate; first reconcile the 26.4 release listing with its 26.3/26.2 requirements paragraph.
-3. Test Companion separately as a possible safety layer, then evaluate combined behavior only after each passes alone.
-4. Compare Clutter: Bestiary and Ambient Creatures separately; pair the chosen wildlife layer with Friends&Foes only after standalone tests pass.
+2. Pet Companions is the primary full-progression test candidate; exact 26.4 Release metadata is verified, while the Requirements paragraph is stale (26.3/26.2). Use Java 25, Fabric Loader/API and both client/server.
+3. Companion is conditional conflict-test only if Pet Companions leaves a measured safety gap; it is not a second default pet system and distribution permission is unresolved.
+4. Clutter: Bestiary is preferred first; Ambient Creatures is fallback (four documented species, Beta-named artifact, raccoon/owl WIP). Test both individually, then compare Friends&Foes+Clutter against Friends&Foes+Ambient.
 5. Keep Variants&Ventures as a later hostile-mob layer.
 6. Keep Mochi Pets blocked until GeckoLib has a stable Fabric 26.4 file and modpack distribution permission is resolved.
 7. Keep Tame Every Mob as a secondary alternative and [CMSJ] Pets blocked for multiplayer pending evidence.
 8. Verify dependencies, exact files, licensing and distribution permission before any future installation.
 9. Do not change the seven-mod proposed core, optional X-ray/skills or Player Profiles investigation without separate owner direction.
-10. No mod installation, profile changes, Confirmed/Denied promotion, main merge or public release is authorized.
+10. No mod installation, profile changes, Confirmed/Denied promotion, main merge or public release is authorized. JEI is optional only; actual combined recipe count remains unmeasured.
 
 
 ## Exact core evidence correction

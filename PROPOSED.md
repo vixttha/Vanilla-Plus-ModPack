@@ -24,6 +24,7 @@
 
 - **MOD-000005 — Better X-ray 2.0.0:** Fabric 26.4 Release, file 10201801. Client-side; author says intended for singleplayer. Server use requires explicit permission.
 - **MOD-000008 — Experience Skills 26.4.0.0:** Fabric 26.4 Beta, file 10293234. Optional experiment only; activity-based skill progression needs balance and server testing.
+- **MOD-000011 — Just Enough Items (JEI) 32.5.0.10:** Fabric 26.4 Beta, file 10326706. Optional recipe/item viewer for the expanded content profile; not part of the seven-mod core and actual combined recipe count remains unmeasured.
 
 ## Investigate before selection
 
@@ -33,7 +34,7 @@
 
 - MOD-000003 Tree Harvester and MOD-000004 Ore Harvester: separate alternatives; the combined candidate is preferred for now.
 - MOD-000009 Tab Info: statistics overlap; not selected for the first proposal.
-- MOD-000011 JEI: not needed for the minimal initial core yet.
+- MOD-000011 JEI: moved to the optional test shortlist; not core, exact 26.4 Fabric file is Beta and combined recipe count is unmeasured.
 - MOD-000012 Collective: only reconsider if a selected mod requires it.
 
 ## Dependency and license clarification
