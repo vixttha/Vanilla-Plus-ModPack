@@ -10,7 +10,7 @@
   "risks": [
     "HUD detail can become visually intrusive if poorly configured.",
     "Verify exact dependency declarations and server behavior in the CurseForge App.",
-    "Custom project license requires distribution review."
+    "For Minecraft 1.16+ the official license panel specifies CC BY-NC-SA 4.0: noncommercial, attribution and share-alike obligations apply."
   ],
   "vanilla_plus_fit": "candidate_review_required",
   "decision": "possible",
@@ -73,10 +73,10 @@
   "multiplayer": "Project listing identifies client and server environments. Confirm exact server-side requirement for any displayed modded block/entity data and obey server rules.",
   "licensing": {
     "status": "source_license_recorded_distribution_review_required",
-    "source": "CurseForge project listing",
-    "project_license": "Custom License",
+    "source": "CurseForge custom-license page",
+    "project_license": "CC BY-NC-SA 4.0 (Minecraft 1.16+ content; CurseForge labels project license Custom License)",
     "checked_on": "2026-12-16",
-    "distribution_note": "Read the author's actual custom license and review CurseForge manifest distribution rules before public release."
+    "distribution_note": "The official license panel states 1.16+ content is CC BY-NC-SA 4.0. Preserve attribution; noncommercial use only; share-alike applies to adaptations. Treat a pack containing Jade as noncommercial unless written permission is obtained. Use CurseForge manifest distribution and do not rehost the JAR."
   },
   "evidence": [
     {
@@ -95,6 +95,12 @@
       "loader": "Fabric",
       "version": "26.4.1",
       "release_maturity": "release"
+    },
+    {
+      "type": "official_license_page",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/jade/license",
+      "checked_on": "2026-12-16",
+      "claim": "CurseForge license panel specifies MIT for 1.15 and earlier, and CC BY-NC-SA 4.0 for 1.16+."
     }
   ],
   "research_status": "current"

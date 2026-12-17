@@ -3,7 +3,7 @@
 **Checkpoint:** 2026-12-16  
 **Branch:** `mod-list-discussion`  
 **Target:** Minecraft 26.4 · Fabric  
-**Status:** Research reconciliation complete; runtime testing has NOT been executed. No mods installed, no CurseForge profile changed, no main merge or release authorized.
+**Status:** Research and design resolution complete; runtime testing has NOT been executed. See DESIGN-RESOLUTION.md and DISTRIBUTION-REVIEW.md. No mods installed, no CurseForge profile changed, no main merge or release authorized.
 
 ## 1. Decisions and evidence reconciled
 
@@ -78,10 +78,12 @@ This is the control dataset for later comparisons.
 
 Evaluate each candidate separately against the A1 control, then combine only those that pass:
 1. **Mouse Wheelie (MOD-000045):** sorting, transfer, keybind conflicts and client/server behavior.
-2. **Traveler's Backpack (MOD-000018):** exact 26.4 Release 11.5.2/file 10347005; required Forge Config API Port MOD-000058. Test storage-focused configuration, tier recipes, eleven upgrades, death behavior, save persistence and ability toggles. Do not stack another backpack mod.
-3. **RightClickHarvest (MOD-000047):** required JamLib MOD-000052; test replanting, tool/durability rules and server authority.
-4. **BetterDeco (MOD-000021):** 100+ furniture pieces; inspect recipe costs, block palette, survival acquisition and interaction behavior.
-5. **JEI (MOD-000011):** optional Beta candidate; test search, recipe/usage views, keybinds, UI, cheat-mode-disabled survival behavior and recipe sync.
+2. **Controlify (MOD-000050):** exact 4.1.0+mc26.4/file 10208808; required YACL MOD-000054 (file 10154149) and Fabric API. Test an Xbox controller through title screens, inventory, Backpack, recipe viewer, maps, Jade, pet menus and text entry.
+3. **Traveler's Backpack (MOD-000018):** exact 26.4 Release 11.5.2/file 10347005; required Forge Config API Port MOD-000058/file 10245114. Test storage-focused configuration, tier recipes, eleven upgrades, death behavior, save persistence and ability toggles. Do not stack another backpack mod.
+4. **RightClickHarvest (MOD-000047):** required JamLib MOD-000052; test replanting, tool/durability rules and server authority.
+5. **BetterDeco (MOD-000021):** 100+ furniture pieces; inspect recipe costs, block palette, survival acquisition and interaction behavior.
+6. **RRV:** preferred first recipe-viewer test; exact 26.4 Fabric Release 9.0.4/file 10220937, MIT, no required dependencies. Test search, recipe/usage views, Backpack integration, keybinds and recipe sync.
+7. **JEI (MOD-000011):** alternative only if Jade's Show Recipes/Show Uses shortcuts are required and RRV does not provide them. Exact 26.4 Fabric file 10326706 is Beta. Never install RRV and JEI together by default.
 
 For the recipe audit, record two separate measures:
 - Static recipe resources shipped by each mod/datapack, grouped by namespace.
@@ -89,7 +91,7 @@ For the recipe audit, record two separate measures:
 
 Do not confuse furniture/item counts with recipe counts. The final report must state the measured counts, exact profile manifest and method used. If the actual recipe registry cannot be exported reliably, mark the total unmeasured rather than guessing.
 
-**Stage A exit:** stable core + selected QoL set, repeatable baseline metrics, no save or dependency errors, and a documented decision on whether JEI materially improves discovery. JEI remains optional unless separately approved.
+**Stage A exit:** stable core + selected QoL set, repeatable baseline metrics, no save or dependency errors, and a documented decision on whether RRV or JEI materially improves discovery. Use one viewer only; JEI remains the Beta fallback.
 
 ## 3. Stage B — Pet Companions isolation
 
@@ -228,15 +230,18 @@ Combine only the candidates that passed:
 - Pet Companions as the single primary progression system.
 - Friends&Foes plus the selected wildlife candidate.
 - Variants&Ventures only if D4 passes and it adds needed value.
-- JEI only if its optional Beta test demonstrates real discovery value and the owner accepts that maturity.
+- One recipe viewer only: RRV preferred; JEI only as the alternative if Jade's JEI-specific shortcuts are required and the owner accepts its Beta maturity.
+- Controlify only if the controller/menu test passes.
+- No separate worldgen package in the first content pass. If more worldgen is desired, test Repurposed Structures and Ecologics separately and choose at most one for the first release.
 
 Test:
 - Clean client, LAN and dedicated Fabric 26.4 server with two clients.
 - New world creation; existing saves remain untouched.
 - Save/reload, backup/restore, dimension travel, chunk unload, death and server restart.
 - Player ownership and pet persistence.
-- Recipe registry/JEI lookup and item-use views.
-- Structures, new chunks, spawn balance, mob caps and world performance.
+- Recipe registry and RRV/JEI lookup, with exactly one viewer enabled; test Jade's recipe/usage shortcuts explicitly.
+- Controller navigation through all selected modded screens.
+- Pet Companions guild villages and Friends&Foes structures, new chunks, spawn balance, mob caps and world performance. Defer Repurposed Structures/Ecologics until a separate worldgen comparison passes.
 - Conflicts, keybind overlap, missing dependencies, log warnings and crashes.
 - Public multiplayer behavior and each mod's distribution/license conditions.
 

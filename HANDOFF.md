@@ -55,3 +55,17 @@
 - Companion's official Modrinth metadata identifies it as server-side/singleplayer, correcting the repository's generic client/server label; no Pet Companions entity integration is documented.
 - No 26.4 Friends&Foes/Repurposed Structures compatibility add-on was found; the current compatibility mod file is 26.2.
 - This was documentation-only. No canonical mod selection, installation, CurseForge profile change, runtime test, test world, main merge, or release occurred.
+
+
+## Six-area design resolution — 2026-12-16
+
+- Added DESIGN-RESOLUTION.md covering pet architecture, wildlife count, economy balance, worldgen budget, recipe/inventory/controller UX, and validation order.
+- Added DISTRIBUTION-REVIEW.md with all 30 interaction-matrix candidates, dependency license closure, and CurseForge/Modrinth distribution rules.
+- Recommended pet architecture: Pet Companions is the only primary progression candidate; guild mode ON, two-slot retinue/one active, rank-limited owned roster. Companion is conditional safety only; Pet Status is optional tracking only; no assumed modded-wildlife progression.
+- Recommended wildlife architecture: Friends&Foes plus one wildlife layer. Clutter is preferred; Ambient Creatures is fallback, not an addition. Ecologics is deferred as a separate biome-content option; Variants&Ventures is later hostile content.
+- Economy boundary: All-in-One tree/ore only, shovel off; one convenience layer per resource loop; no default Experience Skills; measure Pet Companions' high-impact bonuses and reject if they cannot be balanced through documented settings.
+- Worldgen boundary: preserve vanilla terrain; first pass uses only content-specific structures from Pet Companions/Friends&Foes. Defer Repurposed Structures and Ecologics; compare separately and choose at most one broad addition later.
+- UX direction: RRV is the preferred first recipe-viewer test (26.4 Release 9.0.4/file 10220937, zero required dependencies); JEI is the Beta alternative because Jade's Show Recipes/Show Uses shortcuts explicitly require JEI. Do not use both by default. Traveler's Backpack 11.5.2/file 10347005; Controlify 4.1.0/file 10208808 with YACL required.
+- Distribution recommendation: CurseForge-first manifest; no third-party JAR mirroring. Jade's 1.16+ license is CC BY-NC-SA 4.0; Not Enough Animations uses tr7zw Protective License; Friends&Foes and Variants&Ventures use CC BY-NC-ND 4.0. Treat pack as free/noncommercial unless written permission is obtained.
+- Corrected current evidence: Traveler's Backpack 11.5.2; Controlify YACL required; RRV no required dependencies; Variants&Ventures 1.0.31 file 10323075; Clutter 26.4 beaver behavior is limited to natural trees, not player-built log walls.
+- Canonical selection status unchanged. No mods installed, no profile changes, no runtime tests/worlds, no Confirmed/Denied promotions, no main merge or public release.

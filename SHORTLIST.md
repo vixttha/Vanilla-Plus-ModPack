@@ -4,7 +4,7 @@
 **Target:** Minecraft 26.4 · Fabric  
 **Status:** Advisory recommendation only. No mod is confirmed, installed, configured or combined-tested. The seven-mod owner-selected core remains unchanged.
 
-**Interaction audit:** [Complete 30-candidate interaction matrix](INTERACTION-MATRIX.md) covers gameplay overlap, entity support, dependencies, licensing, world generation, and cross-mod interaction clusters. Planning only; no selection or testing authorization.
+**Design references:** [Six-area design resolution](DESIGN-RESOLUTION.md) · [30-candidate interaction matrix](INTERACTION-MATRIX.md) · [Distribution and license review](DISTRIBUTION-REVIEW.md). All are planning recommendations; no mod selection or testing authorization.
 
 ## Pack identity
 
@@ -17,18 +17,21 @@ These are the additions I recommend evaluating first, not installing blindly.
 | Area | Mod | Why it earns a place | Main gate |
 |---|---|---|---|
 | Inventory | **MOD-000045 Mouse Wheelie** | Lightweight client-side sorting and item-transfer conveniences; less intrusive than a full inventory suite. | Test keybinds and public-server rules. |
-| Backpacks | **MOD-000018 Traveler's Backpack** | Wearable storage with configurable abilities/upgrades; author permits private and public modpacks. | Test a storage-focused config, capacity, recipes, death behavior and persistence. |
+| Backpacks | **MOD-000018 Traveler's Backpack** | Wearable storage with configurable abilities/upgrades; latest 26.4 Fabric Release is 11.5.2/file 10347005; author permits public/private modpacks. | Test a storage-focused config, capacity, recipes, death behavior and persistence; required Forge Config API Port is file 10245114. |
 | Farming | **MOD-000047 RightClickHarvest** | Small crop-harvesting convenience rather than a new farming economy. | Requires JamLib and server installation; test replanting/tool rules. |
 | Pet progression | **MOD-000065 Pet Companions** | Primary full companion-progression candidate: unlock challenges, levels, species talents, training, retinue, expeditions and guild/sanctuary progression. | File metadata confirms 26.4; use Java 25 and both client/server. Test guild caps, sanctuaries, high-impact abilities and server persistence. |
 | Mob Vote content | **MOD-000060 Friends&Foes** | The strongest recognizable Minecraft-style mob expansion: restores forgotten Mob Vote concepts and adds related vanilla-like features. | Includes hostile encounters/structures; check spawn balance and CC BY-NC-ND noncommercial conditions. |
 | Wildlife | **MOD-000062 Clutter: Bestiary** | Preferred first wildlife candidate: broad real-and-fantasy ecosystem. | Exact 26.4 file has low adoption; test spawn density, AI, tameable abilities and Architectury dependency. MOD-000063 Ambient Creatures is the fallback. |
-| Exploration | **MOD-000030 Repurposed Structures** | Adds reasons to explore while preserving familiar structure language. | Server-side world generation; new structures appear in new chunks. |
+| World generation | **MOD-000030 Repurposed Structures** | Later optional structure expansion, not part of the first content pass. | Defer until Pet Companions guild villages and Friends&Foes structures are measured; compare against Ecologics separately. |
 | Decoration | **MOD-000021 BetterDeco** | The clearest restrained furniture/decoration fit; 100+ furniture pieces. | Review palette, recipe costs, block count and survival balance. |
-| Recipe discovery | **MOD-000011 Just Enough Items (JEI)** | Optional item/recipe lookup becomes useful with BetterDeco, Traveler's Backpack, Pet Companions and Friends&Foes content. | Exact Fabric 26.4 file 10326706 is Beta. Measure the actual combined recipe registry; not part of the seven-mod core. |
+| Controller | **MOD-000050 Controlify** | First controller-support candidate; exact 26.4 Fabric Release 4.1.0/file 10208808 supports Xbox and modded GUI navigation. | Requires YACL 3.9.12/file 10154149 and Fabric API. Test inventory, Backpack, recipe viewer, maps and text entry. |
+| Recipe discovery | **Reliable Recipe Viewer (RRV)** | Preferred first recipe-viewer test: 26.4 Fabric Release 9.0.4/file 10220937, MIT, no required dependencies; Traveler's Backpack lists it as an optional integration. | Test recipe coverage. Jade's built-in recipe/usage shortcuts explicitly require JEI, so use JEI 32.5.0.10/file 10326706 (Beta) instead if those shortcuts are essential. Never run both by default. |
 
 **My wildlife recommendation:** Clutter: Bestiary first, Ambient Creatures as fallback. Clutter better matches the approved balanced real/fantasy mix and its 26.4 release includes ecology/AI fixes, but its exact file has low adoption and must be stress-tested. Ambient is smaller but its 26.4 artifact is Beta-named; the detailed author guide lists four species (capybara, penguin, raccoon, owl), with raccoon/owl WIP and only penguins/owls making sounds. Test them separately and choose one for the initial combined ecosystem.
 
 ## Optional second-pass candidates
+
+**Worldgen budget:** the first pass should rely on content-specific structures from Pet Companions and Friends&Foes. Defer Repurposed Structures and Ecologics; if more worldgen is desired later, test one at a time, not together.
 
 | Mod | Why it stays optional | Why it is not in the first-test shortlist |
 |---|---|---|
@@ -38,7 +41,7 @@ These are the additions I recommend evaluating first, not installing blindly.
 | **MOD-000037 Not Enough Animations** | Focused player-action animations rather than a broad visual overhaul. | Cosmetic; custom-license review required. |
 | **MOD-000039 AmbientSounds 6** | Strong environmental ambience option. | Large 80.9 MB file; compare audio balance and performance. |
 | **MOD-000049 Falling Leaves** | Focused foliage atmosphere. | Purely cosmetic; skip if the pack already has enough visual effects. |
-| **MOD-000050 Controlify** | Stronger controller-support candidate than PadCraft. | Test the actual controller, menus, keybinds and client/server placement. |
+| **MOD-000050 Controlify** | First controller-support candidate to test. | Controller usability is a first-pass UX gate; exact GUI coverage and keybinds still need runtime testing. |
 | **MOD-000005 Better X-Ray** | Retain only as the previously owner-approved optional utility. | Never default-enabled; public-server use requires explicit permission. |
 | **MOD-000008 Experience Skills** | Retain as the previously owner-approved optional experiment. | Beta and changes vanilla progression; do not include without a separate balance test. |
 | **MOD-000007 Player Profiles** | Retain as the existing investigation candidate. | Persistence, privacy, server requirements and low early adoption remain unresolved. |

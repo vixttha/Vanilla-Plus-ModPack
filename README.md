@@ -10,7 +10,7 @@
 - Requested features: minimap/navigation, instant whole-tree harvesting, instant vein mining, optional X-ray, individual player statistics, profiles and skills.
 - Multiplayer: public servers only where their rules and technical requirements permit the selected mods.
 - Seven mods are selected for a **proposed core**; they remain Possible until separately promoted to Confirmed.
-- Three optional candidates and one profile mod remain outside the default core.
+- Better X-Ray and Experience Skills remain optional owner-approved ideas; Player Profiles remains an investigation candidate. Other researched candidates remain advisory only.
 - Research catalog contains 69 canonical records (56 mod projects and 13 dependency/library records) and 24 feature records, covering inventory, backpacks, building, farming, animals, exploration, world improvements, sound, animations, accessibility and controller input.
 
 ## Decision lists
@@ -24,6 +24,8 @@
 - [Expanded research findings](RESEARCH-EXPANSION.md)
 - [Recommended Vanilla+ shortlist and every inclusion/exclusion rationale](SHORTLIST.md)
 - [Complete 30-candidate interaction matrix](INTERACTION-MATRIX.md)
+- [Six-area design resolution](DESIGN-RESOLUTION.md)
+- [Distribution and license review](DISTRIBUTION-REVIEW.md)
 - [Next research and isolated testing plan](NEXT-RESEARCH-TEST-PLAN.md)
 - [Proposed item/recipe discovery feature](FEATURE-COVERAGE.md#feat-024--item-and-recipe-discovery)
 

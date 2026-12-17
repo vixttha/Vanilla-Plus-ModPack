@@ -52,7 +52,7 @@
   "scope": {
     "mod_installation": "not_authorized_by_this_branch",
     "public_release": "not_authorized",
-    "loader_selection": "undecided",
+    "loader_selection": "Fabric selected for the proposed Minecraft 26.4 pack; installation remains unauthorized.",
     "project_license": "not_selected"
   }
 }

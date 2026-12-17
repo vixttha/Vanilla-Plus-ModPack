@@ -56,7 +56,9 @@ Prefer the latest stable Minecraft version only when the loader and required mod
 
 ## Licensing and distribution
 
-Each third-party mod retains its own license. The Vanilla Plus ModPack repository license does not relicense third-party mods. Review redistribution terms and CurseForge manifest distribution rules before public release; do not bundle mod JARs merely because a project page is available.
+Each third-party mod retains its own license. The Vanilla Plus ModPack repository license does not relicense third-party mods. Follow [DISTRIBUTION-REVIEW.md](DISTRIBUTION-REVIEW.md): CurseForge-first manifest packaging, no JAR mirroring, and separate Modrinth file/permission review. The current proposed core includes Jade's CC BY-NC-SA 4.0 content, so use a free/noncommercial distribution policy unless written permission or a different mod selection resolves that restriction.
+
+See [DESIGN-RESOLUTION.md](DESIGN-RESOLUTION.md) for the completed six-area design recommendation and test gates.
 
 ## Explicit non-goals
 
