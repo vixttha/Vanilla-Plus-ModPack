@@ -180,6 +180,11 @@
       "id": "CAT-036",
       "name": "Configuration and customization",
       "description": "User settings, configuration and optional behavior."
+    },
+    {
+      "id": "CAT-037",
+      "name": "Pets and companion systems",
+      "description": "Taming, pet ownership, companion commands, care, recovery and progression."
     }
   ]
 }

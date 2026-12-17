@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "id": "MOD-000067",
+  "name": "Architectury API",
+  "aliases": [],
+  "author": "shedaniel",
+  "project_url": "https://www.curseforge.com/minecraft/mc-mods/architectury-api",
+  "curseforge_project_id": 419699,
+  "categories": [
+    "CAT-004"
+  ],
+  "desired_features": [],
+  "purpose": "Required multiplatform API library for Clutter: Bestiary on Fabric.",
+  "benefits": [
+    "Exact Fabric 26.4 Release 23.2.3 is available.",
+    "Mature shared API library with broad ecosystem use."
+  ],
+  "risks": [
+    "No standalone gameplay value; include only if Clutter: Bestiary or another selected mod requires it."
+  ],
+  "vanilla_plus_fit": "conditional",
+  "decision": "possible",
+  "priority": "dependency",
+  "inclusion_type": "dependency",
+  "dependencies": [],
+  "conflicts": [],
+  "overlaps": [],
+  "alternatives": [],
+  "configuration": {
+    "status": "not_selected",
+    "notes": "Research only. No configuration or installation approved."
+  },
+  "compatibility": {
+    "minecraft_target": "26.4",
+    "current_status": "verified_release_file",
+    "selected_loader": "Fabric",
+    "verified_file": {
+      "minecraft_version": "26.4",
+      "loader": "Fabric",
+      "version": "23.2.3",
+      "file_id": "10305251",
+      "file_name": "architectury-fabric-23.2.3.jar",
+      "release_maturity": "release",
+      "uploaded": "2026-12-14",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/architectury-api/files/10305251",
+      "checked_on": "2026-12-16"
+    },
+    "notes": "Exact Fabric 26.4 Release 23.2.3, file 10305251, 652.5 KB. Required by MOD-000062 Clutter: Bestiary; Fabric API remains in runtime_foundation."
+  },
+  "environment": "client & server",
+  "multiplayer": "Install on the sides required by the dependent mod; not a standalone gameplay feature.",
+  "performance": {
+    "status": "not_measured"
+  },
+  "world_safety": {
+    "status": "not_tested"
+  },
+  "licensing": {
+    "status": "source_license_recorded_distribution_review_required",
+    "source": "CurseForge project page",
+    "project_license": "GNU Lesser General Public License version 3 (LGPLv3)",
+    "checked_on": "2026-12-16",
+    "distribution_note": "LGPLv3; retain license notices and comply with library/source obligations for covered modifications."
+  },
+  "installation": {
+    "status": "not_installed"
+  },
+  "testing": {
+    "status": "not_tested",
+    "combined_runtime": false,
+    "public_multiplayer": false
+  },
+  "evidence": [
+    {
+      "type": "official_project_page",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/architectury-api",
+      "checked_on": "2026-12-16",
+      "claim": "Official project identity, feature description, environment and license."
+    },
+    {
+      "type": "official_file_page",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/architectury-api/files/10305251",
+      "checked_on": "2026-12-16",
+      "claim": "Exact Fabric 26.4 Release file 23.2.3, file ID 10305251."
+    },
+    {
+      "type": "official_dependency_page",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/clutterbestiary/relations/dependencies",
+      "checked_on": "2026-12-16",
+      "claim": "Architectury API is a required dependency for Clutter: Bestiary."
+    }
+  ],
+  "research_status": "current",
+  "last_updated": "2026-12-16",
+  "owner_selection": "dependency_candidate",
+  "proposed_role": "dependency_only"
+}

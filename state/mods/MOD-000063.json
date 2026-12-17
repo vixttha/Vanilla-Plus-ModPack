@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "id": "MOD-000063",
+  "name": "Ambient Creatures",
+  "aliases": [],
+  "author": "victoraa1116",
+  "project_url": "https://www.curseforge.com/minecraft/mc-mods/ambient-creatures",
+  "curseforge_project_id": 1597104,
+  "categories": [
+    "CAT-026",
+    "CAT-023"
+  ],
+  "desired_features": [
+    "FEAT-018",
+    "FEAT-023"
+  ],
+  "purpose": "Add a small set of mostly passive wildlife for ambient world life.",
+  "benefits": [
+    "Adds capybaras, penguins and raccoons; capybaras can be tamed with melon slices and told to sit.",
+    "Small file (867.3 KB), MIT licensed, and no required dependencies are listed.",
+    "Exact Fabric 26.4 file is available."
+  ],
+  "risks": [
+    "The file is named 0.3.0-beta even though CurseForge labels its file type Release; treat maturity as Beta.",
+    "Raccoon behavior is WIP and only penguins currently make sounds; the author says sounds for all mobs are planned.",
+    "The 26.4 file has 428 downloads at check time; capybaras overlap Clutter: Bestiary."
+  ],
+  "vanilla_plus_fit": "medium",
+  "decision": "possible",
+  "priority": "optional",
+  "inclusion_type": "candidate",
+  "dependencies": [],
+  "conflicts": [],
+  "overlaps": [
+    "MOD-000062"
+  ],
+  "alternatives": [
+    "MOD-000062"
+  ],
+  "configuration": {
+    "status": "not_selected",
+    "notes": "Research only. No configuration or installation approved."
+  },
+  "compatibility": {
+    "minecraft_target": "26.4",
+    "current_status": "verified_release_file",
+    "selected_loader": "Fabric",
+    "verified_file": {
+      "minecraft_version": "26.4",
+      "loader": "Fabric",
+      "version": "0.3.0-beta",
+      "file_id": "10146660",
+      "file_name": "ambient_creatures-0.3.0-beta-26.4.jar",
+      "release_maturity": "beta",
+      "uploaded": "2026-12-08",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/ambient-creatures/files/10146660",
+      "checked_on": "2026-12-16"
+    },
+    "notes": "Exact Fabric 26.4 file 10146660, 867.3 KB, 428 downloads at check time. CurseForge file type is Release, but the artifact is explicitly named 0.3.0-beta and should be treated as Beta for maturity."
+  },
+  "environment": "client & server",
+  "multiplayer": "Server and all clients need the mod for its mobs. Project metadata labels Client & Server; no dependencies are listed.",
+  "performance": {
+    "status": "not_measured"
+  },
+  "world_safety": {
+    "status": "not_tested"
+  },
+  "licensing": {
+    "status": "source_license_recorded_distribution_review_required",
+    "source": "CurseForge project page",
+    "project_license": "MIT License",
+    "checked_on": "2026-12-16",
+    "distribution_note": "MIT; retain copyright and license notices as required."
+  },
+  "installation": {
+    "status": "not_installed"
+  },
+  "testing": {
+    "status": "not_tested",
+    "combined_runtime": false,
+    "public_multiplayer": false
+  },
+  "evidence": [
+    {
+      "type": "official_project_page",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/ambient-creatures",
+      "checked_on": "2026-12-16",
+      "claim": "Official project identity, feature description, environment and license."
+    },
+    {
+      "type": "official_file_page",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/ambient-creatures/files/10146660",
+      "checked_on": "2026-12-16",
+      "claim": "Exact Fabric 26.4 Beta file 0.3.0-beta, file ID 10146660."
+    },
+    {
+      "type": "official_species_description",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/ambient-creatures",
+      "checked_on": "2026-12-16",
+      "claim": "Author documents capybara taming, penguin behavior and raccoon WIP; only penguins currently make sounds."
+    },
+    {
+      "type": "official_dependency_page",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/ambient-creatures/relations/dependencies",
+      "checked_on": "2026-12-16",
+      "claim": "No dependencies are listed."
+    }
+  ],
+  "research_status": "current",
+  "last_updated": "2026-12-16",
+  "owner_selection": "research_candidate",
+  "proposed_role": "research_only"
+}

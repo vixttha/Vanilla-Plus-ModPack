@@ -1,0 +1,30 @@
+{
+  "id": "FEAT-023",
+  "slug": "additional-vanilla-style-mobs-and-wildlife",
+  "title": "Additional vanilla-style mobs and wildlife",
+  "owner_status": "requested",
+  "description": "Make the world feel more alive with biome-appropriate wildlife, memorable passive creatures and a restrained number of new hostile variants that look and behave as if they belong in Minecraft.",
+  "categories": [
+    "CAT-026",
+    "CAT-023",
+    "CAT-024"
+  ],
+  "candidate_mods": [
+    "MOD-000060",
+    "MOD-000061",
+    "MOD-000062",
+    "MOD-000063"
+  ],
+  "acceptance": [
+    "Prefer coherent biome-specific ecology and vanilla-like models, sounds, drops and behavior over large unrelated fantasy rosters.",
+    "Keep hostile additions proportionate; test spawn density, mob caps, drops, combat difficulty and structures.",
+    "Require exact Minecraft 26.4 Fabric files and server-side installation where entities or world generation require it.",
+    "Avoid duplicate species and overlapping spawn systems; test each mob mod alone before combined testing."
+  ],
+  "open_questions": [
+    "Should the first wildlife layer prioritize real-world animals, Mob Vote concepts, or both?",
+    "How many new passive and hostile species is enough before the world feels crowded?",
+    "Should optional fantasy/Nether/End creatures remain, or should the pack favor realistic Overworld wildlife?",
+    "Which additions should be enabled by default and which should remain optional/configurable?"
+  ]
+}

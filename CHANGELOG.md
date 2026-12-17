@@ -17,3 +17,12 @@
 - Resolved All-in-One VeinMiner & TreeFeller 1.1.9 Fabric 26.4 file ID 10147818.
 - Preserved the seven-mod proposed core, prior mod/feature identities and the separation between Possible, Confirmed and installed.
 - No installation, CurseForge profile change, main merge or public release.
+
+## v0.0.1 — pet, wildlife and shortlist research — 2026-12-16
+
+- Expanded the catalog from 59 to 67 canonical records (55 mod projects and 12 dependency/library records).
+- Added Friends&Foes, Variants&Ventures, Clutter: Bestiary, Ambient Creatures, Tame Every Mob, Pet Companions, [CMSJ] Pets and Architectury API.
+- Added FEAT-023 for additional vanilla-style mobs and wildlife; expanded FEAT-018 for pet management and animal care.
+- Added SHORTLIST.md with a reason for retaining or excluding every cataloged mod project and dependency.
+- Recommended testing Friends&Foes and one wildlife mod; retained Pet Companions only for a separate full-system test.
+- Preserved the seven-mod proposed core and all existing owner decisions. No mod installed, no profile change, no main merge and no release.

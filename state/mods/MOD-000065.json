@@ -1,0 +1,116 @@
+{
+  "schema_version": 1,
+  "id": "MOD-000065",
+  "name": "Pet Companions",
+  "aliases": [],
+  "author": "GTomik",
+  "project_url": "https://www.curseforge.com/minecraft/mc-mods/pet-companions",
+  "curseforge_project_id": 1714465,
+  "categories": [
+    "CAT-037",
+    "CAT-026",
+    "CAT-017",
+    "CAT-024",
+    "CAT-025"
+  ],
+  "desired_features": [
+    "FEAT-018"
+  ],
+  "purpose": "Provide a full companion progression and management system for vanilla mobs.",
+  "benefits": [
+    "Dedicated menu, naming, follow/close behavior, passive/defend/aggressive modes, healing, recovery and sanctuaries.",
+    "Companions level from 1 to 100, unlock through challenges and provide species-specific bonuses; supports a two-companion retinue and guild storage.",
+    "Author explicitly permits inclusion in modpacks distributed through CurseForge or Modrinth."
+  ],
+  "risks": [
+    "Guild ranks, expeditions, bonuses, new guild villages and 1–100 leveling make it much more RPG-like than a light Vanilla+ pet system.",
+    "Some bonuses are powerful (ore smelting, villager discounts, reach increases, combat and protection bonuses); no full balancing review has been performed.",
+    "Exact 26.4 file is new (92 downloads at check time), 12.2 MB; the project's requirements section still says 26.3/26.2 although a separate 26.4 Release file exists."
+  ],
+  "vanilla_plus_fit": "medium",
+  "decision": "possible",
+  "priority": "optional",
+  "inclusion_type": "candidate",
+  "dependencies": [],
+  "conflicts": [],
+  "overlaps": [
+    "MOD-000064"
+  ],
+  "alternatives": [
+    "MOD-000064"
+  ],
+  "configuration": {
+    "status": "not_selected",
+    "notes": "Research only. No configuration or installation approved."
+  },
+  "compatibility": {
+    "minecraft_target": "26.4",
+    "current_status": "verified_release_file",
+    "selected_loader": "Fabric",
+    "verified_file": {
+      "minecraft_version": "26.4",
+      "loader": "Fabric",
+      "version": "1.3.0",
+      "file_id": "10148691",
+      "file_name": "pet-companions-1.3.0-26.4.jar",
+      "release_maturity": "release",
+      "uploaded": "2026-12-08",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/pet-companions/files/10148691",
+      "checked_on": "2026-12-16"
+    },
+    "notes": "Exact Fabric 26.4 Release 1.3.0, file 10148691, 12.2 MB, 92 downloads at check time. Fabric API is required. The project requirements paragraph still lists 26.3/26.2, so verify the 26.4 file in CurseForge App and test dedicated-server behavior."
+  },
+  "environment": "client & server",
+  "multiplayer": "Client and server are supported; author documents dedicated-server play, per-player persistence and server game rules. Fabric API is required and is already in runtime_foundation.",
+  "performance": {
+    "status": "not_measured"
+  },
+  "world_safety": {
+    "status": "not_tested"
+  },
+  "licensing": {
+    "status": "source_license_recorded_distribution_review_required",
+    "source": "CurseForge project page",
+    "project_license": "All Rights Reserved",
+    "checked_on": "2026-12-16",
+    "distribution_note": "All Rights Reserved. The author explicitly permits modpack inclusion when distributed through CurseForge or Modrinth; do not re-upload the JAR elsewhere."
+  },
+  "installation": {
+    "status": "not_installed"
+  },
+  "testing": {
+    "status": "not_tested",
+    "combined_runtime": false,
+    "public_multiplayer": false
+  },
+  "evidence": [
+    {
+      "type": "official_project_page",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/pet-companions",
+      "checked_on": "2026-12-16",
+      "claim": "Official project identity, feature description, environment and license."
+    },
+    {
+      "type": "official_file_page",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/pet-companions/files/10148691",
+      "checked_on": "2026-12-16",
+      "claim": "Exact Fabric 26.4 Release file 1.3.0, file ID 10148691."
+    },
+    {
+      "type": "official_pet_system_description_and_permission",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/pet-companions",
+      "checked_on": "2026-12-16",
+      "claim": "Author documents companion progression, commands, server support and explicit CurseForge/Modrinth modpack permission."
+    },
+    {
+      "type": "official_file_page",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/pet-companions/files/10148691",
+      "checked_on": "2026-12-16",
+      "claim": "Exact Fabric 26.4 Release 1.3.0 file 10148691."
+    }
+  ],
+  "research_status": "current",
+  "last_updated": "2026-12-16",
+  "owner_selection": "research_candidate",
+  "proposed_role": "research_only"
+}

@@ -67,3 +67,15 @@ Canonical records are in `state/mods/`. This view is regenerated from those reco
 - **MOD-000057 — SuperMartijn642's Core Lib** — Dependency-only library for Packed Up; Fabric 26.4 Release 1.1.28, file 10289012. All Rights Reserved. [Official project page](https://www.curseforge.com/minecraft/mc-mods/supermartijn642s-core-lib)
 - **MOD-000058 — Forge Config API Port** — Dependency-only library for Traveler's Backpack; Fabric 26.4 Release 26.4.2, file 10245114. [Official project page](https://www.curseforge.com/minecraft/mc-mods/forge-config-api-port)
 - **MOD-000059 — TCDCommons API** — Dependency-only library for Better Statistics Screen; Fabric 26.4 Release 5.11.0+fn-26.4, file 10160658; custom license permits binary inclusion only in CurseForge/Modrinth modpacks. [Official project page](https://www.curseforge.com/minecraft/mc-mods/tcdcommons)
+
+
+## Pet and additional-mob research — 2026-12-16
+
+- **MOD-000060 — Friends&Foes (Fabric)** — Possible / Mob Vote and vanilla-like creature expansion; Fabric 26.4 Release 5.0.8; file 10321930. [Official project page](https://www.curseforge.com/minecraft/mc-mods/friends-and-foes)
+- **MOD-000061 — Variants&Ventures** — Possible / optional hostile variants; Fabric 26.4 Release 1.0.31; file 10323075. [Official project page](https://www.curseforge.com/minecraft/mc-mods/variants-and-ventures)
+- **MOD-000062 — Clutter: Bestiary** — Possible / broader wildlife and tameable species; Fabric 26.4 Release 1.2.3; file 10341614; requires MOD-000067. [Official project page](https://www.curseforge.com/minecraft/mc-mods/clutterbestiary)
+- **MOD-000063 — Ambient Creatures** — Possible / smaller wildlife alternative; Fabric 26.4 beta-labelled 0.3.0; file 10146660. [Official project page](https://www.curseforge.com/minecraft/mc-mods/ambient-creatures)
+- **MOD-000064 — Tame Every Mob** — Possible / full pet-management alternative; Fabric 26.4 Release 1.5; file 10157706. [Official project page](https://www.curseforge.com/minecraft/mc-mods/tame-ervery-mob)
+- **MOD-000065 — Pet Companions** — Possible / optional full pet-progression test; Fabric 26.4 Release 1.3.0; file 10148691. [Official project page](https://www.curseforge.com/minecraft/mc-mods/pet-companions)
+- **MOD-000066 — [CMSJ] Pets** — Possible / blocked from multiplayer consideration; Fabric 26.4 Beta 1.0.0; exact file ID pending. [Official project page](https://www.curseforge.com/minecraft/mc-mods/cmsj-pets)
+- **MOD-000067 — Architectury API** — Possible / dependency-only; Fabric 26.4 Release 23.2.3; file 10305251. [Official project page](https://www.curseforge.com/minecraft/mc-mods/architectury-api)

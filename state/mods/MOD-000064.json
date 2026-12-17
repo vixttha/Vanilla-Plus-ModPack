@@ -1,0 +1,116 @@
+{
+  "schema_version": 1,
+  "id": "MOD-000064",
+  "name": "Tame Every Mob",
+  "aliases": [],
+  "author": "drbaum",
+  "project_url": "https://www.curseforge.com/minecraft/mc-mods/tame-ervery-mob",
+  "curseforge_project_id": 1581276,
+  "categories": [
+    "CAT-037",
+    "CAT-026",
+    "CAT-017",
+    "CAT-022"
+  ],
+  "desired_features": [
+    "FEAT-018"
+  ],
+  "purpose": "Provide a broad pet-management system that can tame, command, upgrade, ride, store and recall vanilla mobs.",
+  "benefits": [
+    "Supports Follow, Stay and Wander movement and Passive, Defensive and Aggressive combat modes.",
+    "Provides pet-specific tasks, equipment, upgrades, storage pockets, finder and recall tools.",
+    "Exact Fabric 26.4 Release 1.5 is available."
+  ],
+  "risks": [
+    "Allows hostile and powerful mobs to become pets; upgrades include rideable/giant variants, combat duplicates and other high-power abilities.",
+    "Pet pockets, equipment and mounts substantially change survival balance.",
+    "All Rights Reserved; no explicit modpack permission was located in the reviewed project text.",
+    "The exact 26.4 file is new (50 downloads at check time)."
+  ],
+  "vanilla_plus_fit": "low",
+  "decision": "possible",
+  "priority": "low",
+  "inclusion_type": "candidate",
+  "dependencies": [],
+  "conflicts": [],
+  "overlaps": [
+    "MOD-000065"
+  ],
+  "alternatives": [
+    "MOD-000065"
+  ],
+  "configuration": {
+    "status": "not_selected",
+    "notes": "Research only. No configuration or installation approved."
+  },
+  "compatibility": {
+    "minecraft_target": "26.4",
+    "current_status": "verified_release_file",
+    "selected_loader": "Fabric",
+    "verified_file": {
+      "minecraft_version": "26.4",
+      "loader": "Fabric",
+      "version": "1.5",
+      "file_id": "10157706",
+      "file_name": "tame-every-mob-1.5-fabric-mc26.4.jar",
+      "release_maturity": "release",
+      "uploaded": "2026-12-09",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/tame-ervery-mob/files/10157706",
+      "checked_on": "2026-12-16"
+    },
+    "notes": "Exact Fabric 26.4 Release 1.5, file 10157706, 1.2 MB. No separate required library is listed."
+  },
+  "environment": "client & server",
+  "multiplayer": "Server and all clients need the mod. Server-authoritative pet behavior and public-server rules must be tested.",
+  "performance": {
+    "status": "not_measured"
+  },
+  "world_safety": {
+    "status": "not_tested"
+  },
+  "licensing": {
+    "status": "source_license_recorded_distribution_review_required",
+    "source": "CurseForge project page",
+    "project_license": "All Rights Reserved",
+    "checked_on": "2026-12-16",
+    "distribution_note": "All Rights Reserved. Obtain/confirm author permission for the intended public modpack distribution; do not rehost the JAR or assume redistribution rights."
+  },
+  "installation": {
+    "status": "not_installed"
+  },
+  "testing": {
+    "status": "not_tested",
+    "combined_runtime": false,
+    "public_multiplayer": false
+  },
+  "evidence": [
+    {
+      "type": "official_project_page",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/tame-ervery-mob",
+      "checked_on": "2026-12-16",
+      "claim": "Official project identity, feature description, environment and license."
+    },
+    {
+      "type": "official_file_page",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/tame-ervery-mob/files/10157706",
+      "checked_on": "2026-12-16",
+      "claim": "Exact Fabric 26.4 Release file 1.5, file ID 10157706."
+    },
+    {
+      "type": "official_pet_system_description",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/tame-ervery-mob",
+      "checked_on": "2026-12-16",
+      "claim": "Author documents hostile-mob taming, ride upgrades, Mob Pockets and companion equipment."
+    },
+    {
+      "type": "official_dependency_page",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/tame-ervery-mob/relations/dependencies",
+      "checked_on": "2026-12-16",
+      "claim": "No dependencies are listed."
+    }
+  ],
+  "research_status": "current",
+  "last_updated": "2026-12-16",
+  "owner_selection": "research_candidate",
+  "proposed_role": "research_only"
+}

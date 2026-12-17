@@ -1,6 +1,6 @@
 # Possible Mods
 
-All 59 catalog records remain in the Possible decision state (48 mod projects and 11 dependency/library records). New research roles are tracked separately and do not change the proposed core. Seven are selected for the proposed core, two are optional candidates and one is under investigation. Proposed selection is not Confirmed, installed or combined-tested.
+All 67 catalog records remain in the Possible decision state (55 mod projects and 12 dependency/library records). New research roles are tracked separately and do not change the proposed core. Seven are selected for the proposed core, two are optional candidates and one is under investigation. Proposed selection is not Confirmed, installed or combined-tested.
 
 - **MOD-000001 — Xaero's Minimap** — Proposed core; Fabric 26.4 Release 26.6.4. [Official project page](https://www.curseforge.com/minecraft/mc-mods/xaeros-minimap)
 - **MOD-000002 — Xaero's World Map** — Proposed core; Fabric 26.4 Release 1.47.5. [Official project page](https://www.curseforge.com/minecraft/mc-mods/xaeros-world-map)
@@ -67,3 +67,15 @@ All 59 catalog records remain in the Possible decision state (48 mod projects an
 - **MOD-000057 — SuperMartijn642's Core Lib** — Dependency-only library for Packed Up; Fabric 26.4 Release 1.1.28, file 10289012. All Rights Reserved. [Official project page](https://www.curseforge.com/minecraft/mc-mods/supermartijn642s-core-lib)
 - **MOD-000058 — Forge Config API Port** — Dependency-only library for Traveler's Backpack; Fabric 26.4 Release 26.4.2, file 10245114. [Official project page](https://www.curseforge.com/minecraft/mc-mods/forge-config-api-port)
 - **MOD-000059 — TCDCommons API** — Dependency-only library for Better Statistics Screen; Fabric 26.4 Release 5.11.0+fn-26.4, file 10160658; custom license permits binary inclusion only in CurseForge/Modrinth modpacks. [Official project page](https://www.curseforge.com/minecraft/mc-mods/tcdcommons)
+
+
+## Pet and additional-mob research — 2026-12-16
+
+- **MOD-000060 — Friends&Foes (Fabric)** — Strong vanilla-style Mob Vote expansion; Fabric 26.4 Release 5.0.8, file 10321930. Fabric API required; Mod Menu and YACL optional. [Official project page](https://www.curseforge.com/minecraft/mc-mods/friends-and-foes)
+- **MOD-000061 — Variants&Ventures** — Optional hostile-mob variant layer; Fabric 26.4 Release 1.0.31, file 10323075. YACL optional; no required library. [Official project page](https://www.curseforge.com/minecraft/mc-mods/variants-and-ventures)
+- **MOD-000062 — Clutter: Bestiary** — Broader wildlife/tameable-species candidate; Fabric 26.4 Release 1.2.3, file 10341614; requires MOD-000067 Architectury API. [Official project page](https://www.curseforge.com/minecraft/mc-mods/clutterbestiary)
+- **MOD-000063 — Ambient Creatures** — Smaller realistic-wildlife alternative; Fabric 26.4 beta-labelled 0.3.0, file 10146660. Capybara/penguin overlap with Clutter; raccoon behavior is WIP. [Official project page](https://www.curseforge.com/minecraft/mc-mods/ambient-creatures)
+- **MOD-000064 — Tame Every Mob** — Full pet management; Fabric 26.4 Release 1.5, file 10157706. Hostile mobs, powerful upgrades, ride-anything and Mob Pockets make it too expansive for default Vanilla+. [Official project page](https://www.curseforge.com/minecraft/mc-mods/tame-ervery-mob)
+- **MOD-000065 — Pet Companions** — Full companion progression; Fabric 26.4 Release 1.3.0, file 10148691. Optional isolated test only: levels, guild, expeditions, bonuses and new structures. [Official project page](https://www.curseforge.com/minecraft/mc-mods/pet-companions)
+- **MOD-000066 — [CMSJ] Pets** — Fabric 26.4 Beta 1.0.0; exact file ID pending. Author states singleplayer-only testing; dedicated servers and multiplayer are untested. [Official project page](https://www.curseforge.com/minecraft/mc-mods/cmsj-pets)
+- **MOD-000067 — Architectury API** — Dependency-only; Fabric 26.4 Release 23.2.3, file 10305251. Required by MOD-000062 Clutter: Bestiary. [Official project page](https://www.curseforge.com/minecraft/mc-mods/architectury-api)

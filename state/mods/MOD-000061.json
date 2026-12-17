@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "id": "MOD-000061",
+  "name": "Variants&Ventures",
+  "aliases": [],
+  "author": "Faboslav",
+  "project_url": "https://www.curseforge.com/minecraft/mc-mods/variants-and-ventures",
+  "curseforge_project_id": 981139,
+  "categories": [
+    "CAT-026",
+    "CAT-023",
+    "CAT-024"
+  ],
+  "desired_features": [
+    "FEAT-023"
+  ],
+  "purpose": "Add biome-appropriate variants of existing hostile mobs and related encounter variety.",
+  "benefits": [
+    "Adds naturally integrated variants such as Gelid/Frostbite, Parched and other biome-linked enemies, plus improved Stray, Husk and Bogged spawning.",
+    "Compact (about 905 KB) and fully configurable; 26.4 port removed Resourceful Lib.",
+    "Exact Fabric 26.4 Release is available."
+  ],
+  "risks": [
+    "Adds combat difficulty and trial-chamber/dungeon encounter variation; not a passive wildlife mod.",
+    "Exact 26.4 file is fresh (280 downloads at check time); test config and server balance.",
+    "CC BY-NC-ND 4.0 is noncommercial/no-derivatives; author permits modpack use with credit/link back."
+  ],
+  "vanilla_plus_fit": "high",
+  "decision": "possible",
+  "priority": "optional",
+  "inclusion_type": "candidate",
+  "dependencies": [],
+  "conflicts": [],
+  "overlaps": [],
+  "alternatives": [],
+  "configuration": {
+    "status": "not_selected",
+    "notes": "Research only. No configuration or installation approved."
+  },
+  "compatibility": {
+    "minecraft_target": "26.4",
+    "current_status": "verified_release_file",
+    "selected_loader": "Fabric",
+    "verified_file": {
+      "minecraft_version": "26.4",
+      "loader": "Fabric",
+      "version": "1.0.31",
+      "file_id": "10323075",
+      "file_name": "variantsandventures-fabric-1.0.31-mc26.4.jar",
+      "release_maturity": "release",
+      "uploaded": "2026-12-15",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/variants-and-ventures/files/10323075",
+      "checked_on": "2026-12-16"
+    },
+    "notes": "Exact Fabric 26.4 Release 1.0.31, file 10323075, 905.2 KB. 26.4 port removed Resourceful Lib, replaced Gelid with vanilla Frostbite and added Frostbite config options and Trial Chamber spawners."
+  },
+  "environment": "client & server",
+  "multiplayer": "Server and all clients need the mod for the additional variants and spawn behavior. YACL is optional; no required library is listed for the 26.4 port.",
+  "performance": {
+    "status": "not_measured"
+  },
+  "world_safety": {
+    "status": "not_tested"
+  },
+  "licensing": {
+    "status": "source_license_recorded_distribution_review_required",
+    "source": "CurseForge project page",
+    "project_license": "Custom License — CC BY-NC-ND 4.0",
+    "checked_on": "2026-12-16",
+    "distribution_note": "CC BY-NC-ND 4.0. Author explicitly permits modpack use with credit/link back. The license is noncommercial and no-derivatives; do not assume commercial distribution or permission to modify/rehost."
+  },
+  "installation": {
+    "status": "not_installed"
+  },
+  "testing": {
+    "status": "not_tested",
+    "combined_runtime": false,
+    "public_multiplayer": false
+  },
+  "evidence": [
+    {
+      "type": "official_project_page",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/variants-and-ventures",
+      "checked_on": "2026-12-16",
+      "claim": "Official project identity, feature description, environment and license."
+    },
+    {
+      "type": "official_file_page",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/variants-and-ventures/files/10323075",
+      "checked_on": "2026-12-16",
+      "claim": "Exact Fabric 26.4 Release file 1.0.31, file ID 10323075."
+    },
+    {
+      "type": "official_dependency_page",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/variants-and-ventures/relations/dependencies",
+      "checked_on": "2026-12-16",
+      "claim": "YetAnotherConfigLib is optional; no required dependency is listed."
+    },
+    {
+      "type": "official_license_and_modpack_permission",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/variants-and-ventures",
+      "checked_on": "2026-12-16",
+      "claim": "Project description explicitly permits modpack use with credit/link back under CC BY-NC-ND 4.0."
+    }
+  ],
+  "research_status": "current",
+  "last_updated": "2026-12-16",
+  "owner_selection": "research_candidate",
+  "proposed_role": "research_only"
+}

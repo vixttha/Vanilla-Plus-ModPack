@@ -1,0 +1,117 @@
+{
+  "schema_version": 1,
+  "id": "MOD-000062",
+  "name": "Clutter: Bestiary",
+  "aliases": [],
+  "author": "Emil_SG",
+  "project_url": "https://www.curseforge.com/minecraft/mc-mods/clutterbestiary",
+  "curseforge_project_id": 1333495,
+  "categories": [
+    "CAT-026",
+    "CAT-023",
+    "CAT-013"
+  ],
+  "desired_features": [
+    "FEAT-018",
+    "FEAT-023"
+  ],
+  "purpose": "Expand wildlife and tameable species with more than twenty creatures across the Overworld, Nether and End.",
+  "benefits": [
+    "Adds beavers, capybaras, emperor penguins, koi, jellyfish, turtles, butterflies, coatis, red pandas, stoats, crocodiles and more.",
+    "Several species are tameable, including capybaras, chameleons, Mossblooms, coatis, red pandas, stoats and crocodiles.",
+    "MIT licensed; exact Fabric 26.4 Release 1.2.3 is available."
+  ],
+  "risks": [
+    "The roster intentionally mixes real animals with magical/whimsical creatures (Booplets, Mossblooms, Potion Wasps, Echofins, Nether Newts, Ember Tortoises).",
+    "Some mechanics add progression/economy effects: butterfly elytra templates, beaver log stripping, coati item foraging and tameable combat species.",
+    "The exact 26.4 file is very new (43 downloads at check time); combined spawn density and AI are untested. Public wiki documents some config but not a full per-species enable/disable matrix."
+  ],
+  "vanilla_plus_fit": "medium",
+  "decision": "possible",
+  "priority": "optional",
+  "inclusion_type": "candidate",
+  "dependencies": [
+    "MOD-000067"
+  ],
+  "conflicts": [],
+  "overlaps": [
+    "MOD-000063"
+  ],
+  "alternatives": [
+    "MOD-000063"
+  ],
+  "configuration": {
+    "status": "not_selected",
+    "notes": "Research only. No configuration or installation approved."
+  },
+  "compatibility": {
+    "minecraft_target": "26.4",
+    "current_status": "verified_release_file",
+    "selected_loader": "Fabric",
+    "verified_file": {
+      "minecraft_version": "26.4",
+      "loader": "Fabric",
+      "version": "1.2.3",
+      "file_id": "10341614",
+      "file_name": "clutterbestiary-1.2.3-fabric-26.4.jar",
+      "release_maturity": "release",
+      "uploaded": "2026-12-15",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/clutterbestiary/files/10341614",
+      "checked_on": "2026-12-16"
+    },
+    "notes": "Exact Fabric 26.4 Release 1.2.3, file 10341614, 1.6 MB (43 downloads at check time). Required dependency Architectury API is MOD-000067 (23.2.3, file 10305251); Trinkets is optional; Fabric API is already in runtime_foundation."
+  },
+  "environment": "client & server",
+  "multiplayer": "Server and all clients need the mod. Architectury API is required; Trinkets is optional; Fabric API is part of runtime_foundation.",
+  "performance": {
+    "status": "not_measured"
+  },
+  "world_safety": {
+    "status": "not_tested"
+  },
+  "licensing": {
+    "status": "source_license_recorded_distribution_review_required",
+    "source": "CurseForge project page",
+    "project_license": "MIT License",
+    "checked_on": "2026-12-16",
+    "distribution_note": "MIT; retain copyright and license notices as required."
+  },
+  "installation": {
+    "status": "not_installed"
+  },
+  "testing": {
+    "status": "not_tested",
+    "combined_runtime": false,
+    "public_multiplayer": false
+  },
+  "evidence": [
+    {
+      "type": "official_project_page",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/clutterbestiary",
+      "checked_on": "2026-12-16",
+      "claim": "Official project identity, feature description, environment and license."
+    },
+    {
+      "type": "official_file_page",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/clutterbestiary/files/10341614",
+      "checked_on": "2026-12-16",
+      "claim": "Exact Fabric 26.4 Release file 1.2.3, file ID 10341614."
+    },
+    {
+      "type": "official_mob_guide",
+      "url": "https://modrinth.com/mod/clutterbestiary",
+      "checked_on": "2026-12-16",
+      "claim": "Author's species guide documents more than 20 creatures, tameable behaviors and progression effects."
+    },
+    {
+      "type": "official_dependency_page",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/clutterbestiary/relations/dependencies",
+      "checked_on": "2026-12-16",
+      "claim": "Architectury API is required; Trinkets is optional."
+    }
+  ],
+  "research_status": "current",
+  "last_updated": "2026-12-16",
+  "owner_selection": "research_candidate",
+  "proposed_role": "research_only"
+}

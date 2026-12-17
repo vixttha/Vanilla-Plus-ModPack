@@ -11,7 +11,7 @@
 - Multiplayer: public servers only where their rules and technical requirements permit the selected mods.
 - Seven mods are selected for a **proposed core**; they remain Possible until separately promoted to Confirmed.
 - Two optional candidates and one profile mod remain outside the default core.
-- Research catalog contains 59 canonical records (48 mod projects and 11 dependency/library records), covering inventory, backpacks, building, farming, animals, exploration, world improvements, sound, animations, accessibility and controller input.
+- Research catalog contains 67 canonical records (55 mod projects and 12 dependency/library records), covering inventory, backpacks, building, farming, animals, exploration, world improvements, sound, animations, accessibility and controller input.
 
 ## Decision lists
 
@@ -22,6 +22,7 @@
 - [Complete mod catalog](MOD-CATALOG.md)
 - [Feature coverage](FEATURE-COVERAGE.md)
 - [Expanded research findings](RESEARCH-EXPANSION.md)
+- [Recommended Vanilla+ shortlist and every inclusion/exclusion rationale](SHORTLIST.md)
 
 The decision lists are derived from canonical JSON records in `state/mods/`. The separate proposed selection is canonical in `state/pack-selection.json`; proposed does not mean Confirmed, installed or tested.
 

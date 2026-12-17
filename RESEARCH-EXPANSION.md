@@ -1,7 +1,7 @@
 # Expanded Vanilla+ Research — 2026-12-16
 
 ## Guardrails
-Research expansion only. Minecraft 26.4, Fabric, the seven-mod proposed core, optional X-ray/skills and Player Profiles investigation remain unchanged. All 44 research-scope records (MOD-000016–MOD-000059) remain Possible. No installations, CurseForge profile changes, combined tests or main merge.
+Research expansion only. Minecraft 26.4, Fabric, the seven-mod proposed core, optional X-ray/skills and Player Profiles investigation remain unchanged. All 52 research-scope records (MOD-000016–MOD-000067) remain Possible. No installations, CurseForge profile changes, combined tests or main merge.
 
 ## Inventory management
 - **MOD-000016 Inventory Management** is the strongest first candidate: sorting, transfer, auto-stack, locked slots, hotbar row swapping and durability alerts. Multiplayer requires client and server.
@@ -164,3 +164,32 @@ All entries below remain Possible. No mod was confirmed, installed or added to t
 - Test cosmetic particle density and sound performance; avoid overlapping suites.
 - Keep TCDCommons custom license platform-limited to CurseForge/Modrinth pack distribution.
 - Capture Croptopia's exact individual Fabric 26.4 file ID and continue searching for 26.4 accessibility captions/visual alerts.
+
+
+## Pet system and additional vanilla-style mobs — 2026-12-16
+
+### Pet-system recommendation
+
+The pet requirement needs a deliberate choice between lightweight animal care and a full companion progression system:
+- MOD-000028 Companion is the existing lightweight pet-safety candidate. Test its documented protection/recall behavior and whether it recognizes Clutter's custom tameable species; do not assume cross-mod support.
+- MOD-000065 Pet Companions is the strongest complete pet-management candidate: naming, follow/close behavior, passive/defend/aggressive modes, recovery, levels, species bonuses, expeditions, guild ranks, retinue, storage and sanctuaries. Its 26.4 Fabric Release is file 10148691 (12.2 MB; 92 downloads at check time). It is a full RPG progression system, not a light pet QoL mod. Author explicitly permits modpack distribution through CurseForge/Modrinth; do not rehost elsewhere. The project requirements paragraph still mentions 26.3/26.2 despite the 26.4 file listing, so verify in CurseForge App and test dedicated server.
+- MOD-000064 Tame Every Mob has Follow/Stay/Wander, Passive/Defensive/Aggressive, pet healing, equipment, upgrades, Mob Pockets and recall. It also makes hostile/powerful mobs tameable and includes ride-anything/giant/combat-duplicate upgrades. Too much power creep for default Vanilla+; All Rights Reserved and no explicit modpack permission found.
+- MOD-000066 [CMSJ] Pets is excluded from multiplayer consideration: author labels it Beta and says only singleplayer testing has been performed. It adds 60+ pets, skill trees, resource production and powerful mounts; exact file ID remains pending.
+- MOD-000062 Clutter: Bestiary and MOD-000063 Ambient Creatures each add tameable wildlife, but neither is a complete pet-management UI. Do not assume their animals integrate with Companion or Pet Companions.
+
+### Wildlife and mob additions
+- MOD-000060 Friends&Foes 5.0.8, Fabric 26.4 Release file 10321930. Restores Mob Vote concepts (Copper Golem, Crab, Glare, Moobloom, Iceologer, Rascal, Tuff Golem, Wildfire, Illusioner and Zombie Horse) and includes Mauler updates. Strongest vanilla-like mob candidate; includes hostile encounters and structures. Fabric API required; Mod Menu and YACL optional. Author explicitly permits modpack use with credit/link back under CC BY-NC-ND 4.0; that license is noncommercial/no-derivatives.
+- MOD-000061 Variants&Ventures 1.0.31, Fabric 26.4 Release file 10323075. Adds biome-appropriate hostile variants and spawn changes; compact and configurable, but increases combat variety. Optional later layer. YACL optional; no required dependency. Author permits modpack use with credit/link back under CC BY-NC-ND 4.0; noncommercial/no-derivatives terms still apply.
+- MOD-000063 Ambient Creatures 0.3.0-beta, Fabric 26.4 file 10146660. Adds capybara, penguin and raccoon; capybara is tameable. Smaller and more realistic than Clutter, but raccoon behavior is WIP and only penguins currently make sounds. The 26.4 file has 428 downloads at check time; no dependencies.
+- MOD-000062 Clutter: Bestiary 1.2.3, Fabric 26.4 Release file 10341614, MIT. Adds 20+ creatures across Overworld, Nether and End. Includes real-world animals but also magical/whimsical creatures, item/progression mechanics and some neutral/hostile species. Several are tameable. The 26.4 file has 43 downloads at check time. Required dependency: MOD-000067 Architectury API 23.2.3, file 10305251; optional Trinkets; Fabric API is in runtime_foundation. The public wiki does not document a complete per-species enable/disable matrix.
+
+### Recommended test order
+1. Test Companion alone with vanilla pets and record its exact protection/recall behavior.
+2. Test Pet Companions separately only if a full pet UI/progression system is wanted; do not combine pet-management mods initially.
+3. Test Friends&Foes alone; inspect mob behavior, structures, server stability and spawn density.
+4. Compare Ambient Creatures with Clutter: Bestiary on separate fresh worlds; do not install both together initially.
+5. Test Friends&Foes with the selected wildlife mod only after each passes alone.
+6. Test Variants&Ventures separately; compare hostile encounter frequency and difficulty.
+7. Verify every dependency and license/distribution condition in CurseForge App before owner selection.
+
+All new records remain Possible. No new mod is Confirmed, installed or combined-tested; the seven-mod proposed core remains unchanged.

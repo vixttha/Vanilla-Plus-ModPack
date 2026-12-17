@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "id": "MOD-000066",
+  "name": "[CMSJ] Pets",
+  "aliases": [],
+  "author": "CMSJ_celsorma102",
+  "project_url": "https://www.curseforge.com/minecraft/mc-mods/cmsj-pets",
+  "curseforge_project_id": 1873898,
+  "categories": [
+    "CAT-037",
+    "CAT-026",
+    "CAT-017"
+  ],
+  "desired_features": [
+    "FEAT-018"
+  ],
+  "purpose": "Capture vanilla mobs as pets with species-specific skills, combat, mounts and passive resource production.",
+  "benefits": [
+    "Offers more than 60 supported mobs, collars, a pet menu, skill trees and configurable mob limits.",
+    "Exact Minecraft 26.4 Fabric Beta listing is present; Fabric API is required and JEI is optional."
+  ],
+  "risks": [
+    "Author explicitly says Beta and tested in singleplayer only; dedicated servers and multiplayer have not been tested.",
+    "Some pets can produce items, mount the player or become stronger than the wild mob; high balance and exploit risk.",
+    "Only seven project downloads at check time.",
+    "Exact file ID was not surfaced in the indexed file listing and must be captured before any installation."
+  ],
+  "vanilla_plus_fit": "low",
+  "decision": "possible",
+  "priority": "low",
+  "inclusion_type": "candidate",
+  "dependencies": [],
+  "conflicts": [],
+  "overlaps": [],
+  "alternatives": [],
+  "configuration": {
+    "status": "not_selected",
+    "notes": "Research only. No configuration or installation approved."
+  },
+  "compatibility": {
+    "minecraft_target": "26.4",
+    "current_status": "release_listing_file_id_pending",
+    "selected_loader": "Fabric",
+    "verified_file": {
+      "minecraft_version": "26.4",
+      "loader": "Fabric",
+      "version": "1.0.0",
+      "file_name": "cmsj_pets-1.0.0.jar",
+      "release_maturity": "beta",
+      "uploaded": "2026-12-14",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/cmsj-pets",
+      "checked_on": "2026-12-16"
+    },
+    "notes": "Official project listing advertises Fabric 26.4 Beta 1.0.0. Exact file ID pending; Fabric API is required and already in runtime_foundation; JEI is optional."
+  },
+  "environment": "client & server",
+  "multiplayer": "Project metadata says Client & Server, but the author explicitly says dedicated servers and multiplayer have not been tested. Do not use on a public server until independently verified.",
+  "performance": {
+    "status": "not_measured"
+  },
+  "world_safety": {
+    "status": "not_tested"
+  },
+  "licensing": {
+    "status": "source_license_recorded_distribution_review_required",
+    "source": "CurseForge project page",
+    "project_license": "MIT License",
+    "checked_on": "2026-12-16",
+    "distribution_note": "MIT; retain copyright and license notices as required."
+  },
+  "installation": {
+    "status": "not_installed"
+  },
+  "testing": {
+    "status": "not_tested",
+    "combined_runtime": false,
+    "public_multiplayer": false
+  },
+  "evidence": [
+    {
+      "type": "official_project_page",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/cmsj-pets",
+      "checked_on": "2026-12-16",
+      "claim": "Official project identity, feature description, environment and license."
+    },
+    {
+      "type": "official_file_page",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/cmsj-pets",
+      "checked_on": "2026-12-16",
+      "claim": "Exact Fabric 26.4 Beta file 1.0.0; file ID pending."
+    },
+    {
+      "type": "official_beta_and_multiplayer_status",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/cmsj-pets",
+      "checked_on": "2026-12-16",
+      "claim": "Author explicitly states Beta and singleplayer-only testing; dedicated server and multiplayer are untested."
+    }
+  ],
+  "research_status": "blocked",
+  "last_updated": "2026-12-16",
+  "owner_selection": "research_candidate",
+  "proposed_role": "research_only"
+}

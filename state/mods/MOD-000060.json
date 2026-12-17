@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "id": "MOD-000060",
+  "name": "Friends&Foes (Fabric)",
+  "aliases": [],
+  "author": "Faboslav",
+  "project_url": "https://www.curseforge.com/minecraft/mc-mods/friends-and-foes",
+  "curseforge_project_id": 551364,
+  "categories": [
+    "CAT-026",
+    "CAT-023",
+    "CAT-024"
+  ],
+  "desired_features": [
+    "FEAT-023"
+  ],
+  "purpose": "Restore and expand forgotten Mob Vote concepts with vanilla-like mobs, structures and interactions.",
+  "benefits": [
+    "Adds Copper Golem, Crab, Glare, Moobloom, Iceologer, Rascal, Tuff Golem, Wildfire, Illusioner and Zombie Horse; the current update also references Maulers.",
+    "Very established project with more than 31 million total downloads.",
+    "Exact Fabric 26.4 Release file is available; no extra required library beyond Fabric API."
+  ],
+  "risks": [
+    "Includes hostile encounters and structures, not only passive wildlife.",
+    "Current 26.4 file is new (393 downloads at check time); test the server fixes and spawn balance.",
+    "CC BY-NC-ND 4.0 allows noncommercial sharing only; author explicitly permits modpack use and requests credit/link back."
+  ],
+  "vanilla_plus_fit": "high",
+  "decision": "possible",
+  "priority": "high",
+  "inclusion_type": "candidate",
+  "dependencies": [],
+  "conflicts": [],
+  "overlaps": [],
+  "alternatives": [],
+  "configuration": {
+    "status": "not_selected",
+    "notes": "Research only. No configuration or installation approved."
+  },
+  "compatibility": {
+    "minecraft_target": "26.4",
+    "current_status": "verified_release_file",
+    "selected_loader": "Fabric",
+    "verified_file": {
+      "minecraft_version": "26.4",
+      "loader": "Fabric",
+      "version": "5.0.8",
+      "file_id": "10321930",
+      "file_name": "friendsandfoes-fabric-5.0.8-mc26.4.jar",
+      "release_maturity": "release",
+      "uploaded": "2026-12-15",
+      "source_url": "https://www.curseforge.com/minecraft/mc-mods/friends-and-foes/files/10321930",
+      "checked_on": "2026-12-16"
+    },
+    "notes": "Exact Fabric 26.4 Release 5.0.8, file 10321930, 4.2 MB. Required Fabric API is already in runtime_foundation; optional dependencies are Mod Menu and MOD-000054 YACL. 26.4 file changelog fixes a zombie-horse-trap server crash, Glare animation and Mauler underground-sticking issues."
+  },
+  "environment": "client & server",
+  "multiplayer": "Server and all clients need the mod for its mobs, structures and world interactions. Fabric API is required; Mod Menu and YetAnotherConfigLib are optional.",
+  "performance": {
+    "status": "not_measured"
+  },
+  "world_safety": {
+    "status": "not_tested"
+  },
+  "licensing": {
+    "status": "source_license_recorded_distribution_review_required",
+    "source": "CurseForge project page",
+    "project_license": "Custom License — CC BY-NC-ND 4.0",
+    "checked_on": "2026-12-16",
+    "distribution_note": "CC BY-NC-ND 4.0. Author explicitly says the mod may be used in any modpack, with credit/link back. The license is noncommercial and no-derivatives; do not assume commercial distribution or modified asset/code permissions."
+  },
+  "installation": {
+    "status": "not_installed"
+  },
+  "testing": {
+    "status": "not_tested",
+    "combined_runtime": false,
+    "public_multiplayer": false
+  },
+  "evidence": [
+    {
+      "type": "official_project_page",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/friends-and-foes",
+      "checked_on": "2026-12-16",
+      "claim": "Official project identity, feature description, environment and license."
+    },
+    {
+      "type": "official_file_page",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/friends-and-foes/files/10321930",
+      "checked_on": "2026-12-16",
+      "claim": "Exact Fabric 26.4 Release file 5.0.8, file ID 10321930."
+    },
+    {
+      "type": "official_dependency_page",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/friends-and-foes/relations/dependencies",
+      "checked_on": "2026-12-16",
+      "claim": "Fabric API is required; Mod Menu and YetAnotherConfigLib are optional."
+    },
+    {
+      "type": "official_license_and_modpack_permission",
+      "url": "https://www.curseforge.com/minecraft/mc-mods/friends-and-foes",
+      "checked_on": "2026-12-16",
+      "claim": "Project description states CC BY-NC-ND 4.0 and explicitly permits modpack use with credit/link back."
+    }
+  ],
+  "research_status": "current",
+  "last_updated": "2026-12-16",
+  "owner_selection": "research_candidate",
+  "proposed_role": "research_only"
+}

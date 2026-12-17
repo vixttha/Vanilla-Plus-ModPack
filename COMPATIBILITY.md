@@ -175,3 +175,19 @@ Initial comparison priority: **Packed Up and Traveler's Backpack**. Keep Backpac
 ### Distribution boundary
 
 CurseForge's current support instructions state that CurseForge-hosted mods are referenced through the generated manifest.json rather than bundled directly in overrides/mods. TCDCommons' custom license separately limits binary inclusion to CurseForge- or Modrinth-hosted modpacks. Preserve third-party licenses; the pack's own license does not relicense its dependencies.
+
+
+## Pet and additional-mob research — exact Fabric 26.4 evidence
+
+| ID | Project | Exact file | Maturity | Environment | Required/optional dependency and license notes |
+|---|---|---|---|---|---|
+| MOD-000060 | Friends&Foes | 5.0.8 · 10321930 | Release | Client & Server | Fabric API required (runtime foundation); Mod Menu and YACL optional; CC BY-NC-ND 4.0, author permits modpack use with credit |
+| MOD-000061 | Variants&Ventures | 1.0.31 · 10323075 | Release | Client & Server | YACL optional; no required dependency; CC BY-NC-ND 4.0, author permits modpack use with credit |
+| MOD-000062 | Clutter: Bestiary | 1.2.3 · 10341614 | Release | Client & Server | Architectury API required (MOD-000067); Trinkets optional; Fabric API runtime; MIT |
+| MOD-000063 | Ambient Creatures | 0.3.0-beta · 10146660 | Beta-labelled build (CurseForge file type Release) | Client & Server | No dependencies listed; MIT |
+| MOD-000064 | Tame Every Mob | 1.5 · 10157706 | Release | Client & Server | No dependencies listed; All Rights Reserved, permission review |
+| MOD-000065 | Pet Companions | 1.3.0 · 10148691 | Release | Client & Server | Fabric API required (runtime foundation); All Rights Reserved, author permits CurseForge/Modrinth modpacks |
+| MOD-000066 | [CMSJ] Pets | 1.0.0 · file ID pending | Beta | Client & Server (metadata); multiplayer untested | Fabric API required; JEI optional; MIT |
+| MOD-000067 | Architectury API | 23.2.3 · 10305251 | Release | Client & Server | LGPLv3; required by Clutter: Bestiary |
+
+Fabric API 0.169.4+26.4 (file 10273003) is already in `runtime_foundation` and is not duplicated as a gameplay-mod record. The exact 26.4 file for [CMSJ] Pets is not yet captured by file ID; do not install it until the official file identity is pinned.

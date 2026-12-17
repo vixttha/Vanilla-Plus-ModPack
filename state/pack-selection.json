@@ -212,7 +212,15 @@
       "MOD-000056",
       "MOD-000057",
       "MOD-000058",
-      "MOD-000059"
+      "MOD-000059",
+      "MOD-000060",
+      "MOD-000061",
+      "MOD-000062",
+      "MOD-000063",
+      "MOD-000064",
+      "MOD-000065",
+      "MOD-000066",
+      "MOD-000067"
     ],
     "categories": [
       "inventory management",
@@ -231,8 +239,13 @@
       "controller support and menu navigation",
       "cosmetic particles and foliage",
       "acoustic sound physics",
-      "dependency and library closure"
+      "dependency and library closure",
+      "pet management and companion progression",
+      "additional vanilla-style mobs and wildlife",
+      "tameable species and pet safety",
+      "biome-appropriate creature ecology",
+      "hostile mob variants and encounter balance"
     ],
-    "notes": "All 44 research-scope records remain Possible (MOD-000016–MOD-000059), including 34 mod projects and 10 dependency/library records. Existing seven-mod proposed core, two optional candidates and one investigation candidate are unchanged. No installation or profile changes authorized."
+    "notes": "All 52 research-scope records (MOD-000016–MOD-000067) remain Possible, including 41 mod projects and 11 dependency/library records. SHORTLIST.md is advisory only. The seven-mod proposed core, two optional candidates and one investigation candidate are unchanged. No installation or profile changes authorized."
   }
 }

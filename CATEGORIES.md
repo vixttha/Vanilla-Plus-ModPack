@@ -38,3 +38,5 @@ A mod may belong to multiple categories, but it has one canonical record and one
 - **CAT-034 — Communication and social features:** Communication, chat and social interactions.
 - **CAT-035 — Backups and world management:** World backups, save management and recovery.
 - **CAT-036 — Configuration and customization:** User settings, configuration and optional behavior.
+
+- **CAT-037 — Pets and companion systems:** Taming, pet ownership, companion commands, care, recovery and progression.

@@ -1,22 +1,33 @@
 {
   "id": "FEAT-018",
-  "slug": "pets-and-animal-husbandry",
-  "title": "Pets, animal care and husbandry",
+  "slug": "pets-companion-management-and-animal-husbandry",
+  "title": "Pets, companion management and animal husbandry",
   "owner_status": "requested",
-  "description": "Improve pet safety and investigate optional animal breeding/raising conveniences.",
+  "description": "Research a balanced pet experience spanning pet safety, tameable wildlife, commands, healing, recovery and optional companion progression. Preserve recognizable vanilla behavior and avoid turning pets into an overpowered second combat/progression system.",
   "categories": [
     "CAT-026",
-    "CAT-013"
+    "CAT-013",
+    "CAT-037"
   ],
   "candidate_mods": [
     "MOD-000028",
-    "MOD-000029"
+    "MOD-000029",
+    "MOD-000062",
+    "MOD-000063",
+    "MOD-000064",
+    "MOD-000065",
+    "MOD-000066"
   ],
   "acceptance": [
-    "Prioritize pet safety before animal automation.",
-    "Test mob caps, breeding rates, pathfinding and server authority."
+    "Separate lightweight pet safety and species-specific taming from full companion progression systems.",
+    "Prefer naming, Follow/Stay/Sit, feeding, healing and safe recovery over powerful combat skills, hostile-mob armies, ride-anything upgrades or passive item production.",
+    "Select at most one full pet-management system; do not assume compatibility with Companion or wildlife mods without testing.",
+    "Verify exact 26.4 files, dependencies, server authority, persistence, death/recovery and multiplayer behavior."
   ],
   "open_questions": [
-    "Should the pack improve only pet safety or also automate animal breeding?"
+    "Should the default experience remain lightweight (vanilla taming plus pet safety and a few tameable species), or include a full companion progression system?",
+    "Does Pet Companions' guild, leveling and bonus structure feel too RPG-heavy?",
+    "Does Companion protect Clutter: Bestiary's tameable creatures, or only supported vanilla pets?",
+    "Which pet behaviors are essential: follow/stay/sit, home behavior, recall, feeding, healing, storage or recovery?"
   ]
 }
