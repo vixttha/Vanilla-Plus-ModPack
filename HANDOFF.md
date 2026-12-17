@@ -25,7 +25,7 @@
 ## Next research gates
 
 1. Follow `NEXT-RESEARCH-TEST-PLAN.md` as the canonical next sequence; it is planning only.
-2. Pet Companions is the primary full-progression test candidate; exact 26.4 Release metadata is verified, while the Requirements paragraph is stale (26.3/26.2). Use Java 25, Fabric Loader/API and both client/server.
+2. Pet Companions is the primary full-progression test candidate; exact 26.4 Release metadata is verified, while the Requirements paragraph is stale (26.3/26.2). Use Java 25, Fabric Loader/API and both client/server. Keep guild mode ON; guild mode OFF allows unlimited summons.
 3. Companion is conditional conflict-test only if Pet Companions leaves a measured safety gap; it is not a second default pet system and distribution permission is unresolved.
 4. Clutter: Bestiary is preferred first; Ambient Creatures is fallback (four documented species, Beta-named artifact, raccoon/owl WIP). Test both individually, then compare Friends&Foes+Clutter against Friends&Foes+Ambient.
 5. Keep Variants&Ventures as a later hostile-mob layer.

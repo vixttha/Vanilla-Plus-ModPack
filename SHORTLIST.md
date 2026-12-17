@@ -53,7 +53,7 @@ The owner has selected **B — full companion progression**. Pet Companions is t
 - Vanilla mobs only are documented as progression companions. Do not promise automatic progression for modded tameables.
 - Levels 1–100, ten-level seals, item/XP tributes, species talents/training, expeditions, orders, guild ranks, guild villages, sanctuaries and lending create a substantial RPG loop.
 
-**Important roster correction:** the two-slot retinue is not a two-pet total cap. Guild ranks allow 2/4/8/14/22/unlimited owned companions. Guild mode off removes roster limits. Sanctuaries can hold up to three companions; lending and expeditions add more entity/state interactions. Test these limits and simultaneous entity counts.
+**Important roster correction:** with guild mode ON, the two-slot retinue keeps one companion out at a time; it is not a two-pet total cap. Guild ranks allow 2/4/8/14/22/unlimited owned companions. With guild mode OFF, there are no limits and every companion can be summoned anywhere. That unbounded mode is not acceptable for the intended pack: keep guild mode ON. Sanctuaries can hold up to three companions; lending and expeditions add more entity/state interactions. Test all limits and simultaneous entity counts.
 
 **Balance gates:** test Silverfish mining speed (+7 at level 100 on top of Efficiency), Blaze ore smelting/fire-lava rescue, Villager discounts/trades, Allay item/XP collection, Bee/Panda crop growth, Piglin Brute bartering/combat, Enderman reach/projectile avoidance/void rescue, Warden detection/immunities and Wither Skeleton lifesteal/Wither damage.
 

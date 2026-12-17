@@ -88,7 +88,7 @@ Canonical records are in `state/mods/`. This view is regenerated from those reco
 
 - MOD-000011 JEI: exact Fabric 26.4 Beta 32.5.0.10, file 10326706; optional recipe viewer, not core. Combined registered recipe count is unmeasured.
 - MOD-000065 Pet Companions: exact 26.4 Release metadata is valid; its Requirements paragraph is stale (26.3/26.2). Test with Java 25, Fabric Loader, Fabric API and both client/server.
-- MOD-000065 guild ranks permit an unlimited roster at Grandmaster; guild mode off also removes limits. A two-slot retinue is not a total companion cap.
+- MOD-000065 guild ranks permit an unlimited roster at Grandmaster; guild mode off also removes limits. With guild mode ON, the two-slot retinue has one companion out at a time; with guild mode OFF, there are no limits and every companion can be summoned anywhere.
 - MOD-000062 Clutter: Bestiary is the preferred first wildlife candidate; exact 26.4 Release 1.2.3/file 10341614 had 43 downloads at check time.
 - MOD-000063 Ambient Creatures has four documented species (capybara, penguin, raccoon, owl), despite stale three-mob headers. Exact 26.4 artifact is Beta-named 0.3.0-beta/file 10146660; raccoon/owl are WIP.
 - MOD-000028 Companion is conditional pet-safety conflict-test only, not part of the default first-test shortlist.

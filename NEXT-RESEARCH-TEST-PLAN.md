@@ -13,7 +13,7 @@
 - The file metadata explicitly identifies 26.4/Fabric/Release. The project description's Requirements paragraph is stale and still says 26.3 or 26.2. Treat this as a documentation defect, not as absence of a 26.4 artifact.
 - Requirements list **Java 25**, Fabric Loader and Fabric API; the mod is required on both client and server. The proposed runtime foundation already pins Fabric Loader 0.20.1 and Fabric API 0.169.4+26.4. Runtime compatibility remains untested.
 - The author documents singleplayer, LAN and dedicated-server use, per-player persistence across death, and guild mode.
-- The retinue has two slots and one summoned companion. This is NOT a two-companion total cap: guild ranks allow owned rosters of 2, 4, 8, 14, 22 and unlimited at Grandmaster. Turning guild mode off removes limits. Sanctuaries can host up to three companions; lending and expeditions add further entity/state interactions.
+- **With guild mode ON**, the retinue has two slots: one companion is out and the other can be swapped in. This is NOT a two-companion total cap: guild ranks allow owned rosters of 2, 4, 8, 14, 22 and unlimited at Grandmaster. **With guild mode OFF**, the author says there are no limits and every companion can be summoned anywhere. That unbounded mode is not suitable for the intended balanced pack; keep guild mode ON in the candidate profile and test OFF only as an adversarial control. Sanctuaries can host up to three companions; lending and expeditions add further entity/state interactions.
 - High-impact abilities need adversarial review: Silverfish mining speed, Blaze ore smelting/fire-lava rescue, Villager trade discounts, Allay item/XP collection, Bee/Panda crop growth, Piglin Brute bartering/combat, Enderman reach/projectile avoidance/void rescue, Warden detection/immunities and Wither Skeleton lifesteal/Wither damage.
 
 ### Vanilla companions versus modded tameables
@@ -106,7 +106,7 @@ Test:
 - Defeat/recovery timers, sleeping recovery, healing while dismissed and death persistence.
 - Dimension travel, portals, chunk unload/reload, logout/login and server restart.
 - Guild mode on/off and the different behavior for new versus existing worlds.
-- All guild rank caps, especially Master (22) and Grandmaster (unlimited).
+- All guild rank caps, especially Master (22) and Grandmaster (unlimited); verify that guild mode ON maintains one companion out at a time and that guild mode OFF removes limits/allows all companions to be summoned.
 - Two-slot retinue, one summoned companion, guild storage, sanctuaries, sanctuary caps, companion lending and expeditions.
 - Two-player ownership, lending, permissions, simultaneous entities and save persistence.
 
@@ -123,7 +123,7 @@ Record baseline versus companion-assisted outcomes for:
 - Warden: mob detection and damage/immunity effects.
 - Wither Skeleton: Wither application, lifesteal and damage.
 
-Reject or disable a bonus only if a documented supported configuration exists; do not assume per-ability nerfs are configurable.
+Reject or disable a bonus only if a documented supported configuration exists; do not assume per-ability nerfs are configurable. The public settings menu documents sound/cooldown/portrait/spawn-egg display options, not ability-power controls.
 
 ### B3 — Modded-tameable boundary
 
@@ -247,7 +247,7 @@ The preview is not a release. Preserve a locked manifest, exact file IDs, depend
 A candidate passes only when:
 - Exact 26.4 Fabric file and dependency closure are pinned.
 - Clean client and dedicated-server startup succeed.
-- No crashes, corrupt saves, lost companions, duplicated entities or item duplication.
+- No crashes, corrupt saves, lost companions, duplicated entities or item duplication. Guild mode must remain ON; reject unbounded guild-mode-off behavior for the intended pack.
 - Player ownership, persistence, commands and recovery behave predictably.
 - Companion bonuses do not trivialize core survival loops.
 - Mob ecology is biome-appropriate without pathological crowding or hostile pressure.
