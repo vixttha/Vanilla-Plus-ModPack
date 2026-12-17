@@ -33,7 +33,9 @@
     "MOD-000037",
     "MOD-000038",
     "MOD-000039",
-    "MOD-000040"
+    "MOD-000040",
+    "MOD-000048",
+    "MOD-000049"
   ],
   "alternatives": [
     "MOD-000037",
@@ -107,5 +109,6 @@
   "research_status": "current",
   "last_updated": "2026-12-16",
   "owner_selection": "research_candidate",
-  "proposed_role": "research_only"
+  "proposed_role": "research_only",
+  "notes": "undefined Partial overlap recorded with MOD-000048 Visuality and MOD-000049 Falling Leaves; compare a broad suite against focused cosmetic mods rather than installing all together."
 }

@@ -32,10 +32,12 @@
   "dependencies": [],
   "conflicts": [],
   "overlaps": [
-    "MOD-000035"
+    "MOD-000035",
+    "MOD-000050"
   ],
   "alternatives": [
-    "MOD-000035"
+    "MOD-000035",
+    "MOD-000050"
   ],
   "configuration": {
     "status": "not_selected",
@@ -103,5 +105,6 @@
   "research_status": "current",
   "last_updated": "2026-12-16",
   "owner_selection": "research_candidate",
-  "proposed_role": "research_only"
+  "proposed_role": "research_only",
+  "notes": "undefined MOD-000050 Controlify is a more established controller-support alternative; compare controller detection, menu navigation and keybind behavior before selecting either."
 }

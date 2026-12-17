@@ -103,5 +103,6 @@
   "research_status": "current",
   "last_updated": "2026-12-16",
   "owner_selection": "research_candidate",
-  "proposed_role": "research_only"
+  "proposed_role": "research_only",
+  "notes": "undefined Treat as an alternative to Packed Up and Traveler's Backpack, not an additional backpack to stack; its much larger storage capacity remains a Vanilla+ balance concern."
 }

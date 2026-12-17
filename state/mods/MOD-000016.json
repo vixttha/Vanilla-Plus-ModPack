@@ -27,8 +27,14 @@
   "inclusion_type": "candidate",
   "dependencies": [],
   "conflicts": [],
-  "overlaps": [],
-  "alternatives": [],
+  "overlaps": [
+    "MOD-000045",
+    "MOD-000046"
+  ],
+  "alternatives": [
+    "MOD-000045",
+    "MOD-000046"
+  ],
   "configuration": {
     "status": "not_selected",
     "notes": "Research only; no configuration or installation approved."
@@ -95,5 +101,6 @@
   "research_status": "current",
   "last_updated": "2026-12-16",
   "owner_selection": "research_candidate",
-  "proposed_role": "research_only"
+  "proposed_role": "research_only",
+  "notes": "undefined Compare with MOD-000045 Mouse Wheelie (lighter client-only) and MOD-000046 Inventory Profiles Next (advanced client-only). Inventory Management remains a server-dependent, All Rights Reserved alternative."
 }
